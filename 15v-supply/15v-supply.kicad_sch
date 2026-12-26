@@ -6,8 +6,8 @@
 	(paper "A")
 	(title_block
 		(title "Spectrum Analyzer: Dual Polarity 15V Supply")
-		(date "2022-06-16")
-		(rev "0")
+		(date "2026-12-26")
+		(rev "1.1")
 		(company "Andy McCann KA3KAF and Doug McCann KA3KAG")
 		(comment 2 "Audiophile's Project Source Book, Fig 7-8")
 		(comment 3 "G. Randy Slone")
@@ -46,7 +46,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "DO15-12"
+			(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 				(at -7.62 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -214,7 +214,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "691103110003"
+			(property "Footprint" "15v-supply:terminal-block-691103110003"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -578,508 +578,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "1N5060GP_1"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -1.27 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "1N5060GP_1"
-				(at 2.54 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "DO15-12"
-				(at -7.62 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "1N5060GP_1_0_0"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "Cathode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "Anode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "1N5060GP_2"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -1.27 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "1N5060GP_2"
-				(at 2.54 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "DO15-12"
-				(at -7.62 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "1N5060GP_2_0_0"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "Cathode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "Anode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "1N5060GP_3"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -1.27 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "1N5060GP_3"
-				(at 2.54 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "DO15-12"
-				(at -7.62 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "1N5060GP_3_0_0"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "Cathode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "Anode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Conn_WallPlug_Earth"
+		(symbol "15v Supply:Conn_WallPlug_Earth"
 			(pin_names
 				(offset 0)
 			)
@@ -3053,8 +2552,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3115,7 +2618,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3144,8 +2647,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3231,7 +2733,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "flag power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3246,7 +2748,7 @@
 				(pin power_out line
 					(at 0 0 90)
 					(length 0)
-					(name "pwr"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3356,7 +2858,7 @@
 		)
 		(uuid "ad2c40d3-1fa6-4cf2-9d6a-ea59d1c31d93")
 	)
-	(text ".tran 100u 200m"
+	(text ".tran 100u 1"
 		(exclude_from_sim no)
 		(at 130.81 181.61 0)
 		(effects
@@ -3416,12 +2918,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "01410e8d-822f-46ec-b0a8-883fb8e8ae21")
-	)
-	(junction
-		(at 140.97 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "02406b30-3a55-4dda-bce6-df92c0195cca")
 	)
 	(junction
 		(at 158.75 29.21)
@@ -3691,16 +3187,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 59.69) (xy 116.84 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "086b09e6-cdc1-4fc2-aeed-5b3a95bb54fd")
-	)
-	(wire
-		(pts
 			(xy 177.8 59.69) (xy 177.8 44.45)
 		)
 		(stroke
@@ -3801,13 +3287,23 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 134.62) (xy 205.74 134.62)
+			(xy 147.32 134.62) (xy 172.72 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "24a5dfc2-8907-48ea-9844-f9db0ba74bcb")
+		(uuid "c0287ac2-069a-490c-a8f7-a095f3a45c21")
+	)
+	(wire
+		(pts
+			(xy 172.72 134.62) (xy 205.74 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6381091f-7ac6-4d6d-b77d-fd9b3493d19e")
 	)
 	(wire
 		(pts
@@ -3951,7 +3447,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 59.69) (xy 140.97 59.69)
+			(xy 177.8 59.69) (xy 116.84 59.69)
 		)
 		(stroke
 			(width 0)
@@ -4271,13 +3767,23 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 161.29) (xy 199.39 161.29)
+			(xy 147.32 161.29) (xy 172.72 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8825ed82-09ca-45fc-b21f-12f1b3133893")
+		(uuid "7ee11ab9-3f7e-4d4c-990a-8bd6096eb1bb")
+	)
+	(wire
+		(pts
+			(xy 172.72 161.29) (xy 199.39 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec5f6f1a-1e9e-4b20-8f14-b00105cbce26")
 	)
 	(wire
 		(pts
@@ -4501,7 +4007,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 71.12) (xy 140.97 59.69)
+			(xy 140.97 71.12) (xy 140.97 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4821,13 +4327,23 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 109.22) (xy 199.39 109.22)
+			(xy 147.32 109.22) (xy 172.72 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fd8d6014-e3fa-48b2-8d46-476ed68620e0")
+		(uuid "9b239a02-e423-4d38-b250-9f8c5ecf292c")
+	)
+	(wire
+		(pts
+			(xy 172.72 109.22) (xy 199.39 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f1d7a5b-d252-43c4-84cb-d638022ae250")
 	)
 	(label "TRAN OUT1"
 		(at 97.79 44.45 0)
@@ -5004,7 +4520,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "MountingHole"
 			(at 41.91 198.1199 0)
 			(hide yes)
 			(show_name no)
@@ -5046,28 +4562,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SPICE"
-			(at 39.37 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "type=\"R\" model=\"MountingHole\" lib=\"\""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.0254 0.0254)
 				)
 			)
 		)
@@ -5425,7 +4919,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "MountingHole"
 			(at 78.74 198.1199 0)
 			(hide yes)
 			(show_name no)
@@ -5470,28 +4964,6 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 76.2 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "type=\"R\" model=\"MountingHole\" lib=\"\""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.0254 0.0254)
-				)
-			)
-		)
 		(instances
 			(project "15v-supply"
 				(path "/ae754163-30d6-49f1-bab9-46a1c5a11df8"
@@ -5502,7 +4974,6 @@
 		)
 	)
 	(symbol
-		(lib_name "1N5060GP_2")
 		(lib_id "15v Supply:1N5060GP")
 		(at 177.8 40.64 90)
 		(unit 1)
@@ -5536,7 +5007,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "DO15-12"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5815,7 +5286,6 @@
 		)
 	)
 	(symbol
-		(lib_name "1N5060GP_3")
 		(lib_id "15v Supply:1N5060GP")
 		(at 140.97 74.93 90)
 		(unit 1)
@@ -5849,7 +5319,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "DO15-12"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 143.51 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6128,7 +5598,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "691103110003"
+		(property "Footprint" "15v-supply:terminal-block-691103110003"
 			(at 210.82 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6719,7 +6189,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "DO15-12"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 180.34 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6803,7 +6273,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_WallPlug_Earth")
+		(lib_id "15v Supply:Conn_WallPlug_Earth")
 		(at 29.21 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -6889,7 +6359,7 @@
 				)
 			)
 		)
-		(property "Sim.Params" "dc=0 ampl=120 f=60"
+		(property "Sim.Params" "dc=0 ampl=170 f=60"
 			(at 29.21 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6952,7 +6422,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "MountingHole"
 			(at 22.86 198.1199 0)
 			(hide yes)
 			(show_name no)
@@ -6994,28 +6464,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SPICE"
-			(at 20.32 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "type=\"R\" model=\"MountingHole\" lib=\"\""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.0254 0.0254)
 				)
 			)
 		)
@@ -7063,7 +6511,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "691103110003"
+		(property "Footprint" "15v-supply:terminal-block-691103110003"
 			(at 121.92 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7668,7 +7116,6 @@
 		)
 	)
 	(symbol
-		(lib_name "1N5060GP_1")
 		(lib_id "15v Supply:1N5060GP")
 		(at 140.97 40.64 90)
 		(unit 1)
@@ -7702,7 +7149,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "DO15-12"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 143.51 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8084,7 +7531,7 @@
 				)
 			)
 		)
-		(property "Value" "1A"
+		(property "Value" "0.5A"
 			(at 59.69 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,7 +8002,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "MountingHole"
 			(at 60.96 198.1199 0)
 			(hide yes)
 			(show_name no)
@@ -8600,8 +8047,109 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 58.42 196.85 0)
+		(instances
+			(project "15v-supply"
+				(path "/ae754163-30d6-49f1-bab9-46a1c5a11df8"
+					(reference "H903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 172.72 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3311408d-0fb3-41ae-8d20-fdf7d883bc43")
+	)
+	(junction
+		(at 172.72 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20ab7566-bcb7-4fd4-88d4-a55c5a332ddd")
+	)
+	(junction
+		(at 172.72 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35ae333a-9fff-4a31-b761-5c04712b5965")
+	)
+	(wire
+		(pts
+			(xy 172.72 109.22) (xy 172.72 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4dd4d46-8912-4235-a719-0c2c9b67d42c")
+	)
+	(wire
+		(pts
+			(xy 172.72 121.92) (xy 172.72 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bcdc6c8-985b-4cfb-b7d7-66300b965bf4")
+	)
+	(wire
+		(pts
+			(xy 172.72 134.62) (xy 172.72 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fa905c9-7b4d-4463-9ed3-9d488bc07d7c")
+	)
+	(wire
+		(pts
+			(xy 172.72 153.67) (xy 172.72 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1957f6e9-e391-4490-b5a5-04905d2a8db1")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 172.72 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84ec08df-e849-4a59-bf7b-941041459c38")
+		(property "Reference" "R903"
+			(at 175.26 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "50"
+			(at 175.26 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 172.72 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8611,25 +8159,135 @@
 				)
 			)
 		)
-		(property "Sim.Params" "type=\"R\" model=\"MountingHole\" lib=\"\""
-			(at 0 0 0)
+		(property "Datasheet" ""
+			(at 172.72 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.0254 0.0254)
+					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Description" ""
+			(at 172.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6307cfb3-254a-4745-aae4-fa72f884604e")
+		)
+		(pin "2"
+			(uuid "5afe208a-edef-40a9-8e2e-cb6bcd32a726")
 		)
 		(instances
 			(project "15v-supply"
 				(path "/ae754163-30d6-49f1-bab9-46a1c5a11df8"
-					(reference "H903")
+					(reference "R903")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 172.72 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c593a9da-06e8-4cc9-b623-a98ee4ce908b")
+		(property "Reference" "R904"
+			(at 175.26 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "50"
+			(at 175.26 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 172.72 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b13a2730-4de7-482c-bc85-0019fba53bcc")
+		)
+		(pin "2"
+			(uuid "a0862276-6950-4e29-b06d-5e7c4d8993fe")
+		)
+		(instances
+			(project "15v-supply"
+				(path "/ae754163-30d6-49f1-bab9-46a1c5a11df8"
+					(reference "R904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Simulation only: R903, R904 = 0.3A test loads, not on board"
+		(exclude_from_sim no)
+		(at 170.18 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c483a23-e42a-4060-8005-d3a13a389dc2")
 	)
 	(sheet_instances
 		(path "/"

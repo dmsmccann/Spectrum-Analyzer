@@ -1,10 +1,17 @@
+* 45 VA mains transformer, 120 V primary, 30 V center-tapped secondary at 1.5 A
+* (Hammond 167K30). Turns ratio 8:1 from the primary to each secondary half.
+* RP, RS1 and RS2 are ESTIMATED from about 12 % regulation. Replace them with
+* measured winding resistances if you have them.
+*
+* Pins: 1,2 = primary   3,4 = first half (start, end)   5,6 = second half
 .SUBCKT XFORMER 1 2 3 4 5 6
-*inductances
-L1 1 2 1600u
-L2 3 4 100u
-L3 5 6 100u
-*coupling factors
-K12 L1 L2 1
-K13 L1 L3 1
-K23 L2 L3 1
+RP  1  1A 19
+L1  1A 2  6.4
+RS1 3A 3  0.6
+L2  3A 4  0.1
+RS2 5A 5  0.6
+L3  5A 6  0.1
+K12 L1 L2 0.9999
+K13 L1 L3 0.9999
+K23 L2 L3 0.9999
 .ENDS XFORMER

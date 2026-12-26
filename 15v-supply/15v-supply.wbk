@@ -1,11 +1,11 @@
 {
   "custom_cursors": 2,
-  "last_sch_text_sim_command": ".tran 100u 200m",
+  "last_sch_text_sim_command": ".tran 100u 1",
   "tabs": [
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 100u 200m",
+        ".tran 100u 1",
         ".kicad adjustpaths",
         ".save all",
         ".probe alli",
@@ -29,6 +29,16 @@
         {
           "color": "rgb(102, 194, 165)",
           "signal": "V(/-15_REGULATED)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(141, 160, 203)",
+          "signal": "V(/7815_IN)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(255, 217, 47)",
+          "signal": "V(/7915_IN)",
           "trace_type": 257
         }
       ]
