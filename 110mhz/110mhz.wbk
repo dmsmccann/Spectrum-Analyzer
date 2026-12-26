@@ -1,0 +1,39 @@
+{
+  "custom_cursors": 2,
+  "last_sch_text_sim_command": ".ac lin 2001 85Meg 135Meg",
+  "tabs": [
+    {
+      "analysis": "AC",
+      "commands": [
+        ".ac lin 2001 85Meg 135Meg",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli",
+        ".probe allp"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/S11) (gain)",
+          "trace_type": 521
+        },
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(/S21) (gain)",
+          "trace_type": 521
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 7
+}

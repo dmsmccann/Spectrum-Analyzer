@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "110mhz")(type "KiCad")(uri "${KIPRJMOD}/110mhz-symbols/110mhz.kicad_sym")(options "")(descr ""))
+)

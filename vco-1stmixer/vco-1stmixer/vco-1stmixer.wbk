@@ -1,17 +1,62 @@
 {
-  "last_sch_text_sim_command": "",
+  "custom_cursors": 2,
+  "last_sch_text_sim_command": ".tran 0.1n 1.5u 0 0.1n",
   "tabs": [
     {
-      "analysis": "OP",
+      "analysis": "TRAN",
       "commands": [
-        ".op",
+        ".tran 0.1n 1.5u 0 0.1n",
         ".kicad adjustpaths",
-        ".save all",
-        ".probe alli",
-        ".probe allp"
+        ".save all"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/P_VCO)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(/P_LO)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(152, 78, 163)",
+          "signal": "V(/P_MIX)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(166, 86, 40)",
+          "signal": "V(/P_IF)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(153, 153, 153)",
+          "signal": "V(/P_LEAK)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(247, 129, 191)",
+          "signal": "V(/LOSS_MIX)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(102, 194, 165)",
+          "signal": "V(/GAIN_NET)",
+          "trace_type": 257
+        }
       ]
     }
   ],
   "user_defined_signals": [],
-  "version": 6
+  "version": 7
 }

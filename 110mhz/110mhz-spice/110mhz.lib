@@ -1,0 +1,20 @@
+* 110.7 MHz band pass filter: simulation models
+* Coil: 300 nH, unloaded Q 200 at 110.7 MHz (series R = 2*pi*f*L/Q).
+* QST (August 1998) gives a Q of just over 200 for similar coils.
+* For another Q, change R1: 208.7 / Q ohms.
+.subckt COIL300N A B
+R1 A X 1.043
+L1 X B 300n
+.ends
+* Test set: 50 ohm source and load. V(S21) and V(S11) are the scattering
+* parameters, so their level in dB is gain and reflection.
+.subckt BPFTEST IN OUT COM S21 S11
+V1 SRC COM DC 0 AC 2
+R1 SRC IN 50
+R2 OUT COM 50
+E1 S21 COM OUT COM 1
+E2 S11 MID IN COM 1
+E3 MID COM SRC COM -0.5
+R3 S21 COM 1Meg
+R4 S11 COM 1Meg
+.ends

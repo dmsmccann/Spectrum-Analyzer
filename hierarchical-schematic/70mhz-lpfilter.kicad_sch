@@ -5,9 +5,9 @@
 	(uuid "49e6bb98-bb92-4ff9-b1b6-d08884846114")
 	(paper "USLegal")
 	(title_block
-		(title "Spectrum Analyzer: 70MHz Low Pass Filter")
-		(date "2022-08-22")
-		(rev "0")
+		(title "Spectrum Analyzer: 70 MHz Low Pass Filter")
+		(date "2026-12-26")
+		(rev "1")
 		(company "Andy McCann KA3KAF and Doug McCann KA3KAG")
 		(comment 2 "Terry White K7TAU")
 		(comment 3 "Wes Hayward W7ZOI")
@@ -955,7 +955,7 @@
 		(uuid "f828fb78-2cfd-414c-b635-e6327ee7bb40")
 	)
 	(hierarchical_label "70MHz LP Filter Signal"
-		(shape input)
+		(shape output)
 		(at 236.22 102.87 0)
 		(effects
 			(font
@@ -981,7 +981,7 @@
 		(at 199.39 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1059,7 +1059,7 @@
 		(at 173.99 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1137,7 +1137,7 @@
 		(at 120.65 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1215,7 +1215,7 @@
 		(at 173.99 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1297,7 +1297,7 @@
 		(at 148.59 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1375,7 +1375,7 @@
 		(at 212.09 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1435,6 +1435,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../70mhz-lpf/70mhz-lpf/70mhz-lpf-spice/70mhz-lpf.lib"
+			(at 212.09 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "LQW18_150N"
+			(at 212.09 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 212.09 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 212.09 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ff23340-002e-403e-a4a8-ba7e79c57513")
 		)
@@ -1455,7 +1499,7 @@
 		(at 148.59 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1537,7 +1581,7 @@
 		(at 107.95 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1633,7 +1677,7 @@
 				)
 			)
 		)
-		(property "Value" "In"
+		(property "Value" "RF In"
 			(at 108.2674 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1696,7 +1740,7 @@
 		(at 237.49 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1792,7 +1836,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "RF Out"
 			(at 240.03 114.5931 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1836,50 +1880,6 @@
 				)
 			)
 		)
-		(property "Sim.Device" "R"
-			(at 237.49 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=+ 2=-"
-			(at 237.49 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" "="
-			(at 237.49 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "r=50"
-			(at 237.49 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "89945b67-f4d6-41f2-b376-0ba203cce8d2")
 		)
@@ -1900,7 +1900,7 @@
 		(at 199.39 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1982,7 +1982,7 @@
 		(at 224.79 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2064,7 +2064,7 @@
 		(at 186.69 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2124,6 +2124,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../70mhz-lpf/70mhz-lpf/70mhz-lpf-spice/70mhz-lpf.lib"
+			(at 186.69 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "LQW18_180N"
+			(at 186.69 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 186.69 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 186.69 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "660e5ab5-be00-4a2b-9489-755e5faaf23b")
 		)
@@ -2144,7 +2188,7 @@
 		(at 135.89 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2204,6 +2248,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../70mhz-lpf/70mhz-lpf/70mhz-lpf-spice/70mhz-lpf.lib"
+			(at 135.89 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "LQW18_150N"
+			(at 135.89 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 135.89 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 135.89 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e1e44a09-b70e-4076-a1ef-841eccb70f79")
 		)
@@ -2224,7 +2312,7 @@
 		(at 224.79 125.73 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2302,7 +2390,7 @@
 		(at 161.29 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2361,6 +2449,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../70mhz-lpf/70mhz-lpf/70mhz-lpf-spice/70mhz-lpf.lib"
+			(at 161.29 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "LQW18_180N"
+			(at 161.29 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 161.29 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 161.29 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c15bf0b7-5a18-4a43-a0a4-edcac10374cb")
 		)
@@ -2381,7 +2513,7 @@
 		(at 120.65 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)

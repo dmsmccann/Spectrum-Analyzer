@@ -1,0 +1,29 @@
+* 70 MHz low pass filter: simulation models
+* Inductor models fitted to published figures (worst-case Q and resistance):
+*   LQW18ANR15: 150 nH, 1.5 ohm max, Q 32, self-resonance 1.4 GHz
+*   LQW18ANR18: 180 nH, 2.2 ohm max, Q 25 at 100 MHz, self-resonance 1.3 GHz
+* The Q 32 test frequency was not confirmed; 100 to 150 MHz gives nearly the same model.
+.subckt LQW18_150N A B
+R1 A X 1.5
+L1 X B 150n
+R2 X B 6.5k
+C1 A B 0.086p
+.ends
+.subckt LQW18_180N A B
+R1 A X 2.2
+L1 X B 180n
+R2 X B 5.5k
+C1 A B 0.083p
+.ends
+* Test set: 50 ohm source and load. V(S21) and V(S11) are the scattering
+* parameters, so their level in dB is gain and reflection.
+.subckt LPFTEST IN OUT COM S21 S11
+V1 SRC COM DC 0 AC 2
+R1 SRC IN 50
+R2 OUT COM 50
+E1 S21 COM OUT COM 1
+E2 S11 MID IN COM 1
+E3 MID COM SRC COM -0.5
+R3 S21 COM 1Meg
+R4 S11 COM 1Meg
+.ends

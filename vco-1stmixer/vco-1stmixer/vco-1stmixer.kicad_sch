@@ -3,11 +3,11 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "04396ba0-d297-4e3f-8e98-9afb6acc381f")
-	(paper "USLetter")
+	(paper "USLegal")
 	(title_block
 		(title "Spectrum Analyzer: VCO 1st Mixer")
-		(date "2022-08-20")
-		(rev "0")
+		(date "2026-12-26")
+		(rev "3")
 		(company "Andy McCann KA3KAF Doug McCann KA3KAG")
 		(comment 2 "Wes Hayward W7ZOI")
 		(comment 3 "Original Design By:")
@@ -1343,166 +1343,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MAV-11_1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -2.54 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MAV-11_1"
-				(at 5.08 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Monolithic Amplifier 0.05-1 GHz"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "minicircuits mav-11"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MAV-11_1_0_1"
-				(polyline
-					(pts
-						(xy 7.62 0) (xy -2.54 5.08) (xy -2.54 -5.08) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "MAV-11_1_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "RF_In"
-						(effects
-							(font
-								(size 0.75 0.75)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 6.35 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 0.75 0.75)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "RF_Out"
-						(effects
-							(font
-								(size 0.75 0.75)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -6.35 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 0.75 0.75)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
@@ -2698,6 +2538,580 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "vco-1stmixer:VCO_Test_Bench"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TB"
+				(at 0 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCO_Test_Bench"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Simulation-only signal source, loads and dBm meters for the VCO and 1st mixer board"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCO_Test_Bench_0_1"
+				(rectangle
+					(start -15.24 15.24)
+					(end 15.24 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "VCO_Test_Bench_1_1"
+				(pin passive line
+					(at -20.32 12.7 0)
+					(length 5.08)
+					(name "CTRL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 10.16 0)
+					(length 5.08)
+					(name "RFIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 7.62 0)
+					(length 5.08)
+					(name "IFOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 5.08 0)
+					(length 5.08)
+					(name "SAMPLE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 2.54 0)
+					(length 5.08)
+					(name "VCO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 0)
+					(length 5.08)
+					(name "LO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -2.54 0)
+					(length 5.08)
+					(name "MIX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -5.08 0)
+					(length 5.08)
+					(name "PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -7.62 0)
+					(length 5.08)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 12.7 180)
+					(length 5.08)
+					(name "P_VCO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 12.7 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_VCO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 10.16 180)
+					(length 5.08)
+					(name "P_LO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 10.16 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_LO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 7.62 180)
+					(length 5.08)
+					(name "P_SAMPLE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_SAMPLE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 5.08 180)
+					(length 5.08)
+					(name "P_MIX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_MIX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 2.54 180)
+					(length 5.08)
+					(name "P_PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 180)
+					(length 5.08)
+					(name "P_IF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_IF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -2.54 180)
+					(length 5.08)
+					(name "P_LEAK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "P_LEAK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -5.08 180)
+					(length 5.08)
+					(name "LOSS_MIX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "LOSS_MIX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -7.62 180)
+					(length 5.08)
+					(name "GAIN_NET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "GAIN_NET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4229,7 +4643,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "VCC"
 			(at 46.99 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4273,39 +4687,6 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "VCC"
-			(at 46.99 68.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "1c6491d8-f165-4733-861f-b99321f3c83f")
 		)
@@ -4323,7 +4704,7 @@
 		(at 57.15 189.23 180)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -4466,39 +4847,6 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "POS-200 Out"
-			(at 96.52 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3a161cca-8daa-4eb2-a860-658c91dc20a4")
 		)
@@ -4516,7 +4864,7 @@
 		(at 74.93 179.07 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -5026,7 +5374,7 @@
 		(at 114.3 90.17 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -5186,7 +5534,7 @@
 		(at 67.31 118.11 180)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -5350,7 +5698,7 @@
 		(at 173.99 91.44 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -5409,8 +5757,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 173.99 85.09 0)
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
+			(at 173.99 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5420,25 +5768,36 @@
 				)
 			)
 		)
-		(property "Sim.Params" "type=\"J\" model=\"22284028\" lib=\"\""
-			(at 0 0 0)
+		(property "Sim.Name" "JUMPER"
+			(at 173.99 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.001 0.001)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Sim.Pins" "1=1 2=2"
-			(at 0 0 0)
+		(property "Sim.Device" "SUBCKT"
+			(at 173.99 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.001 0.001)
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 173.99 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5540,7 +5899,7 @@
 		(at 190.5 85.09 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -5599,6 +5958,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
+			(at 190.5 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "TUF1H"
+			(at 190.5 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 190.5 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=RF 2=IF 3=COM 4=LO"
+			(at 190.5 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea8bc646-d615-4cde-8c99-f8db02321fac")
 		)
@@ -5625,7 +6028,7 @@
 		(at 144.78 76.2 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -5685,6 +6088,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
+			(at 144.78 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAV11"
+			(at 144.78 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 144.78 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=IN 2=G1 3=OUT 4=G2"
+			(at 144.78 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c034c5ad-e92b-4dd7-ad0e-666396e06bb4")
 		)
@@ -5711,7 +6158,7 @@
 		(at 67.31 121.92 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6067,7 +6514,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "LO Pad Out"
 			(at 127.508 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6111,39 +6558,6 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "6db Pad Out"
-			(at 127.508 78.486 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "61ddd21f-919b-4adc-821b-169be1e36341")
 		)
@@ -6161,7 +6575,7 @@
 		(at 154.94 59.69 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6239,7 +6653,7 @@
 		(at 50.8 179.07 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6319,7 +6733,7 @@
 		(at 129.54 76.2 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6395,12 +6809,11 @@
 		)
 	)
 	(symbol
-		(lib_name "MAV-11_1")
 		(lib_id "vco-1stmixer:MAV-11")
 		(at 90.17 179.07 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6460,6 +6873,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
+			(at 90.17 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAV11"
+			(at 90.17 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 90.17 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=IN 2=G1 3=OUT 4=G2"
+			(at 90.17 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45b8a51b-655c-47dc-be4c-7e7b933b2245")
 		)
@@ -6486,7 +6943,7 @@
 		(at 157.48 121.92 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6724,7 +7181,7 @@
 		(at 44.45 193.04 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6802,7 +7259,7 @@
 		(at 121.92 179.07 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6882,7 +7339,7 @@
 		(at 139.7 148.59 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -6962,7 +7419,7 @@
 		(at 107.95 76.2 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -7219,7 +7676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MAV-11 POS"
+		(property "Value" "LO Amp Out"
 			(at 157.48 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7263,40 +7720,6 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SPICE"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "MAV-11B Out"
-			(at 157.48 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "aec4adf8-6a47-42dc-8c77-e2977341606a")
 		)
@@ -7314,7 +7737,7 @@
 		(at 226.06 93.98 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -7392,7 +7815,7 @@
 		(at 46.99 121.92 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -7573,7 +7996,7 @@
 				)
 			)
 		)
-		(property "Footprint" "spectrum-analyzer:DSS1N_MUR"
+		(property "Footprint" "vco-1stmixer:DSS1N_MUR"
 			(at 196.85 151.13 90)
 			(hide yes)
 			(show_name no)
@@ -7596,6 +8019,50 @@
 			)
 		)
 		(property "Description" "Feedthrough capacitor"
+			(at 196.85 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
+			(at 196.85 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "FEEDTHRU"
+			(at 196.85 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 196.85 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=COM 3=B"
 			(at 196.85 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -7892,7 +8359,7 @@
 		(at 114.3 86.36 180)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -8056,7 +8523,7 @@
 		(at 218.44 157.48 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -8151,7 +8618,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "+15"
 			(at 226.695 135.255 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8330,7 +8797,7 @@
 		(at 83.82 93.98 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -8408,7 +8875,7 @@
 		(at 101.6 86.36 180)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -8490,7 +8957,7 @@
 		(at 196.85 157.48 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -8974,7 +9441,7 @@
 		(at 149.86 64.77 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -9052,7 +9519,7 @@
 		(at 181.61 93.98 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -9147,7 +9614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "Mixer Out"
 			(at 190.5 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9188,39 +9655,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SPICE"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "TUF1H Out"
-			(at 190.5 64.516 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
 				)
 			)
 		)
@@ -9339,7 +9773,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "IF Pad Out"
 			(at 71.628 181.356 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9380,39 +9814,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SPICE"
-			(at -55.88 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "6db Pad Out"
-			(at 71.628 181.356 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at -55.88 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
 				)
 			)
 		)
@@ -9591,7 +9992,7 @@
 		(at 101.6 90.17 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -9669,7 +10070,7 @@
 		(at 140.97 186.69 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -9902,7 +10303,7 @@
 		(at 57.15 193.04 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -9980,7 +10381,7 @@
 		(at 58.42 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -10221,7 +10622,7 @@
 		(at 50.8 93.98 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -10299,7 +10700,7 @@
 		(at 44.45 189.23 180)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -10463,7 +10864,7 @@
 		(at 144.78 90.17 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -10558,7 +10959,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MAV-11 TUF"
+		(property "Value" "IF Amp Out"
 			(at 111.76 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10599,40 +11000,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SPICE"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "Sim.Params" "MAV-11A Out"
-			(at 111.76 189.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Pins" "1=1"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
 				)
 			)
 		)
@@ -10712,7 +11079,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" "V"
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
 			(at 66.04 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10723,7 +11090,7 @@
 				)
 			)
 		)
-		(property "Sim.Type" "SIN"
+		(property "Sim.Name" "POS200"
 			(at 66.04 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10734,7 +11101,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=+ 2=-"
+		(property "Sim.Device" "SUBCKT"
 			(at 66.04 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10745,7 +11112,7 @@
 				)
 			)
 		)
-		(property "Sim.Params" "dc=0 ampl=2 f=110M"
+		(property "Sim.Pins" "1=VCC 2=OUT 3=COM 8=TUN"
 			(at 66.04 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10788,6 +11155,586 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "vco-1stmixer:VCO_Test_Bench")
+		(at 304.8 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ee41067a-8d6e-48ee-b9ab-e55d5a973215")
+		(property "Reference" "TB101"
+			(at 304.8 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCO_Test_Bench"
+			(at 304.8 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Simulation-only signal source, loads and dBm meters for the VCO and 1st mixer board"
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "vco-1stmixer-spice/vco-1stmixer.lib"
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "VCOBENCH"
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=CTRL 2=RFIN 3=IFOUT 4=SAMPLE 5=VCO 6=LO 7=MIX 8=PAD 9=COM 10=P_VCO 11=P_LO 12=P_SAMPLE 13=P_MIX 14=P_PAD 15=P_IF 16=P_LEAK 17=LOSS_MIX 18=GAIN_NET"
+			(at 304.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "FRF=50 PRF=-30"
+			(at 304.8 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92ce273b-9846-4aca-b5ce-e6234cc31696")
+		)
+		(pin "2"
+			(uuid "7d970d17-6837-4daa-807b-5b18d3404641")
+		)
+		(pin "3"
+			(uuid "f2b5ea0b-4435-4fd5-b858-8a95d4ce5cbe")
+		)
+		(pin "4"
+			(uuid "db8067f9-d585-4211-a49d-14cc3d4f2c4d")
+		)
+		(pin "5"
+			(uuid "9a73e346-818a-4ed3-9772-e4f357d0bf20")
+		)
+		(pin "6"
+			(uuid "62fb5973-dc39-40b7-9e56-9460d1101143")
+		)
+		(pin "7"
+			(uuid "75832a5c-7957-4e9b-bf1f-d4fa8b791aca")
+		)
+		(pin "8"
+			(uuid "4071483e-0d70-47d8-8d62-0c351c3c10db")
+		)
+		(pin "9"
+			(uuid "8aa85103-7901-4a69-b495-ec83aa4db699")
+		)
+		(pin "10"
+			(uuid "c1307640-feb2-4435-82b0-af4905e7263c")
+		)
+		(pin "11"
+			(uuid "db91a09d-a9e1-46c7-b516-389013859927")
+		)
+		(pin "12"
+			(uuid "3834abcc-d9c9-40c9-8044-9493d9f252b8")
+		)
+		(pin "13"
+			(uuid "d29add35-9f37-4655-94a2-9a3fb1b6e84e")
+		)
+		(pin "14"
+			(uuid "89bdd5c8-f575-44ab-94cb-8b583c753704")
+		)
+		(pin "15"
+			(uuid "f174cef7-4505-4991-83b0-aaee63444911")
+		)
+		(pin "16"
+			(uuid "529f0100-0dad-44ba-a8f2-b26568f815d5")
+		)
+		(pin "17"
+			(uuid "b60c7460-6d4d-4039-b9ee-7dc7d2da7593")
+		)
+		(pin "18"
+			(uuid "547fabf1-a09d-404b-92ba-09fd1d1615c7")
+		)
+		(pin "21"
+			(uuid "0c0a30b5-afe0-470f-bf5e-8204a052179f")
+		)
+		(pin "22"
+			(uuid "41f37118-6bcd-49eb-b7e6-1602d12d16cb")
+		)
+		(pin "23"
+			(uuid "08956285-6b1e-4d1e-b67f-bb79a4b71ac0")
+		)
+		(pin "24"
+			(uuid "276f688f-33cc-48d6-8474-c01d01696258")
+		)
+		(pin "25"
+			(uuid "a8a28dd0-2c4b-482e-8dca-f9760a7e93f4")
+		)
+		(pin "26"
+			(uuid "ce31ed0f-c4b5-4815-80f8-fc22b3425ef5")
+		)
+		(pin "27"
+			(uuid "8eb9a380-a0c7-438f-86ed-5183c588dbc1")
+		)
+		(pin "28"
+			(uuid "08b32b33-c865-4aa9-a71a-3c5f72b34817")
+		)
+		(pin "29"
+			(uuid "6049ea20-9f8a-4a81-b1c1-4befd72bc357")
+		)
+		(instances
+			(project "vco-1stmixer"
+				(path "/04396ba0-d297-4e3f-8e98-9afb6acc381f"
+					(reference "TB101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VCO_TUNE"
+		(at 284.48 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4f2fd800-c816-4941-b561-ee11e6f10f45")
+	)
+	(label "RF_IN"
+		(at 284.48 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9bf5257b-7d49-44ce-b712-b57cececee10")
+	)
+	(label "IF_OUT"
+		(at 284.48 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c0e26da-002e-423b-8fc2-d1eb05195b37")
+	)
+	(label "VCO_SAMPLE"
+		(at 284.48 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e9984c4-76e0-452f-a39f-8ff097da2bf3")
+	)
+	(label "VCO_OUT"
+		(at 284.48 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "598cb749-dd95-4f01-8a9d-87638368c54e")
+	)
+	(label "LO"
+		(at 284.48 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b1a32dd-88c5-4b40-abd1-a30ab8050905")
+	)
+	(label "MIX_OUT"
+		(at 284.48 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "37845e88-803d-4b14-9a14-2aef1466bbf0")
+	)
+	(label "IF_PAD"
+		(at 284.48 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a80f65f-81ec-4fe8-8582-bac8acc8558a")
+	)
+	(label "P_VCO"
+		(at 325.12 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf4cd2cc-11a4-43d7-b94b-a3dd982b5eb3")
+	)
+	(label "P_LO"
+		(at 325.12 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe166a80-8f50-46c6-9bab-a53acef0677d")
+	)
+	(label "P_SAMPLE"
+		(at 325.12 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53bc46e2-d19b-4a34-8827-c63ee43cf541")
+	)
+	(label "P_MIX"
+		(at 325.12 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f28a993-b796-4073-99a8-40c24c512b50")
+	)
+	(label "P_PAD"
+		(at 325.12 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf227592-7114-4b7a-b9c2-fee019ea455c")
+	)
+	(label "P_IF"
+		(at 325.12 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e4be6ff-56d3-4bf9-b844-afc8340053ce")
+	)
+	(label "P_LEAK"
+		(at 325.12 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2f9d091-6930-44d6-b917-c716ec3a3f26")
+	)
+	(label "LOSS_MIX"
+		(at 325.12 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21e0c377-7c62-4296-8b82-e78cb784dd01")
+	)
+	(label "GAIN_NET"
+		(at 325.12 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0c02c2b-b61c-4cc4-942b-ae714fc88655")
+	)
+	(label "VCO_TUNE"
+		(at 53.34 113.03 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99e503f1-658c-4005-bc77-1898087fa2c2")
+	)
+	(label "RF_IN"
+		(at 209.55 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42d8cc6d-4047-416e-ba01-22aaaeb44401")
+	)
+	(label "IF_OUT"
+		(at 127 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dacacc7a-938a-4ec1-9089-a0058a2574cb")
+	)
+	(label "VCO_SAMPLE"
+		(at 165.1 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92cff667-5367-4577-9f6a-d2388895d38b")
+	)
+	(label "VCO_OUT"
+		(at 85.09 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1b5c8dc-ee9d-4b7e-8b3d-56228051e7b3")
+	)
+	(label "LO"
+		(at 187.96 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9693bb24-0fce-4961-a0ce-ab62fefe5348")
+	)
+	(label "MIX_OUT"
+		(at 190.5 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b861cbc-3f1c-457c-bd59-ed2d098cb36a")
+	)
+	(label "IF_PAD"
+		(at 58.42 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d57e727-7f2f-49ac-aa03-d375d67badbb")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 284.48 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2131d03d-9bf8-417a-9128-58ef194d0e2b")
+		(property "Reference" "#PWR0125"
+			(at 284.48 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 284.48 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e9dac17-c5a3-4c37-b319-0a66346ddbfc")
+		)
+		(instances
+			(project "vco-1stmixer"
+				(path "/04396ba0-d297-4e3f-8e98-9afb6acc381f"
+					(reference "#PWR0125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "SIMULATION ONLY - not on the board"
+		(exclude_from_sim no)
+		(at 266.7 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0f31fee-d77d-491a-be5d-f5c055c21eda")
+	)
+	(text "Set in TB101: FRF = input frequency, whole MHz, 1 to 90\nPRF = input power, dBm. The VCO tunes to FRF + 110 MHz."
+		(exclude_from_sim no)
+		(at 266.7 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2177fbe-77f4-4da8-9c5f-99503e59b25f")
+	)
+	(text "Outputs on the right: 1 V = 1 dBm (or 1 dB).\nRead them at the END of the run."
+		(exclude_from_sim no)
+		(at 266.7 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9a69e0e-6557-4f24-b128-8c4aef32faba")
+	)
+	(text ".tran 0.1n 1.5u 0 0.1n"
+		(exclude_from_sim no)
+		(at 266.7 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e93c4a2-a874-4be3-aaf5-a0fb266a1ad9")
 	)
 	(sheet_instances
 		(path "/"

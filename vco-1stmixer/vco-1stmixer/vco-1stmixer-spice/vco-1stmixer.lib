@@ -1,0 +1,98 @@
+* Behavioral models for the VCO and 1st mixer board.
+* Typical 25 C figures from the Mini-Circuits data sheets. They are not
+* manufacturer SPICE models: use them for levels, loss and gain, not for
+* noise, matching, intermodulation or spurious predictions.
+
+* ---------------------------------------------------------------------------
+* POS-200 VCO. Frequency and output power follow the data sheet table.
+* Pins: VCC RFOUT GND VTUNE.  Draws 20 mA from VCC. 50 ohm output.
+.SUBCKT POS200 VCC OUT COM TUN
+RVT  TUN COM 1T
+RVCC VCC COM 600
+* phase in cycles = integral of frequency
+BPH  0 ph I = time > 0 ? 1e-3*pwl(V(TUN,COM), 1,90.12, 2,98.66, 3,106.58, 4,114.08, 5,121.62, 6,129.30, 7,137.10, 8,145.10, 9,152.95, 10,160.83, 11,168.47, 12,176.36, 13,183.96, 14,191.96, 15,200.00, 16,207.87) : 0
+CPH  ph 0 1n
+RPH  ph 0 1T
+BDB  db 0 V = pwl(V(TUN,COM), 1,10.31, 2,10.92, 3,11.06, 4,11.05, 5,10.97, 6,10.82, 7,10.71, 8,10.51, 9,10.31, 10,10.14, 11,9.94, 12,9.73, 13,9.53, 14,9.30, 15,9.06, 16,8.86)
+* open-circuit peak voltage is twice the voltage into 50 ohms
+BOUT e COM V = V(VCC,COM) > 8 ? 2*sqrt(0.1*10^(V(db)/10))*sin(6.283185307*(V(ph)-floor(V(ph)))) : 0
+ROUT e OUT 50
+.ENDS POS200
+
+* ---------------------------------------------------------------------------
+* MAV-11 amplifier. 12.7 dB gain at 100 MHz falling to 10.5 dB at 1 GHz,
+* output 1 dB compression +17.5 dBm, 5.5 V at 60 mA. 50 ohm input and output.
+* Pins: IN GND1 OUT GND2
+.SUBCKT MAV11 IN G1 OUT G2
+RG1  G1 0g 1m
+RG2  G2 0g 1m
+RIN  IN 0g 50
+RP   IN a 1k
+CP   a 0g 0.129p
+BOUT e 0g V = 2.5 - 8.66*V(a,0g)/(1+(abs(V(a,0g))*8.66/{VSAT})^4)^0.25
+ROUT e OUT 50
+.PARAM VSAT=5.25
+.ENDS MAV11
+
+* ---------------------------------------------------------------------------
+* TUF-1H+ level 17 mixer, 5.8 dB conversion loss with +17 dBm LO, 50 ohm
+* ports, LO leakage 48 dB down at RF and 45 dB down at IF. Works both ways.
+* Loss rises when the LO drive is low. Pins: RF IF GND LO
+.SUBCKT TUF1H RF IF COM LO
+RLO  LO COM 50
+BSW  sw 0 V = {K}*tanh(V(LO,COM)/0.7)
+RSW  sw 0 1k
+BRF  er COM V = 2*V(sw)*(V(IF,COM)-V(ei,COM)/2) + 2*0.00398*V(LO,COM)
+RRF  er RF 50
+BIF  ei COM V = 2*V(sw)*(V(RF,COM)-V(er,COM)/2) + 2*0.00562*V(LO,COM)
+RIF  ei IF 50
+.PARAM K=0.84
+.ENDS TUF1H
+
+* ---------------------------------------------------------------------------
+* Feedthrough capacitor (C111) and closed jumper (JP101)
+.SUBCKT FEEDTHRU A COM B
+R1 A m 5m
+R2 m B 5m
+C1 m COM 1n
+.ENDS FEEDTHRU
+.SUBCKT JUMPER A B
+R1 A B 10m
+.ENDS JUMPER
+
+* ---------------------------------------------------------------------------
+* TEST BENCH, simulation only. Set the analyzer input with two parameters:
+*   FRF = input frequency in MHz, a whole number from 1 to 90
+*   PRF = input power in dBm
+* It tunes the VCO to FRF + 110 MHz, drives RF In from 50 ohms, loads the
+* 1st IF and VCO Sample outputs with 50 ohms, and measures each stage.
+* Outputs read directly in dBm or dB: 1 volt = 1 dB.
+* The reading is valid at the END of the run: TSTOP = 1.5 us exactly.
+.SUBCKT DBMETER N OUT PARAMS: F=110
+B1 0 x I = time > 0.5u ? 1e-3*V(N)*cos(6.283185307e6*{F}*time) : 0
+C1 x 0 1n
+R1 x 0 1G
+B2 0 y I = time > 0.5u ? 1e-3*V(N)*sin(6.283185307e6*{F}*time) : 0
+C2 y 0 1n
+R2 y 0 1G
+* amplitude = 2*|integral|/elapsed time, power is into 50 ohms
+B3 OUT 0 V = time > 0.51u ? 10*log10(1e-15+10*(4e-12*(V(x)*V(x)+V(y)*V(y))/((time-0.5u)*(time-0.5u)))) : -100
+R3 OUT 0 1k
+.ENDS DBMETER
+
+.SUBCKT VCOBENCH CTRL RFIN IFOUT SAMPLE VCO LO MIX PAD COM P_VCO P_LO P_SAMPLE P_MIX P_PAD P_IF P_LEAK LOSS_MIX GAIN_NET PARAMS: FRF=50 PRF=-30
+BT  CTRL COM V = pwl({FRF+110}, 90.12,1, 98.66,2, 106.58,3, 114.08,4, 121.62,5, 129.30,6, 137.10,7, 145.10,8, 152.95,9, 160.83,10, 168.47,11, 176.36,12, 183.96,13, 191.96,14, 200.00,15, 207.87,16)
+BRF s COM V = 2*sqrt(0.1*10^({PRF}/10))*sin(6.283185307e6*{FRF}*time)
+RRF s RFIN 50
+RIF IFOUT COM 50
+RSM SAMPLE COM 50
+X1 VCO    P_VCO    DBMETER PARAMS: F={FRF+110}
+X2 LO     P_LO     DBMETER PARAMS: F={FRF+110}
+X3 SAMPLE P_SAMPLE DBMETER PARAMS: F={FRF+110}
+X4 MIX    P_MIX    DBMETER PARAMS: F=110
+X5 PAD    P_PAD    DBMETER PARAMS: F=110
+X6 IFOUT  P_IF     DBMETER PARAMS: F=110
+X7 IFOUT  P_LEAK   DBMETER PARAMS: F={FRF+110}
+BL LOSS_MIX COM V = {PRF} - V(P_MIX)
+BG GAIN_NET COM V = V(P_IF) - {PRF}
+.ENDS VCOBENCH

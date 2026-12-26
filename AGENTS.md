@@ -32,12 +32,12 @@ Use them in this order:
 | Board | Standalone project | Hierarchical sheet | Kanga schematic |
 |---|---|---|---|
 | Time base (done) | `timebase/timebase/` | `Timebase` | `Timebase_SCH.pdf` |
-| VCO and 1st mixer | `vco-1stmixer/vco-1stmixer/` | `vco-1stmixer` | `VCO_SCH.pdf` |
+| VCO and 1st mixer (done) | `vco-1stmixer/vco-1stmixer/` | `vco-1stmixer` | `VCO_SCH.pdf` |
 | 2nd mixer and 2nd LO | `2ndmixer-2ndlo/2ndmixer-2ndlo/` | `2ndmixer-2ndlo` | `Second_LO_SCH.pdf` |
 | IF and log amp | `if-and-log-amp/if-and-log-amp/` | `if_log_amplifier` | `IF_LOG_AMP_Sch.pdf` |
 | Resolution filters | `resolution-filters/resolution-filters/` | `Resolution Filters` | `RES_BW_FIL_Sch.pdf` |
-| 70 MHz low-pass | `70mhz-lpf/70mhz-lpf/` | `70mhz-lpfilter` | `70_MHZ_LPF_Sch.pdf` |
-| 110 MHz filter | `110mhz/` (PCB is empty) | `110_7mhz-filter` | `110_MHz_BPF_Sch.pdf` |
+| 70 MHz low-pass (done) | `70mhz-lpf/70mhz-lpf/` | `70mhz-lpfilter` | `70_MHZ_LPF_Sch.pdf` |
+| 110.7 MHz filter (done) | `110mhz/` (built ugly-style; no PCB, and its PCB file is empty on purpose) | `110_7mhz-filter` | `110_MHz_BPF_Sch.pdf` |
 | 15 V supply (done) | `15v-supply/` | `15v-power-supply` | None in that folder |
 | 2 dB divider | `2db-div/2db-div/` | `2db-div` | None; see `literature/2db-div-schematic.pdf` |
 
@@ -134,7 +134,7 @@ Then confirm that:
 - parts and connections on every other sheet are unchanged
 - the sheet has 0 ERC violations
 
-As of 2026-12-26 the full project has 56 ERC violations, none on the time base or 15 V supply sheets. Each finished board should lower that number.
+As of 2026-12-26 the full project has 50 ERC violations, none on the time base, 15 V supply, VCO, 70 MHz filter or 110.7 MHz filter sheets. Each finished board should lower that number.
 
 ### 7. Hand over
 
@@ -143,7 +143,7 @@ Tell the user what changed, what was checked, what remains and what they must do
 ## Revisions
 
 - Use the same revision and date in the schematic title block, the PCB title block and the hierarchical sheet. Use the same revision on the PCB silkscreen.
-- Choose a number higher than any used so far on the schematic, the PCB silkscreen or a manufactured board. These often disagree: the VCO board's schematic says rev 0 and its silkscreen says Rev. 2.
+- Choose a number higher than any used so far on the schematic, the PCB silkscreen or a manufactured board. These often disagree: the VCO board's schematic said rev 0 while its silkscreen said Rev. 2.
 - Use the date of the change.
 
 ## Techniques

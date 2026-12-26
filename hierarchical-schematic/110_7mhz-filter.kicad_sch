@@ -5,9 +5,9 @@
 	(uuid "f1cdff81-c4ff-469f-811d-3f62a1f269bd")
 	(paper "USLegal")
 	(title_block
-		(title "Spectrum Analyzer:110.7 MHz Filter")
-		(date "2022-08-23")
-		(rev "0")
+		(title "Spectrum Analyzer: 110.7 MHz Band Pass Filter")
+		(date "2026-12-26")
+		(rev "1")
 		(company "Andy McCann KA3KAF and Doug McCann KA3KAG")
 		(comment 2 "Terry White K7TAU")
 		(comment 3 "Wes Hayward W7ZOI")
@@ -1195,7 +1195,7 @@
 		(at 203.2 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1273,7 +1273,7 @@
 		(at 162.56 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1290,7 +1290,7 @@
 				)
 			)
 		)
-		(property "Value" ".092p"
+		(property "Value" "0.092p"
 			(at 162.5663 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1353,7 +1353,7 @@
 		(at 182.88 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1431,7 +1431,7 @@
 		(at 193.04 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1448,7 +1448,7 @@
 				)
 			)
 		)
-		(property "Value" ".092p"
+		(property "Value" "0.092p"
 			(at 193.0463 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1511,7 +1511,7 @@
 		(at 114.3 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1589,7 +1589,7 @@
 		(at 228.6 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1667,7 +1667,7 @@
 		(at 152.4 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1745,7 +1745,7 @@
 		(at 182.88 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1753,7 +1753,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a0b3227-5861-47cc-a592-120de958dcfe")
 		(property "Reference" "C604"
-			(at 185.42 119.2529 0)
+			(at 185.42 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1764,7 +1764,7 @@
 			)
 		)
 		(property "Value" "1p-10p"
-			(at 185.42 121.7929 0)
+			(at 185.42 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1807,6 +1807,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 182.88 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "="
+			(at 182.88 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "c=6.71p"
+			(at 185.42 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 182.88 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67e86209-81a8-40ad-a219-028bc19e82b2")
 		)
@@ -1827,7 +1871,7 @@
 		(at 127 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1905,7 +1949,7 @@
 		(at 152.4 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -1913,25 +1957,25 @@
 		(fields_autoplaced yes)
 		(uuid "81fcee7b-17ae-4840-bbb9-547c97718f92")
 		(property "Reference" "C602"
-			(at 154.94 119.2529 0)
+			(at 149.86 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "1p-10p"
-			(at 154.94 121.7929 0)
+			(at 149.86 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -1967,6 +2011,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 152.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "="
+			(at 152.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "c=7.26p"
+			(at 149.86 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 152.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7509ed74-b881-4185-895c-22a3b542a1bd")
 		)
@@ -1987,7 +2075,7 @@
 		(at 241.3 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2083,7 +2171,7 @@
 				)
 			)
 		)
-		(property "Value" "In"
+		(property "Value" "IF In"
 			(at 114.6174 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2164,7 +2252,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Out"
+		(property "Value" "IF Out"
 			(at 243.84 114.5931 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2228,7 +2316,7 @@
 		(at 228.6 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2310,7 +2398,7 @@
 		(at 139.7 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2370,6 +2458,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../110mhz/110mhz-spice/110mhz.lib"
+			(at 139.7 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "COIL300N"
+			(at 139.7 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 139.7 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 139.7 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3c50e512-a442-48de-9bc6-857b1e01ea55")
 		)
@@ -2390,7 +2522,7 @@
 		(at 171.45 120.65 180)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2452,6 +2584,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../110mhz/110mhz-spice/110mhz.lib"
+			(at 171.45 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "COIL300N"
+			(at 171.45 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 171.45 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 171.45 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f73cb8b9-ae38-4fbc-8403-2740c8644324")
 		)
@@ -2472,7 +2648,7 @@
 		(at 171.45 128.27 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2550,7 +2726,7 @@
 		(at 215.9 113.03 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2610,6 +2786,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "../110mhz/110mhz-spice/110mhz.lib"
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "COIL300N"
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=B"
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d1f41644-490e-4b96-901c-e64f450b9820")
 		)
@@ -2630,7 +2850,7 @@
 		(at 203.2 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2638,7 +2858,7 @@
 		(fields_autoplaced yes)
 		(uuid "dda1c16b-ff7e-43bb-9ac7-867cb4d3a6ed")
 		(property "Reference" "C606"
-			(at 205.74 119.2529 0)
+			(at 205.74 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2649,7 +2869,7 @@
 			)
 		)
 		(property "Value" "1p-10p"
-			(at 205.74 121.7929 0)
+			(at 205.74 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2692,6 +2912,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 203.2 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "="
+			(at 203.2 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "c=7.26p"
+			(at 205.74 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 203.2 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9831a6e4-26c8-445f-8ec3-83527c1d2146")
 		)
@@ -2712,7 +2976,7 @@
 		(at 127 120.65 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2788,5 +3052,58 @@
 				)
 			)
 		)
+	)
+	(polyline
+		(pts
+			(xy 157.48 105.41) (xy 157.48 135.89)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "104594cd-8c57-4a58-b9a8-ef8a8b6bdf48")
+	)
+	(polyline
+		(pts
+			(xy 199.39 105.41) (xy 199.39 135.89)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "db654ef7-2670-4265-8139-630df1a5ede4")
+	)
+	(text "Shield"
+		(exclude_from_sim no)
+		(at 153.67 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a63d82bf-ed6f-498d-bef3-e2f6b739c974")
+	)
+	(text "Shield"
+		(exclude_from_sim no)
+		(at 195.58 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "47d841c4-c40b-47f9-951f-ea09b88b9078")
+	)
+	(text "L601-L603: 300 nH, 11 turns #18 wire wound in the threads of a 1/4-20 screw (remove the screw).\nC603, C605: a short wire from each end section, through a hole in the shield, ending near L602. Adjust for bandwidth.\nC602, C604, C606: the c= values are the calculated settings for 110.7 MHz. Kanga lists 7.32, 6.79 and 7.32 pF for 110 MHz.\nUgly construction: there is no PCB for this filter."
+		(exclude_from_sim no)
+		(at 114.3 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6a653b7-602f-4994-a267-5e63aa990f29")
 	)
 )
