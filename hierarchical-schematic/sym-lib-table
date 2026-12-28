@@ -2,4 +2,6 @@
   (version 7)
   (lib (name "spectrum analyzer")(type "KiCad")(uri "${KIPRJMOD}/spectrum-analyzer-models/spectrum-analyzer-symbols/spectrum-analyzer.kicad_sym")(options "")(descr ""))
   (lib (name "vco-1stmixer")(type "KiCad")(uri "${KIPRJMOD}/../vco-1stmixer/vco-1stmixer/vco-1stmixer-models/vco-1stmixer-symbols/vco-1stmixer.kicad_sym")(options "")(descr ""))
+  (lib (name "2ndmixer-2ndlo")(type "KiCad")(uri "${KIPRJMOD}/../2ndmixer-2ndlo/2ndmixer-2ndlo/2ndmixer-2ndlo-models/2ndmixer-2ndlo-symbols/2ndmixer-2ndlo.kicad_sym")(options "")(descr ""))
+  (lib (name "if-log-amp")(type "KiCad")(uri "${KIPRJMOD}/../if-and-log-amp/if-and-log-amp/if-log-amp-models/if-log-amp-symbols/if-log-amp.kicad_sym")(options "")(descr ""))
 )

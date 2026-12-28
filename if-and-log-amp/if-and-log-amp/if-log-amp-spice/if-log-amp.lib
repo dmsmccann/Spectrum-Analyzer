@@ -1,0 +1,104 @@
+* Models for the IF and log amp board.
+* U301, U303, U304 and U305 use manufacturer or published models kept in
+* their own files in this folder. The AD8307 model here is approximate: it is
+* built from data sheet figures and covers level, slope and settling only.
+
+* ---------------------------------------------------------------------------
+* Q301, 2N3904. Pins: E B C
+.MODEL QM3904 NPN(IS=6.734F XTI=3 EG=1.11 VAF=74.03 BF=416.4 NE=1.259
++ ISE=6.734F IKF=66.78M XTB=1.5 BR=0.7371 NC=2 ISC=0 IKR=0 RC=1 CJC=3.638P
++ MJC=0.3085 VJC=0.75 FC=0.5 CJE=4.493P MJE=0.2593 VJE=0.75 TR=239.5N
++ TF=301.2P ITF=0.4 VTF=4 XTF=2 RB=10)
+.SUBCKT Q2N3904 E B C
+Q1 C B E QM3904
+.ENDS Q2N3904
+
+* D301, 1N4148. Pins: K A
+.MODEL DM4148 D(IS=2.52N RS=0.568 N=1.752 BV=100 IBV=0.1M CJO=4P M=0.4 TT=20N)
+.SUBCKT D1N4148 K A
+D1 A K DM4148
+.ENDS D1N4148
+
+* ---------------------------------------------------------------------------
+* T301: 8 turn primary, 2 turn secondary on an FT37-43 core (about 350 nH per
+* turn squared). Pins: 1 and 3 = 8 turns, 2 and 4 = 2 turns.
+.SUBCKT XFMR82 P1 S1 P2 S2
+L1 P1 x 22.4u
+L2 S1 y 1.4u
+K1 L1 L2 0.99
+R1 x P2 0.1
+R2 y S2 0.05
+.ENDS XFMR82
+
+* L301: wound inductor with an unloaded Q of about 250 at 10.7 MHz.
+* L is in uH.
+.SUBCKT COILQ A B PARAMS: L=0.9
+L1 A x {L*1u}
+R1 x B {L*0.269}
+.ENDS COILQ
+
+* C313 trimmer. SET is the setting in pF. Outer pins are both ground.
+.SUBCKT TRIM R1 S R2 PARAMS: SET=15
+C1 S R1 {SET*1p}
+R1 R1 R2 1m
+.ENDS TRIM
+
+* R1, the IF gain control. SET runs from 0 (minimum gain) to 1 (maximum).
+.SUBCKT GAINPOT HI W LO PARAMS: SET=0.5
+R1 HI W {10k*(1-SET)+1}
+R2 W LO {10k*SET+1}
+.ENDS GAINPOT
+
+* Feedthrough capacitors, C in nF
+.SUBCKT FEEDTHRU A COM B PARAMS: C=1
+R1 A m 5m
+R2 m B 5m
+C1 m COM {C*1n}
+.ENDS FEEDTHRU
+
+* ---------------------------------------------------------------------------
+* U302, AD8307: 25 mV per dB, zero output at -84 dBm (50 ohm sine wave),
+* 1.1k and 1.4 pF input, 2 uA per dB into 12.5k at the output.
+* Pins: INM COM OFS OUT INT ENB VPS INP
+.SUBCKT AD8307M INM COM OFS OUT INT ENB VPS INP
+RIN INP INM 1.1k
+CIN INP INM 1.4p
+RB1 INP bias 100k
+RB2 INM bias 100k
+BB bias COM V = V(VPS,COM)/2
+RSUP VPS COM 625
+* mean square of the input, 0.3 us average
+BSQ sq 0 V = V(INP,INM)*V(INP,INM)*1e6
+RSQ sq av 1k
+CSQ av 0 300p
+* dBm in 50 ohms = 10*log10(mean square / 50 * 1000), smooth floor at -78 dBm
+BOUT COM OUT I = 2u*(10*log10(20*(1e-6*abs(V(av))+7.9e-10))+84)
+ROUT OUT COM 12.5k
+ROFS OFS COM 100Meg
+RINT INT COM 100Meg
+RENB ENB COM 100k
+.ENDS AD8307M
+
+* ---------------------------------------------------------------------------
+* TEST BENCH, simulation only.
+*   F   = signal frequency in MHz (10.7)
+*   PIN = signal power into the board in dBm
+* It drives the input from 50 ohms and loads the output with a 10k calibration
+* pot. P_LOG is the level at the AD8307 as it reads it (1 V = 1 dBm).
+* GAIN is P_LOG minus PIN (1 V = 1 dB). Read them at the END of the run.
+* In an AC run, the dB value of V(LOG_IN) is the gain directly.
+.SUBCKT IFBENCH IFIN LOGIN OUT COM P_LOG GAIN PARAMS: F=10.7 PIN=-50
+VS s COM DC 0 AC 2 SIN(0 {2*sqrt(0.1*10^(PIN/10))} {F*1e6})
+RS s IFIN 50
+RL OUT COM 10k
+* remove the DC bias, then average the square
+CH LOGIN h 1p
+RH h 0 1Meg
+BSQ sq 0 V = V(h)*V(h)*1e6
+RSQ sq av 1k
+CSQ av 0 500p
+BP P_LOG 0 V = 10*log10(20*(1e-6*abs(V(av))+1e-15))
+RP P_LOG 0 1k
+BG GAIN 0 V = V(P_LOG)-{PIN}
+RG GAIN 0 1k
+.ENDS IFBENCH

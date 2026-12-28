@@ -1,0 +1,159 @@
+* Models for the 2nd mixer and 2nd LO board.
+* U201, U202, Q202 and Y201 are approximate models built from data sheet
+* figures. They are not manufacturer SPICE models: use them for bias, levels,
+* loss and gain, not for noise, intermodulation or spurious predictions.
+
+* ---------------------------------------------------------------------------
+* Q201, 2N5179: Central Semiconductor's own model, in its own file. The case
+* has its own lead, which is grounded.
+.include 2N5179.LIB
+.SUBCKT Q2N5179 E B C CASE
+Q1 C B E 2N5179
+C1 C CASE 0.5p
+.ENDS Q2N5179
+
+* ---------------------------------------------------------------------------
+* Q202, 2N5109: gain 40-120 and fT about 1.2 GHz at 50 mA, 3.5 pF maximum
+* collector to base capacitance at 15 V.
+.MODEL 2N5109 NPN(IS=1.2E-14 BF=80 VAF=100 IKF=0.4 ISE=1E-13 NE=1.6 BR=4 RB=4
++ RE=0.3 RC=1.5 CJE=12P VJE=0.75 MJE=0.33 CJC=7P VJC=0.75 MJC=0.33 TF=0.11N TR=10N)
+* Q202 pins: E B C. The case is the collector and must not touch ground.
+.SUBCKT Q2N5109 E B C
+Q1 C B E 2N5109
+.ENDS Q2N5109
+
+* ---------------------------------------------------------------------------
+* MAV-11 amplifier. 12.7 dB gain at 100 MHz falling to 10.5 dB at 1 GHz,
+* output 1 dB compression +17.5 dBm, 5.5 V at 60 mA. 50 ohm input and output.
+* Pins: IN GND1 OUT GND2
+.SUBCKT MAV11 IN G1 OUT G2
+RG1  G1 0g 1m
+RG2  G2 0g 1m
+RIN  IN 0g 50
+RP   IN a 1k
+CP   a 0g 0.129p
+BOUT e 0g V = 2.5 - 8.66*V(a,0g)/(1+(abs(V(a,0g))*8.66/{VSAT})^4)^0.25
+ROUT e OUT 50
+.PARAM VSAT=5.25
+.ENDS MAV11
+
+* ---------------------------------------------------------------------------
+* U202, ADE-1HW+ level 17 mixer: 6.0 dB typical conversion loss with +17 dBm
+* LO, 50 ohm ports. (An ADE-1H+ is typically 5.3 dB.) Loss rises when the LO
+* drive is low. Pins: GND IF RF GND GND LO
+.SUBCKT ADE1HW G1 IF RF G4 G5 LO
+RG1  G1 COM 1m
+RG4  G4 COM 1m
+RG5  G5 COM 1m
+RLO  LO COM 50
+BSW  sw 0 V = {K}*tanh(V(LO,COM)/0.7)
+RSW  sw 0 1k
+BRF  er COM V = 2*V(sw)*(V(IF,COM)-V(ei,COM)/2)
+RRF  er RF 50
+BIF  ei COM V = 2*V(sw)*(V(RF,COM)-V(er,COM)/2)
+RIF  ei IF 50
+.PARAM K=0.825
+.ENDS ADE1HW
+
+* ---------------------------------------------------------------------------
+* Y201, 100 MHz fifth overtone crystal at series resonance: 40 ohms, 6 pF
+* holder capacitance (which L202 tunes out). The motional arm is scaled to a
+* Q of about 500 so that the oscillator starts in microseconds. A real crystal
+* has a Q near 50000. So do not use this for starting time, frequency accuracy
+* or phase noise.
+.SUBCKT XTAL100 A B
+C0 A B 6p
+RM A X 40
+LM X Y 31.831u
+CM Y B 79.577f
+* a very small pulse starts the oscillator
+I1 A B PULSE(0 1m 1n 1n 1n 4n)
+.ENDS XTAL100
+
+* ---------------------------------------------------------------------------
+* C299 trimmer. SET is the setting in pF.
+.SUBCKT TRIM R1 S R2 PARAMS: SET=40
+C1 S R1 {SET*1p}
+R1 R1 R2 1m
+.ENDS TRIM
+
+* T201: 10 bifilar turns on FT37-43, about 35 uH per winding.
+* Pins: 1 = supply end, 2 = tap (output), 3 = collector end
+.SUBCKT BIFILAR A T B
+L1 A x 35u
+L2 T y 35u
+K1 L1 L2 0.998
+R1 x T 0.1
+R2 y B 0.1
+.ENDS BIFILAR
+
+* Feedthrough capacitor (C298) and closed jumper (JP201)
+.SUBCKT FEEDTHRU A COM B
+R1 A m 5m
+R2 m B 5m
+C1 m COM 1n
+.ENDS FEEDTHRU
+.SUBCKT JUMPER A B
+R1 A B 10m
+.ENDS JUMPER
+
+* ---------------------------------------------------------------------------
+* TEST BENCH, simulation only. Set the input with two parameters:
+*   FRF = 1st IF frequency in MHz (110.7)
+*   PRF = 1st IF power in dBm
+* It drives RF In from 50 ohms, loads the IF output with 50 ohms, and measures
+* each stage. 1 volt = 1 dB, 1 dBm, or for F_LO, 1 MHz.
+* The readings settle after the oscillator has started. Read the END of the run.
+.SUBCKT DBMETER N OUT PARAMS: F=100
+* mixes down to zero, then three 0.1 us low pass sections
+B1 a0 0 V = V(N)*cos(6.283185307e6*{F}*time)
+B2 b0 0 V = V(N)*sin(6.283185307e6*{F}*time)
+Ra1 a0 a1 1k
+Ca1 a1 0 100p
+Ea1 a1b 0 a1 0 1
+Ra2 a1b a2 1k
+Ca2 a2 0 100p
+Ea2 a2b 0 a2 0 1
+Ra3 a2b a3 1k
+Ca3 a3 0 100p
+Rb1 b0 b1 1k
+Cb1 b1 0 100p
+Eb1 b1b 0 b1 0 1
+Rb2 b1b b2 1k
+Cb2 b2 0 100p
+Eb2 b2b 0 b2 0 1
+Rb3 b2b b3 1k
+Cb3 b3 0 100p
+* amplitude = 2*magnitude, power is into 50 ohms
+B3 OUT 0 V = 10*log10(1e-15+40*(V(a3)*V(a3)+V(b3)*V(b3)))
+R3 OUT 0 1k
+.ENDS DBMETER
+.SUBCKT FMETER N OUT
+B1 a 0 V = V(N)*cos(6.283185307e8*time)
+B2 b 0 V = V(N)*sin(6.283185307e8*time)
+RA1 a a1 1k
+CA1 a1 0 50p
+BA2 a2i 0 V = V(a1)
+RA2 a2i a2 1k
+CA2 a2 0 50p
+RB1 b b1 1k
+CB1 b1 0 50p
+BB2 b2i 0 V = V(b1)
+RB2 b2i b2 1k
+CB2 b2 0 50p
+* rate of change of phase, relative to 100 MHz
+B3 OUT 0 V = 100 + 3.183099*(V(b2)*V(a1)-V(a2)*V(b1))/(V(a2)*V(a2)+V(b2)*V(b2)+1e-12)
+R3 OUT 0 1k
+.ENDS FMETER
+.SUBCKT MIXBENCH RFIN IFOUT LO MIX COM P_LO F_LO P_MIX P_IF LOSS_MIX GAIN_NET PARAMS: FRF=110.7 PRF=-35
+BRF s COM V = 2*sqrt(0.1*10^({PRF}/10))*sin(6.283185307e6*{FRF}*time)
+RRF s RFIN 50
+RIF IFOUT COM 50
+X1 LO    P_LO  DBMETER PARAMS: F=100
+X2 LO    F_LO  FMETER
+X3 MIX   P_MIX DBMETER PARAMS: F={FRF-100}
+X4 IFOUT P_IF  DBMETER PARAMS: F={FRF-100}
+* 1.75 dB allows for the diplexer, which is not 50 ohms at 10.7 MHz
+BL LOSS_MIX COM V = {PRF} - V(P_MIX) + 1.75
+BG GAIN_NET COM V = V(P_IF) - {PRF}
+.ENDS MIXBENCH

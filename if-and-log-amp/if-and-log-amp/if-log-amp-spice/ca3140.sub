@@ -2,9 +2,9 @@
 *a Device model created by analog_uprev for ca3140 on Thu Mar 1 18:48:14 IST 2001
 * CONNECTIONS:   NON-INVERTING INPUT
 *                | INVERTING INPUT
-*                | | POSITIVE POWER SUPPLY
-*                | | | NEGATIVE POWER SUPPLY
-*                | | | | OUTPUT
+*                | | OUTPUT
+*                | | | POSITIVE POWER SUPPLY
+*                | | | | NEGATIVE POWER SUPPLY
 *                | | | | |
 
 .subckt ca3140  1 36 15 20 12
