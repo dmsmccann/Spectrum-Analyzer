@@ -33,8 +33,8 @@ Use them in this order:
 |---|---|---|---|
 | Time base (done) | `timebase/timebase/` | `Timebase` | `Timebase_SCH.pdf` |
 | VCO and 1st mixer (done) | `vco-1stmixer/vco-1stmixer/` | `vco-1stmixer` | `VCO_SCH.pdf` |
-| 2nd mixer and 2nd LO | `2ndmixer-2ndlo/2ndmixer-2ndlo/` | `2ndmixer-2ndlo` | `Second_LO_SCH.pdf` |
-| IF and log amp | `if-and-log-amp/if-and-log-amp/` | `if_log_amplifier` | `IF_LOG_AMP_Sch.pdf` |
+| 2nd mixer and 2nd LO (done) | `2ndmixer-2ndlo/2ndmixer-2ndlo/` | `2ndmixer-2ndlo` | `Second_LO_SCH.pdf` |
+| IF and log amp (done) | `if-and-log-amp/if-and-log-amp/` | `if_log_amplifier` | `IF_LOG_AMP_Sch.pdf` |
 | Resolution filters | `resolution-filters/resolution-filters/` | `Resolution Filters` | `RES_BW_FIL_Sch.pdf` |
 | 70 MHz low-pass (done) | `70mhz-lpf/70mhz-lpf/` | `70mhz-lpfilter` | `70_MHZ_LPF_Sch.pdf` |
 | 110.7 MHz filter (done) | `110mhz/` (built ugly-style; no PCB, and its PCB file is empty on purpose) | `110_7mhz-filter` | `110_MHz_BPF_Sch.pdf` |
@@ -43,7 +43,7 @@ Use them in this order:
 
 The Kanga folder also has PCB drawings (`*_PCB.pdf`) for several boards, a block diagram and construction notes. Only the time base drawing has been compared so far.
 
-`if-and-log-amp/` also holds an older `6-22-if-and-log-amp` project. Confirm which one is current before starting.
+`if-and-log-amp/` also holds an older `6-22-if-and-log-amp` project (Rev 0.0). It is not the current one.
 
 ## Tools
 
@@ -71,8 +71,9 @@ kicad-cli pcb render --side top -o top.png board.kicad_pcb
 2. Render the Kanga PDF large enough to read every value and pin number.
 3. Check every connection, value, diode direction, electrolytic polarity and op amp pin.
 4. Check supply and decoupling paths separately. They are easy to miss: on the time base, R428 was fed from after R404 instead of from +15 V.
-5. Sort the differences into **errors** and **harmless differences**, such as swapped reference numbers, reversed pot pin numbering or an allowed alternative value.
-6. Compare the hierarchical sheet too. It can have different errors.
+5. Check each transistor's power, voltage and current against its data sheet, and check for DC on connections between boards. Kanga's drawing can be wrong: on the 2nd mixer it shows a 2N5179 at 3 times its power rating and omits the output capacitor that QST has.
+6. Sort the differences into **errors** and **harmless differences**, such as swapped reference numbers, reversed pot pin numbering or an allowed alternative value.
+7. Compare the hierarchical sheet too. It can have different errors.
 
 ### 2. Correct the schematic
 
@@ -134,7 +135,7 @@ Then confirm that:
 - parts and connections on every other sheet are unchanged
 - the sheet has 0 ERC violations
 
-As of 2026-12-26 the full project has 50 ERC violations, none on the time base, 15 V supply, VCO, 70 MHz filter or 110.7 MHz filter sheets. Each finished board should lower that number.
+As of 2026-12-28 the full project has 27 ERC violations, none on the time base, 15 V supply, VCO, 70 MHz filter, 110.7 MHz filter, 2nd mixer or IF and log amp sheets. Each finished board should lower that number.
 
 ### 7. Hand over
 
@@ -162,6 +163,8 @@ for net in re.split(r"\(net\s", text.split("(nets", 1)[1])[1:]:
 **Compare connections, not net names.** Net names change with labels and KiCad versions. Treat each net as a set of pins and compare the sets.
 
 **Compare a PCB with a schematic** by loading the board with `pcbnew` and reading `pad.GetNetname()` for every pad. Report schematic nets that are split on the board, and board nets that join separate schematic nets.
+
+**Saving a board from `pcbnew` Python can strip the design rules from the `.kicad_pro` file.** Restore the original project file before running DRC, and never copy the stripped one back.
 
 **Edit KiCad files as text with care.** Keep the line endings, match whole parenthesized blocks and check the number of replacements before saving.
 
