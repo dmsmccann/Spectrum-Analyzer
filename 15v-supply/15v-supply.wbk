@@ -22,23 +22,18 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(247, 129, 191)",
-          "signal": "V(/+15_REGULATED)",
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/TRAN_OUT1)",
           "trace_type": 257
         },
         {
-          "color": "rgb(102, 194, 165)",
-          "signal": "V(/-15_REGULATED)",
+          "color": "rgb(77, 175, 74)",
+          "signal": "V(/TRAN_OUT2)",
           "trace_type": 257
         },
         {
-          "color": "rgb(141, 160, 203)",
-          "signal": "V(/7815_IN)",
-          "trace_type": 257
-        },
-        {
-          "color": "rgb(255, 217, 47)",
-          "signal": "V(/7915_IN)",
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(GND)",
           "trace_type": 257
         }
       ]

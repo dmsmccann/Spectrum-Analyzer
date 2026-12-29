@@ -14,6 +14,12 @@ These corrections are for the manufactured **Rev 0.0** 15 V supply board (PCB fi
 
 All directions are for the **component side, with the board text upright and the connectors at the top**.
 
+## Built board status
+
+**Working as designed, 2026-12-29.** Our built board gives +15 V and -15 V at J902.
+
+It first had no +15 V at J902, although U901 had +23.1 V at its input and +15 V at its output. If yours does the same, look for an open joint or track between U901 and J902 before replacing U901.
+
 ## Check which board you have
 
 Some later design files also say "Rev 0.0" but have a different fault, so test the board itself. With power off, measure from the **square** pad of D901 (beside the "K"):
