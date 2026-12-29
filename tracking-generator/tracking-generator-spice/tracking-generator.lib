@@ -1,0 +1,148 @@
+* Models for the K3NHI/K5IRK simple tracking generator.
+* U1, U2, D1 and Q1 are approximate models built from typical data sheet
+* figures. They are not manufacturer models. Use them for bias, level, tuning
+* and flatness, not for noise, spurious signals or intermodulation.
+
+* ---------------------------------------------------------------------------
+* PN5179. The commonly distributed National/Fairchild 2N5179 model. Pins: C B E
+* The Central Semiconductor model used on the 2nd mixer board is not suitable
+* here: it becomes far too slow at the 20 mA used in this circuit.
+.MODEL QM5179 NPN(IS=69.28E-18 XTI=3 EG=1.11 VAF=100 BF=282.1 NE=1.177
++ ISE=69.28E-18 IKF=22.03M XTB=1.5 BR=1.176 NC=2 ISC=0 IKR=0 RC=4 CJC=1.042P
++ MJC=0.2468 VJC=0.75 FC=0.5 CJE=1.52P MJE=0.3223 VJE=0.75 TR=1.588N
++ TF=135.6P ITF=0.27 VTF=10 XTF=30 RB=10)
+.SUBCKT PN5179 C B E
+Q1 C B E QM5179
+.ENDS PN5179
+
+* MPSH81, PNP, fT 600 MHz minimum, 0.85 pF maximum Ccb. Pins: C B E
+.MODEL QMH81 PNP(IS=1E-15 BF=80 VAF=60 IKF=40M ISE=1E-14 NE=1.6 BR=4 RB=20
++ RE=0.5 RC=5 CJE=2P VJE=0.75 MJE=0.33 CJC=1.3P VJC=0.75 MJC=0.33 TF=0.16N TR=10N)
+.SUBCKT MPSH81 C B E
+Q1 C B E QMH81
+.ENDS MPSH81
+
+* ---------------------------------------------------------------------------
+* NE602 mixer and oscillator: 2.4 mA supply current, 1.5k input and output
+* resistance, and about 17 dB conversion gain in the data sheet circuit.
+* Includes 1.5 pF of stray capacitance at OSCB.
+.SUBCKT NE602 INA INB GND OUTA OUTB OSCB OSCE VCC
+RA INA vb 1.5k
+RB INB vb 1.5k
+CA INA GND 3p
+CB INB GND 3p
+VB vb GND 1.4
+RLA VCC OUTA 1.5k
+RLB VCC OUTB 1.5k
+COA OUTA GND 1.5p
+COB OUTB GND 1.5p
+* oscillator transistor
+.MODEL QMOSC NPN(IS=1E-16 BF=100 VAF=50 RB=30 CJE=0.3P CJC=0.2P TF=30P)
+Q1 VCC OSCB OSCE QMOSC
+RBB VCC OSCB 18k
+REE OSCE GND 25k
+CS OSCB GND 1.5p
+* oscillator signal with its DC removed
+E1 o1 GND OSCB GND 1
+C1 o1 o2 100p
+R1 o2 GND 10k
+B1 GND ma I = 1m*tanh(V(INB,INA)/0.052)*tanh(V(o2,GND)/0.05)
+RM ma GND 1
+BA OUTA GND I = 0.8m + 0.8*V(ma,GND)
+BB OUTB GND I = 0.8m - 0.8*V(ma,GND)
+I2 VCC GND 0.6m
+* a very small pulse starts the oscillator
+I1 GND OSCB PULSE(0 20u 1n 1n 1n 4n)
+.ENDS NE602
+
+* ---------------------------------------------------------------------------
+* 78L06. Pins: OUT GND IN. Drops out 1.7 V above the output.
+.SUBCKT REG78L06 OUT GND IN
+BREG r GND V = max(0, min(6, V(IN,GND)-1.7))
+VS r s 0
+RO s OUT 0.5
+FIN IN GND VS 1
+IQ IN GND 3m
+.ENDS REG78L06
+
+* ---------------------------------------------------------------------------
+* MV209 varactor: 29 pF at 3 V, 5.1 pF at 25 V. Pins: K A
+.SUBCKT MV209 K A
+D1 A x DMV
+RS x K 0.5
+.MODEL DMV D(IS=1E-14 CJO=122P VJ=0.75 M=0.894 BV=35)
+.ENDS MV209
+
+* Trimmer capacitor. SET is the setting in pF.
+.SUBCKT TRIM A B PARAMS: SET=4
+C1 A B {SET*1p}
+R1 A B 100Meg
+.ENDS TRIM
+
+* RV1. POS=0 is the ground (pin 3) end, POS=1 the +6 V (pin 1) end.
+.SUBCKT POT A W B PARAMS: POS=0.5
+R1 A W {10k*(1-POS)+1}
+R2 W B {10k*POS+1}
+.ENDS POT
+
+* Inductor. L in nH, Q is its quality factor at F MHz.
+.SUBCKT COIL A B PARAMS: L=100 Q=50 F=70
+L1 A x {L*1n}
+R1 x B {6.283185e-3*L*F/Q}
+.ENDS COIL
+
+* Feedthrough capacitor (C18)
+.SUBCKT FEEDTHRU A COM B
+R1 A m 5m
+R2 m B 5m
+C1 m COM 0.01u
+.ENDS FEEDTHRU
+
+* ---------------------------------------------------------------------------
+* TEST BENCH, simulation only. It stands in for the analyzer and power supply:
+*   +15   = 15 V supply
+*   VCO   = the analyzer's VCO sample, PVCO dBm from 50 ohms
+*   OUT   = 50 ohm load
+*   OSC   = listens to the 110.7 MHz oscillator without loading it
+* The VCO tunes the analyzer from F1 to F2 MHz between T1 and T2 microseconds.
+* Readings: P_OUT, 1 V = 1 dBm. F_TUNE, F_OUT and F_OSC, 1 V = 1 MHz.
+.SUBCKT TGBENCH P15 VCO OUT OSC COM P_OUT F_TUNE F_OUT F_OSC PARAMS: F1=1 F2=90 T1=5 T2=30 PVCO=-4.7 FIF=110.7
+.PARAM K={(F2-F1)/(T2-T1)}
+V15 P15 COM 15
+BR ra 0 V = min(max(time*1e6-T1,0),T2-T1)
+BE re 0 V = max(time*1e6-T2,0)
+BP ph 0 V = F1*time*1e6 + K*V(ra)*V(ra)/2 + K*(T2-T1)*V(re)
+BV vs COM V = {2*sqrt(0.1*10^(PVCO/10))}*sin(6.283185307*(FIF*time*1e6+V(ph)))
+RV vs VCO 50
+RL OUT COM 50
+* tuned frequency, delayed by the same amount as the power meter
+BF ft0 0 V = F1 + K*V(ra)
+RF1 ft0 ft1 1k
+CF1 ft1 0 200p
+EF1 ft1b 0 ft1 0 1
+RF2 ft1b F_TUNE 1k
+CF2 F_TUNE 0 200p
+* output power: average of the voltage squared
+BS s0 0 V = V(OUT,COM)*V(OUT,COM)
+RS1 s0 s1 1k
+CS1 s1 0 200p
+ES1 s1b 0 s1 0 1
+RS2 s1b s2 1k
+CS2 s2 0 200p
+BPO P_OUT 0 V = 10*log10(1e-9+max(V(s2),0)*20)
+* oscillator frequency, from its rate of change of phase
+BA a 0 V = V(OSC,COM)*cos(6.283185307e6*FIF*time)
+BB b 0 V = V(OSC,COM)*sin(6.283185307e6*FIF*time)
+RA1 a a1 1k
+CA1 a1 0 80p
+EA2 a1b 0 a1 0 1
+RA2 a1b a2 1k
+CA2 a2 0 80p
+RB1 b b1 1k
+CB1 b1 0 80p
+EB2 b1b 0 b1 0 1
+RB2 b1b b2 1k
+CB2 b2 0 80p
+BO F_OSC 0 V = FIF + 1.98943679*(V(b2)*V(a1)-V(a2)*V(b1))/(V(a2)*V(a2)+V(b2)*V(b2)+1e-9)
+BT F_OUT 0 V = FIF+V(F_TUNE)-V(F_OSC)
+.ENDS TGBENCH

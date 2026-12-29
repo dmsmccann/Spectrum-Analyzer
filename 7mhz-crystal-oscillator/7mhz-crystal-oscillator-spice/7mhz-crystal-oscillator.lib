@@ -1,0 +1,71 @@
+* Models for the 7 MHz crystal oscillator (spectrum analyzer calibrator).
+
+* ---------------------------------------------------------------------------
+* Q1, 2N3904. Pins: E B C
+.MODEL QM3904 NPN(IS=6.734F XTI=3 EG=1.11 VAF=74.03 BF=416.4 NE=1.259
++ ISE=6.734F IKF=66.78M XTB=1.5 BR=0.7371 NC=2 ISC=0 IKR=0 RC=1 CJC=3.638P
++ MJC=0.3085 VJC=0.75 FC=0.5 CJE=4.493P MJE=0.2593 VJE=0.75 TR=239.5N
++ TF=301.2P ITF=0.4 VTF=4 XTF=2 RB=10)
+.SUBCKT Q2N3904 E B C
+Q1 C B E QM3904
+.ENDS Q2N3904
+
+* ---------------------------------------------------------------------------
+* Y1, 7 MHz fundamental crystal.
+*   RS   = series resistance in ohms. A good crystal is about 5 to 20 ohms.
+*   FAST = how many times faster than a real crystal it starts. The motional
+*          inductance is divided, and its capacitance multiplied, by FAST.
+* Resonance and RS do not change with FAST, so the output level is right, but
+* starting time and the small shift above series resonance are not: starting is
+* FAST times too quick and the shift FAST times too large.
+* The inductance and capacitances (26 mH, 19.6 fF, 6.2 pF) are from the
+* original xtal.lib. They put series resonance at 7.0503 MHz.
+.SUBCKT XTAL7 A B PARAMS: RS=10 FAST=100
+C0 A B 6.2p
+LM A X {26m/FAST}
+CM X Y {19.6f*FAST}
+RM Y B {RS}
+* a very small pulse starts the oscillator
+I1 A B PULSE(0 1m 1n 1n 1n 20n)
+.ENDS XTAL7
+
+* ---------------------------------------------------------------------------
+* SW1. ON=1 is closed, ON=0 is open.
+.SUBCKT SWITCH A B PARAMS: ON=1
+R1 A B {1e9-ON*(1e9-0.01)}
+.ENDS SWITCH
+
+* ---------------------------------------------------------------------------
+* TEST BENCH, simulation only. It loads the output with 50 ohms and measures
+* the power at 7, 14 and 21 MHz. 1 volt = 1 dBm.
+* F is close to the simulated frequency in MHz. The meters are about 1 MHz
+* wide, so it does not need to be exact.
+.SUBCKT DBM N COM OUT PARAMS: F=7.07
+B1 a0 0 V = V(N,COM)*cos(6.283185307e6*{F}*time)
+B2 b0 0 V = V(N,COM)*sin(6.283185307e6*{F}*time)
+Ra1 a0 a1 1k
+Ca1 a1 0 300p
+Ea1 a1b 0 a1 0 1
+Ra2 a1b a2 1k
+Ca2 a2 0 300p
+Ea2 a2b 0 a2 0 1
+Ra3 a2b a3 1k
+Ca3 a3 0 300p
+Rb1 b0 b1 1k
+Cb1 b1 0 300p
+Eb1 b1b 0 b1 0 1
+Rb2 b1b b2 1k
+Cb2 b2 0 300p
+Eb2 b2b 0 b2 0 1
+Rb3 b2b b3 1k
+Cb3 b3 0 300p
+* amplitude = 2*magnitude, power is into 50 ohms. The floor is -80 dBm.
+B3 OUT 0 V = 10*log10(1e-8+40*(V(a3)*V(a3)+V(b3)*V(b3)))
+R3 OUT 0 1k
+.ENDS DBM
+.SUBCKT CALBENCH IN COM P7 P14 P21 PARAMS: F=7.07
+RL IN COM 50
+X1 IN COM P7 DBM F={F}
+X2 IN COM P14 DBM F={2*F}
+X3 IN COM P21 DBM F={3*F}
+.ENDS CALBENCH

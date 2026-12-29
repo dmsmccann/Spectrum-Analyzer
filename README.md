@@ -16,7 +16,7 @@ The W7ZOI Spectrum Analyzer is a superheterodyne spectrum analyzer designed for 
 - **Modular Design**: Hierarchical schematic organization for easy understanding and modification
 - **Complete Implementation**: Includes all necessary subsystems:
   - VCO and 1st Mixer
-  - 110 MHz / 7 MHz Filter sections
+  - 110.7 MHz Band-pass Filter
   - IF and Log Amplifier
   - 2nd Mixer and 2nd LO
   - Resolution Filters
@@ -29,15 +29,16 @@ The W7ZOI Spectrum Analyzer is a superheterodyne spectrum analyzer designed for 
 
 ```text
 ├── hierarchical-schematic/     # Main hierarchical schematic files
-├── 110mhz/                    # 110 MHz filter module
+├── 110mhz/                    # 110.7 MHz filter module
 ├── 15v-supply/                # Power supply module
 ├── 2db-div/                   # 2dB divider module
 ├── 2ndmixer-2ndlo/           # 2nd mixer and LO module
 ├── 70mhz-lpf/                # 70 MHz low-pass filter
-├── 7mhz-crystal-oscillator/  # 7 MHz crystal oscillator
+├── 7mhz-crystal-oscillator/  # 7 MHz calibration oscillator
 ├── if-and-log-amp/           # IF and log amplifier
 ├── resolution-filters/        # Resolution filter bank
 ├── timebase/                 # Timebase generation
+├── system-model/             # Simplified simulation of the whole analyzer
 ├── tracking-generator/        # Tracking generator module
 ├── vco-1stmixer/             # VCO and 1st mixer
 ├── literature/               # Reference documentation and articles
@@ -50,8 +51,7 @@ The W7ZOI Spectrum Analyzer is a superheterodyne spectrum analyzer designed for 
 ### Core RF Path
 
 - **VCO and 1st Mixer**: Frequency conversion front-end
-- **110 MHz Filter**: First IF filtering
-- **7 MHz Crystal Oscillator**: Local oscillator reference
+- **110.7 MHz Filter**: First IF filtering
 - **2nd Mixer and LO**: Second frequency conversion
 - **IF and Log Amplifier**: Signal conditioning and logarithmic response
 
@@ -59,12 +59,13 @@ The W7ZOI Spectrum Analyzer is a superheterodyne spectrum analyzer designed for 
 
 - **15V Power Supply**: Clean, regulated power for all modules
 - **Resolution Filters**: Selectable bandwidth filters
-- **70 MHz Low-pass Filter**: Anti-aliasing and spurious suppression
-- **2dB Divider**: Signal distribution
+- **70 MHz Low-pass Filter**: Input filter that blocks image signals
+- **2dB Divider**: Adds a 2 dB per division display scale
 - **Timebase**: Sweep generation and timing
 
 ### Optional Modules
 
+- **7 MHz Crystal Oscillator**: Battery-powered signal source for calibrating the analyzer
 - **Tracking Generator**: Signal source for swept measurements
 - **Two-tone Test**: Distortion analysis capability
 
@@ -72,7 +73,7 @@ The W7ZOI Spectrum Analyzer is a superheterodyne spectrum analyzer designed for 
 
 The `literature/` directory contains extensive reference material including:
 
-- Original QST articles (September 1998, November 1999, June 2001)
+- Original QST articles (August and September 1998, November 1999, June 2001)
 - Construction notes and updates
 - Filter design references
 - Technical papers on spectrum analysis
@@ -82,7 +83,7 @@ The `literature/` directory contains extensive reference material including:
 
 ### Prerequisites
 
-- KiCad 6.0 or later
+- KiCad 10 or later
 - Basic understanding of RF circuit design
 - Amateur radio license (for legal operation)
 
@@ -109,6 +110,10 @@ This implementation includes several improvements over the original design:
 - Modernized connector choices
 - Detailed silkscreen labeling
 
+## Simulation
+
+`system-model/` is a simplified simulation of the whole analyzer, with one block for each board. See its [README](system-model/README.md).
+
 ## Building the Analyzer
 
 Refer to the documentation in the `literature/` directory for detailed construction information. The original QST articles provide comprehensive building instructions, alignment procedures, and performance specifications.
@@ -128,15 +133,15 @@ This project is based on the original W7ZOI design published in QST magazine. Pl
 
 ## Authors and Acknowledgments
 
-- **Original Design**: Wes Hayward (W7ZOI) and Terry White (VE3DTE)
+- **Original Design**: Wes Hayward (W7ZOI) and Terry White (K7TAU)
 - **KiCad Implementation**: Andy McCann (KA3KAF) and Doug McCann (KA3KAG)
-- **Published in**: QST Magazine, September 1998 and subsequent articles
+- **Published in**: QST Magazine, August and September 1998, and subsequent articles
 
 ## References
 
-- QST Magazine, September 1998: "A Spectrum Analyzer for the Radio Amateur"
-- QST Magazine, November 1999: Part 2 and updates
-- QST Magazine, June 2001: Additional modifications and tracking generator
+- QST Magazine, August and September 1998: "A Spectrum Analyzer for the Radio Amateur," Parts 1 and 2
+- QST Magazine, November 1999: "A Tracking Signal Generator for Use with a Spectrum Analyzer," and a correction to Part 2, Figure 16 (the 20 dB pad resistors are 620 Ω, not 820 Ω)
+- QST Magazine, June 2001: "Simple RF-Power Measurement"
 - Various technical papers in the `literature/` directory
 
 ---

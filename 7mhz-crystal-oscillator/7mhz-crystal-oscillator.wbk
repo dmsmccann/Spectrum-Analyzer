@@ -1,11 +1,66 @@
-version 2
-1
-9
-.tran 100n 1m 0{return}.kicad adjustpaths{return}.save all{return}.probe alli
-2
-1
-V(/Out)
- 
-1
-V(Net-_Q1-B_)
- 
+{
+  "custom_cursors": 2,
+  "last_sch_text_sim_command": ".tran 2n 400u 0 2n",
+  "tabs": [
+    {
+      "analysis": "TRAN",
+      "commands": [
+        ".tran 2n 400u 0 2n",
+        ".kicad adjustpaths",
+        ".save all"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(/P_14)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(77, 175, 74)",
+          "signal": "V(/P_21)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/P_7)",
+          "trace_type": 257
+        }
+      ]
+    },
+    {
+      "analysis": "TRAN",
+      "commands": [
+        ".tran 1n 401u 400u 1n",
+        ".kicad adjustpaths",
+        ".save all"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/Out)",
+          "trace_type": 257
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 7
+}

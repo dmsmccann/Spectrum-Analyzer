@@ -41,6 +41,11 @@ Use them in this order:
 | 15 V supply (done) | `15v-supply/` | `15v-power-supply` | None in that folder |
 | 2 dB divider (done) | `2db-div/2db-div/` | `2db-div` | None; see `literature/2db-div-schematic.pdf` |
 
+Two projects are not analyzer boards and have no hierarchical sheet:
+
+- **`7mhz-crystal-oscillator/` (done):** Hayward's calibration oscillator, from the last page of `literature/SA_Oct08.pdf`. It was built ugly-style, so its PCB file is empty on purpose.
+- **`system-model/`:** a simplified simulation of the whole analyzer. It carries frequencies and levels as numbers, and most of its figures come from the board simulations. If a change to a board alters its gain, loss or tuning, check whether the matching block needs updating.
+
 The Kanga folder also has PCB drawings (`*_PCB.pdf`) for several boards, a block diagram and construction notes. Only the time base drawing has been compared so far.
 
 `if-and-log-amp/` also holds an older `6-22-if-and-log-amp` project (Rev 0.0). It is not the current one.

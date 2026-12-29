@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "7mhz-crystal-oscillator")(type "KiCad")(uri "${KIPRJMOD}/7mhz-crystal-oscillator-symbols/7mhz-crystal-oscillator.kicad_sym")(options "")(descr ""))
+)
