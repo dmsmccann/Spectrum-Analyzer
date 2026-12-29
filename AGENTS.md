@@ -35,7 +35,7 @@ Use them in this order:
 | VCO and 1st mixer (done) | `vco-1stmixer/vco-1stmixer/` | `vco-1stmixer` | `VCO_SCH.pdf` |
 | 2nd mixer and 2nd LO (done) | `2ndmixer-2ndlo/2ndmixer-2ndlo/` | `2ndmixer-2ndlo` | `Second_LO_SCH.pdf` |
 | IF and log amp (done) | `if-and-log-amp/if-and-log-amp/` | `if_log_amplifier` | `IF_LOG_AMP_Sch.pdf` |
-| Resolution filters | `resolution-filters/resolution-filters/` | `Resolution Filters` | `RES_BW_FIL_Sch.pdf` |
+| Resolution filters (done) | `resolution-filters/resolution-filters/` | `Resolution Filters` | `RES_BW_FIL_Sch.pdf` |
 | 70 MHz low-pass (done) | `70mhz-lpf/70mhz-lpf/` | `70mhz-lpfilter` | `70_MHZ_LPF_Sch.pdf` |
 | 110.7 MHz filter (done) | `110mhz/` (built ugly-style; no PCB, and its PCB file is empty on purpose) | `110_7mhz-filter` | `110_MHz_BPF_Sch.pdf` |
 | 15 V supply (done) | `15v-supply/` | `15v-power-supply` | None in that folder |
@@ -71,9 +71,10 @@ kicad-cli pcb render --side top -o top.png board.kicad_pcb
 2. Render the Kanga PDF large enough to read every value and pin number.
 3. Check every connection, value, diode direction, electrolytic polarity and op amp pin.
 4. Check supply and decoupling paths separately. They are easy to miss: on the time base, R428 was fed from after R404 instead of from +15 V.
-5. Check each transistor's power, voltage and current against its data sheet, and check for DC on connections between boards. Kanga's drawing can be wrong: on the 2nd mixer it shows a 2N5179 at 3 times its power rating and omits the output capacitor that QST has.
-6. Sort the differences into **errors** and **harmless differences**, such as swapped reference numbers, reversed pot pin numbering or an allowed alternative value.
-7. Compare the hierarchical sheet too. It can have different errors.
+5. Check parts lists and spreadsheets against the schematic. The resolution filter lists had 10.0 MHz capacitor values and the wrong crystal filter. This analyzer's IF is 10.7 MHz.
+6. Check each transistor's power, voltage and current against its data sheet, and check for DC on connections between boards. Kanga's drawing can be wrong: on the 2nd mixer it shows a 2N5179 at 3 times its power rating and omits the output capacitor that QST has.
+7. Sort the differences into **errors** and **harmless differences**, such as swapped reference numbers, reversed pot pin numbering or an allowed alternative value.
+8. Compare the hierarchical sheet too. It can have different errors.
 
 ### 2. Correct the schematic
 
@@ -135,7 +136,7 @@ Then confirm that:
 - parts and connections on every other sheet are unchanged
 - the sheet has 0 ERC violations
 
-As of 2026-12-28 the full project has 27 ERC violations, none on the time base, 15 V supply, VCO, 70 MHz filter, 110.7 MHz filter, 2nd mixer or IF and log amp sheets. Each finished board should lower that number.
+As of 2026-12-29 the full project has 10 ERC violations, none on the time base, 15 V supply, VCO, 70 MHz filter, 110.7 MHz filter, 2nd mixer, IF and log amp or resolution filter sheets. Each finished board should lower that number.
 
 ### 7. Hand over
 

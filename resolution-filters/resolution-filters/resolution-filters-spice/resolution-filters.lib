@@ -1,0 +1,66 @@
+* Models for the W7ZOI/Kanga resolution filter board, Rev 2
+
+* Omron G5V-1, 12 V coil (960 ohms). 5 = common, 1 = normally closed, 10 = normally open
+.subckt G5V1 COM NC NO CP CN
+Rcoil CP CN 960
+* contacts are 0.05 ohm closed and 1 Gohm open, changing over at 6 V on the coil
+Gno COM NO VALUE={V(COM,NO)*(1e-9+10*(1+tanh(5*(V(CP,CN)-6))))}
+Gnc COM NC VALUE={V(COM,NC)*(1e-9+10*(1-tanh(5*(V(CP,CN)-6))))}
+Cno COM NO 0.5p
+Cnc COM NC 0.5p
+.ends
+
+* Panel switch. ON=1 selects the crystal filter, ON=0 the LC filter
+.subckt PANELSW A B PARAMS: ON=1
+R1 A B {0.01+(1-ON)*1e9}
+.ends
+
+* 5 nF feedthrough capacitor
+.subckt FEEDTHRU A COM B
+R1 A B 0.01
+C1 B COM 5n
+.ends
+
+* Inductor in uH with a fixed Q at 10.7 MHz
+.subckt COILQ A B PARAMS: L=1.15 Q=250
+L1 A 1 {L*1e-6}
+R1 1 B {67.23*L/Q}
+.ends
+
+* 39 turn / 5 turn transformer on FT50-61 (68 nH per turn squared)
+.subckt XFMR39 L1 L2 H1 H2
+Lp L1 L2 1.7u
+Ls H1 H2 103.4u
+K1 Lp Ls 0.99
+Rloss H1 H2 47k
+.ends
+
+* One can of an ECS-10.7-15B set: APPROXIMATE two-pole model.
+* Built from the published figures (15 kHz wide, 3 kilohms, two cans) and not
+* from measurements. DOT is the dotted end, next to the coupling trimmer.
+.subckt XTAL15B DOT GND END PARAMS: F1=10.690991 F2=10.690672
+.param LM=30e-3
+* R1 to R4 only give the solver a DC path
+R1 1 2 1e10
+R2 4 5 1e10
+R3 3 GND 1e8
+R4 DOT GND 1e9
+Cd DOT GND 2p
+Ce END GND 2p
+La END 1 {LM}
+Ca 1 2 {1/(39.4784176*F1*F1*1e12*LM)}
+Ra 2 3 25
+Cc 3 GND 7.7p
+Rb 3 4 25
+Cb 4 5 {1/(39.4784176*F2*F2*1e12*LM)}
+Lb 5 DOT {LM}
+.ends
+
+* 50 ohm signal source, 50 ohm load and +15 V supply. Not on the board.
+* The source is 2 V open circuit, so the gain of V(/Out) in dB is the board's gain.
+.subckt RFBENCH SRC OUT V15 COM
+V1 1 COM DC 0 AC 2 SIN(0 0.2 10.7Meg)
+R1 1 SRC 50
+R2 OUT COM 50
+V2 V15 COM DC 15
+.ends

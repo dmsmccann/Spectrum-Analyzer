@@ -6,4 +6,5 @@
   (lib (name "vco-1stmixer")(type "KiCad")(uri "${KIPRJMOD}/../vco-1stmixer/vco-1stmixer/vco-1stmixer-models/vco-1stmixer.pretty")(options "")(descr ""))
   (lib (name "2ndmixer-2ndlo")(type "KiCad")(uri "${KIPRJMOD}/../2ndmixer-2ndlo/2ndmixer-2ndlo/2ndmixer-2ndlo-models/2ndmixer-2ndlo.pretty")(options "")(descr ""))
   (lib (name "if-log-amp")(type "KiCad")(uri "${KIPRJMOD}/../if-and-log-amp/if-and-log-amp/if-log-amp-models/if-log-amp.pretty")(options "")(descr ""))
+  (lib (name "resolution-filters")(type "KiCad")(uri "${KIPRJMOD}/../resolution-filters/resolution-filters/resolution-filters-models/resolution-filters.pretty")(options "")(descr ""))
 )

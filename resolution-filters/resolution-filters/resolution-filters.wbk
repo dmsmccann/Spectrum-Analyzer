@@ -1,10 +1,56 @@
-1
-1
-.ac dec 1000 1Meg 100Meg
-2
-9
-Net-(C515-Pad2)
-V
-5
-Net-(C515-Pad2)
-V
+{
+  "custom_cursors": 2,
+  "last_sch_text_sim_command": "",
+  "tabs": [
+    {
+      "analysis": "AC",
+      "commands": [
+        ".ac lin 1201 10.67Meg 10.73Meg",
+        ".kicad adjustpaths",
+        ".save all"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/Out) (gain)",
+          "trace_type": 9
+        }
+      ]
+    },
+    {
+      "analysis": "AC",
+      "commands": [
+        ".ac lin 1201 9.7Meg 11.7Meg",
+        ".kicad adjustpaths",
+        ".save all"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/Out) (gain)",
+          "trace_type": 9
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 7
+}

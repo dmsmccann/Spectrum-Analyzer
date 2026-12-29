@@ -44,7 +44,7 @@ Q201 is also a 2N5179. It is correct and runs well within its ratings.
 
 The "Out" pad is connected through T201 to Q202's supply, at about +13.6 V. The resolution filter board has a 36 Ω and 150 Ω input pad with no capacitor in front of it. With the two boards connected:
 
-| Filter selected | R217 (27 Ω, ¼ W) | R1219 (36 Ω, ¼ W) | R1218 (150 Ω, ¼ W) |
+| Filter selected | R217 (27 Ω, ¼ W) | R501 (36 Ω, ¼ W) | R502 (150 Ω, ¼ W) |
 |---|---|---|---|
 | 300 kHz | 0.7 W | 0.1 W | 0.75 W |
 | 30 kHz | 2.1 W | 1.6 W | 0.4 W |
@@ -53,7 +53,7 @@ The "Out" pad is connected through T201 to Q202's supply, at about +13.6 V. The 
 2. Connect a 0.1 µF, 50 V ceramic capacitor between that pad and the coax center conductor. Keep the leads short.
 3. Insulate the joint. The shield stays on the round pad.
 
-If the two boards have ever been powered while connected, check R217 on this board, and R1218, R1219 and R1220 on the resolution filter board. Replace any that are discolored or out of tolerance.
+If the two boards have ever been powered while connected, check R217 on this board, and R501, R502 and R503 on the resolution filter board. Replace any that are discolored or out of tolerance.
 
 ### 3. Keep L201 away from the board edge
 
