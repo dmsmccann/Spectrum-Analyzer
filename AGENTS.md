@@ -39,7 +39,7 @@ Use them in this order:
 | 70 MHz low-pass (done) | `70mhz-lpf/70mhz-lpf/` | `70mhz-lpfilter` | `70_MHZ_LPF_Sch.pdf` |
 | 110.7 MHz filter (done) | `110mhz/` (built ugly-style; no PCB, and its PCB file is empty on purpose) | `110_7mhz-filter` | `110_MHz_BPF_Sch.pdf` |
 | 15 V supply (done) | `15v-supply/` | `15v-power-supply` | None in that folder |
-| 2 dB divider | `2db-div/2db-div/` | `2db-div` | None; see `literature/2db-div-schematic.pdf` |
+| 2 dB divider (done) | `2db-div/2db-div/` | `2db-div` | None; see `literature/2db-div-schematic.pdf` |
 
 The Kanga folder also has PCB drawings (`*_PCB.pdf`) for several boards, a block diagram and construction notes. Only the time base drawing has been compared so far.
 
@@ -136,7 +136,7 @@ Then confirm that:
 - parts and connections on every other sheet are unchanged
 - the sheet has 0 ERC violations
 
-As of 2026-12-29 the full project has 10 ERC violations, none on the time base, 15 V supply, VCO, 70 MHz filter, 110.7 MHz filter, 2nd mixer, IF and log amp or resolution filter sheets. Each finished board should lower that number.
+As of 2026-12-29 every board is done and the full project has 0 ERC violations. Later changes should keep it at 0.
 
 ### 7. Hand over
 
