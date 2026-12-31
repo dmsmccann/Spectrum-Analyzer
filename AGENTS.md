@@ -11,6 +11,10 @@ Goal for each board:
 
 Do one board at a time.
 
+## Bench equipment
+
+The user's bench supply has no current readout or adjustable current limit. Plan power-up checks around the available DVM and oscilloscope. Do not ask the user to set a current limit or read current from the supply. When current matters, use a suitable alternative such as measuring the voltage drop across a known series resistor.
+
 ## Working rules
 
 - **KiCad must be closed before you edit.** Check for `*.lck` files and running KiCad processes. If it is open, ask the user to save and close it.
