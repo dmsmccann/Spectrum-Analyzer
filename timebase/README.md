@@ -1,4 +1,4 @@
-# Time Base rev 0.2: board corrections
+# Time Base rev 0.2 — board corrections and bench results
 
 These corrections are for the manufactured **rev 0.2** time base board (PCB file dated 2022-05-29). They bring it into line with the corrected schematic (`timebase/timebase.kicad_sch`) and the [Kanga US time base schematic](https://kangaus.com/documentation/New%20SA/Timebase_SCH.pdf).
 
@@ -91,3 +91,51 @@ Refit the ICs. Connect **+15 V to J402 and -15 V to J404**. If possible, use a s
 4. Look at **J8** (VCO control) while turning Span, Tune and Fine Tune. It should never go more than about 0.7 V below ground.
 
 Connect the VCO only after J8 passes.
+
+## Manufactured board compared with the simulation
+
+The manufactured rev 0.2 board was measured **after the three corrections above**. No pre-rework waveform was recorded. After adjusting R420, the board swept at **22.62 Hz**, 1.9% faster than the model. At the center of the sweep, J8 was within **0.02 V** of the model. The rising ramp was linear with no visible clipping.
+
+| Quantity | Reworked rev 0.2, R420 adjusted | Corrected schematic in ngspice |
+|---|---:|---:|
+| Sweep frequency | 22.62 Hz | 22.20 Hz |
+| Sweep period | 44.21 ms | 45.05 ms |
+| J9 peak | +6.20 V | +6.10 V |
+| J9 minimum during reset | −14.00 V | −13.38 V |
+| J8 at the rising J9 zero crossing | 6.09 V | 6.11 V |
+| J8 minimum to maximum, including reset | 0.64 to 12.32 V | 0.75 to 12.00 V |
+| J8 rise per volt of J9 | 0.880 V/V | 0.860 V/V |
+
+![J9 and J8 waveforms aligned at the rising J9 zero crossing. The measured sweep resets slightly earlier than the simulation.](sweep-comparison.png)
+
+The J9 forward sweep starts near −6 V. The brief dip to −14 V occurs during retrace. J8 stays positive throughout this capture. At a lower Tune setting, J8 reached −0.64 V, consistent with the clamp check above.
+
+The table uses the Siglent's peak readings. The plot averages the 50 MS/s samples in 10 µs intervals, which smooths the narrow peaks at reset. For example, the plotted J8 maximum is 11.66 V. Both traces use elapsed time from the rising J9 zero crossing, so the difference in sweep period is visible.
+
+### Setting maximum span
+
+Turning R420 clockwise increased the ramp slope. The first measurement below was taken on the reworked board with Span at maximum, before adjusting R420. R424 stayed at its original setting.
+
+| R420 setting | J8 rise as J9 goes from −5 to +5 V | Difference from model |
+|---|---:|---:|
+| Before adjustment | 7.70 V | −10.4% |
+| After adjustment | 8.80 V | +2.4% |
+| Simulation | 8.60 V | — |
+
+![Straight-line fits of J8 against J9 before and after adjusting R420, with the simulated slope between the two measured slopes.](span-comparison.png)
+
+The plot shows straight-line fits over the central ±5 V of J9, with each fitted center subtracted. Use this part of the ramp to compare span because the short reset transient affects peak-to-peak readings. These measurements cover the timebase output. Frequency coverage with the VCO connected remains to be measured.
+
+### Test conditions and panel controls
+
+- **Bench.** Siglent SDS1202X-E, direct BNC cables, 1×, DC coupling and 1 MΩ inputs. CH1 measured J9 and triggered on its rising zero crossing. CH2 measured J8 at 2 V/div. The final capture used 5 ms/div.
+- **Panel.** Sweep Rate was approximately halfway and Span was fully counterclockwise. Tune was set by measuring −4.033 V on its wiper. Fine Tune was fully counterclockwise (−0.4 mV). Wiper readings were taken relative to C406 negative.
+- **Model.** The [corrected schematic](timebase/timebase.kicad_sch) ran in ngspice with LTspice/PSpice compatibility and the [saved transient analysis](timebase/timebase.wbk) from 300 to 450 ms. The model used ±15 V, Sweep Rate 50%, Span, Tune and Fine Tune at model setting 0, Center 30% and Max Span 50%. The comparison uses the saved model as a reference. The physical controls were adjusted to match the output waveform, so their positions differ from the model settings.
+
+| Control as wired during the test | Clockwise effect | Measured response |
+|---|---|---|
+| Tune (R3) | Lowers J8 | Moving the wiper from 0 to −4.033 V raised the sweep center from 0.46 to 6.57 V. The predicted rise was 6.05 V. |
+| Fine Tune (R4) | Raises J8 | Moving the wiper from −0.4 mV to −15.42 V raised the center from 6.09 to 7.01 V. The predicted rise was 0.96 V. |
+| Span (R5) | Narrows the sweep | Full clockwise gave about 0.08 V of J8 rise over the central 10 V of J9. Full counterclockwise gave maximum span. |
+
+For clockwise increases on both tuning controls, disconnect power and swap the two outer wires on R3. For clockwise widening of the sweep, swap the two outer wires on R5 as well. Keep each center wire on its wiper. The plots show the original panel wiring.
