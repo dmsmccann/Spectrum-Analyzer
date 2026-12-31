@@ -2850,6 +2850,157 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "resolution-filters:RF_Test_Bench"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TB"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RF_Test_Bench"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Simulation-only 50 ohm signal source, 50 ohm load and +15 V supply"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RF_Test_Bench_0_1"
+				(rectangle
+					(start -15.24 7.62)
+					(end 15.24 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "RF_Test_Bench_1_1"
+				(pin passive line
+					(at -20.32 5.08 0)
+					(length 5.08)
+					(name "SRC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 2.54 0)
+					(length 5.08)
+					(name "V15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 0)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -2.54 0)
+					(length 5.08)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "resolution-filters:Transformer_1P_1S"
 			(pin_names
 				(offset 1.016)
@@ -3218,157 +3369,39 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "resolution-filters:RF_Test_Bench"
-			(pin_names
-				(offset 1.016)
+	)
+	(text "SW501: ON=1 crystal filter, ON=0 LC filter.\nGain of V(/Out) in dB = gain of the board."
+		(exclude_from_sim no)
+		(at 100 178.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board no)
-			(in_pos_files no)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TB"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "RF_Test_Bench"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Simulation-only 50 ohm signal source, 50 ohm load and +15 V supply"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RF_Test_Bench_0_1"
-				(rectangle
-					(start -15.24 7.62)
-					(end 15.24 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "RF_Test_Bench_1_1"
-				(pin passive line
-					(at -20.32 5.08 0)
-					(length 5.08)
-					(name "SRC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 2.54 0)
-					(length 5.08)
-					(name "V15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 0 0)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -2.54 0)
-					(length 5.08)
-					(name "COM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+			(justify left bottom)
 		)
+		(uuid "08260fb4-b679-4b93-9bfb-314fd5b4fcc6")
+	)
+	(text "SIMULATION ONLY - not on the board"
+		(exclude_from_sim no)
+		(at 100 174 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22be08d0-8b32-4d1d-bdef-f3d2f5da495e")
+	)
+	(text "Y501-Y504: two sets of ECS-10.7-15B (3 kilohms, 15 kHz).\nThe 7.5B needs 1.8 kilohms and does not suit T501, T502 or R509-R511."
+		(exclude_from_sim no)
+		(at 92 121.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f3341fe-ae13-41c8-81a6-9b1102da954a")
 	)
 	(text "Transformer:\n39 turns #30 wire on\nAmidon FT-50-61 or Fair Rite 5961000301\nLink = 5turns #24 over other winding"
 		(exclude_from_sim no)
@@ -3906,6 +3939,16 @@
 			(type default)
 		)
 		(uuid "1e15ce95-8e06-4291-952c-50c90925a399")
+	)
+	(wire
+		(pts
+			(xy 196.85 60.96) (xy 196.85 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fcad829-05e5-4bfc-8fdd-ea053caf7526")
 	)
 	(wire
 		(pts
@@ -4949,6 +4992,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 60.96) (xy 100.33 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bff073c4-0de3-458b-8863-209bd2276799")
+	)
+	(wire
+		(pts
 			(xy 44.45 21.59) (xy 40.64 21.59)
 		)
 		(stroke
@@ -5347,6 +5400,16 @@
 		)
 		(uuid "35903bf6-ebfc-4153-b4ea-5be80c7e66bb")
 	)
+	(label "Out"
+		(at 113.03 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "35c2e8f8-b36c-4687-a07a-685787218847")
+	)
 	(label "502-in"
 		(at 173.99 29.21 0)
 		(effects
@@ -5366,6 +5429,16 @@
 			(justify right bottom)
 		)
 		(uuid "531c48be-884a-4660-8ea6-f481a127edef")
+	)
+	(label "Out"
+		(at 208.28 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5669b2ec-604c-4680-982f-e31170f7a701")
 	)
 	(label "+15"
 		(at 19.05 21.59 0)
@@ -5396,6 +5469,16 @@
 			(justify right bottom)
 		)
 		(uuid "7bb1290a-b093-4150-b76e-f1e544f058ca")
+	)
+	(label "+15"
+		(at 113.03 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "80665f73-721e-45be-8da7-da18838073a4")
 	)
 	(label "30Khz Out"
 		(at 246.38 97.79 0)
@@ -5436,6 +5519,16 @@
 			(justify right bottom)
 		)
 		(uuid "ca63ce5b-9f47-4e2f-8b29-fd64bbad7577")
+	)
+	(label "VIn"
+		(at 113.03 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9b73448-8640-4afa-a0f6-364ff65fd010")
 	)
 	(label "501-in"
 		(at 130.81 74.93 0)
@@ -5677,9 +5770,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 36.83 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5688,9 +5781,9 @@
 		)
 		(property "Sim.Name" "COILQ"
 			(at 36.83 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5699,9 +5792,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 36.83 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5710,9 +5803,9 @@
 		)
 		(property "Sim.Pins" "1=A 2=B"
 			(at 36.83 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5721,9 +5814,9 @@
 		)
 		(property "Sim.Params" "L=1.15"
 			(at 36.83 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6129,9 +6222,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 227.33 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6140,9 +6233,9 @@
 		)
 		(property "Sim.Name" "XFMR39"
 			(at 227.33 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6151,9 +6244,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 227.33 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6162,9 +6255,9 @@
 		)
 		(property "Sim.Pins" "2=L1 1=L2 4=H1 3=H2"
 			(at 227.33 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6261,9 +6354,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 189.23 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6272,9 +6365,9 @@
 		)
 		(property "Sim.Params" "c=35p"
 			(at 189.23 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6283,9 +6376,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 189.23 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7833,9 +7926,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 49.53 24.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7844,9 +7937,9 @@
 		)
 		(property "Sim.Name" "FEEDTHRU"
 			(at 49.53 24.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7855,9 +7948,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 49.53 24.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7866,9 +7959,9 @@
 		)
 		(property "Sim.Pins" "1=A 2=COM 3=B"
 			(at 49.53 24.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8040,9 +8133,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 49.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8051,9 +8144,9 @@
 		)
 		(property "Sim.Params" "c=35p"
 			(at 49.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8062,9 +8155,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 49.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8232,9 +8325,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 90.17 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8243,9 +8336,9 @@
 		)
 		(property "Sim.Params" "c=4.6p"
 			(at 90.17 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8254,9 +8347,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 90.17 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8643,9 +8736,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 142.24 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8654,9 +8747,9 @@
 		)
 		(property "Sim.Params" "c=33.5p"
 			(at 142.24 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8665,9 +8758,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 142.24 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8920,9 +9013,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 63.5 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8931,9 +9024,9 @@
 		)
 		(property "Sim.Params" "c=3.8p"
 			(at 63.5 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8942,9 +9035,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 63.5 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9686,9 +9779,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 156.21 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9697,9 +9790,9 @@
 		)
 		(property "Sim.Params" "c=2p"
 			(at 156.21 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9708,9 +9801,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 156.21 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9955,9 +10048,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 172.72 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9966,9 +10059,9 @@
 		)
 		(property "Sim.Name" "XTAL15B"
 			(at 172.72 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9977,9 +10070,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 172.72 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9988,9 +10081,9 @@
 		)
 		(property "Sim.Pins" "1=DOT 2=GND 3=END"
 			(at 172.72 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10083,9 +10176,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 114.3 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10094,9 +10187,9 @@
 		)
 		(property "Sim.Params" "c=2p"
 			(at 114.3 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10105,9 +10198,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 114.3 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10274,9 +10367,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 48.26 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10285,9 +10378,9 @@
 		)
 		(property "Sim.Name" "XFMR39"
 			(at 48.26 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10296,9 +10389,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 48.26 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10307,9 +10400,9 @@
 		)
 		(property "Sim.Pins" "2=L1 1=L2 4=H1 3=H2"
 			(at 48.26 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10412,6 +10505,135 @@
 			(project "resolution-filters"
 				(path "/9a064237-81c6-4294-a4e7-2aadc7d202ff"
 					(reference "C514")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "resolution-filters:RF_Test_Bench")
+		(at 133.35 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "76dc3556-d83a-41b0-96b8-6f51b3ea344e")
+		(property "Reference" "TB501"
+			(at 133.35 180.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RF_Test_Bench"
+			(at 133.35 196.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Simulation-only signal source, load and supply"
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "RFBENCH"
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=SRC 2=V15 3=OUT 4=COM"
+			(at 133.35 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac00e71a-9b7c-4616-a38f-b3a283b6b884")
+		)
+		(pin "2"
+			(uuid "28f41522-5367-4936-97e9-917da534b7a7")
+		)
+		(pin "3"
+			(uuid "2eed2954-226f-4f80-9d39-43e14a28e84d")
+		)
+		(pin "4"
+			(uuid "5c0b68f6-9e2b-4691-b044-41a128a16e9d")
+		)
+		(instances
+			(project "resolution-filters"
+				(path "/9a064237-81c6-4294-a4e7-2aadc7d202ff"
+					(reference "TB501")
 					(unit 1)
 				)
 			)
@@ -11188,9 +11410,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 198.12 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11199,9 +11421,9 @@
 		)
 		(property "Sim.Name" "XTAL15B"
 			(at 198.12 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11210,9 +11432,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 198.12 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11221,9 +11443,9 @@
 		)
 		(property "Sim.Pins" "1=DOT 2=GND 3=END"
 			(at 198.12 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11318,9 +11540,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 128.27 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11329,9 +11551,9 @@
 		)
 		(property "Sim.Name" "COILQ"
 			(at 128.27 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11340,9 +11562,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 128.27 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11351,9 +11573,9 @@
 		)
 		(property "Sim.Pins" "1=A 2=B"
 			(at 128.27 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11362,9 +11584,9 @@
 		)
 		(property "Sim.Params" "L=1.15"
 			(at 128.27 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11852,9 +12074,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 81.28 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11863,9 +12085,9 @@
 		)
 		(property "Sim.Name" "COILQ"
 			(at 81.28 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11874,9 +12096,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 81.28 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11885,9 +12107,9 @@
 		)
 		(property "Sim.Pins" "1=A 2=B"
 			(at 81.28 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11896,9 +12118,9 @@
 		)
 		(property "Sim.Params" "L=1.15"
 			(at 81.28 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11990,9 +12212,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 176.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12001,9 +12223,9 @@
 		)
 		(property "Sim.Name" "COILQ"
 			(at 176.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12012,9 +12234,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 176.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12023,9 +12245,9 @@
 		)
 		(property "Sim.Pins" "1=A 2=B"
 			(at 176.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12034,9 +12256,9 @@
 		)
 		(property "Sim.Params" "L=1.15"
 			(at 176.53 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12519,9 +12741,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 92.71 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12530,9 +12752,9 @@
 		)
 		(property "Sim.Params" "c=33.5p"
 			(at 92.71 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12541,9 +12763,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 92.71 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12866,9 +13088,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 184.15 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12877,9 +13099,9 @@
 		)
 		(property "Sim.Params" "c=4.6p"
 			(at 184.15 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12888,9 +13110,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 184.15 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12979,9 +13201,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 107.95 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12990,9 +13212,9 @@
 		)
 		(property "Sim.Name" "G5V1"
 			(at 107.95 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13001,9 +13223,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 107.95 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13012,9 +13234,9 @@
 		)
 		(property "Sim.Pins" "5=COM 1=NC 10=NO 2=CP 9=CN"
 			(at 107.95 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13114,9 +13336,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 102.87 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13125,9 +13347,9 @@
 		)
 		(property "Sim.Name" "XTAL15B"
 			(at 102.87 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13136,9 +13358,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 102.87 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13147,9 +13369,9 @@
 		)
 		(property "Sim.Pins" "1=DOT 2=GND 3=END"
 			(at 102.87 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13262,7 +13484,6 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c12495b5-edc0-43f1-ab18-326624c6e819")
 		(property "Reference" "SW501"
 			(at 35.56 14.605 0)
@@ -13319,9 +13540,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 35.56 21.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13330,9 +13551,9 @@
 		)
 		(property "Sim.Name" "PANELSW"
 			(at 35.56 21.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13341,9 +13562,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 35.56 21.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13352,9 +13573,9 @@
 		)
 		(property "Sim.Pins" "1=A 2=B"
 			(at 35.56 21.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13362,10 +13583,9 @@
 			)
 		)
 		(property "Sim.Params" "ON=1"
-			(at 35.56 21.59 0)
+			(at 35.052 24.384 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13532,9 +13752,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 77.47 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13543,9 +13763,9 @@
 		)
 		(property "Sim.Name" "XTAL15B"
 			(at 77.47 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13554,9 +13774,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 77.47 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13565,9 +13785,9 @@
 		)
 		(property "Sim.Pins" "1=DOT 2=GND 3=END"
 			(at 77.47 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14450,9 +14670,9 @@
 		)
 		(property "Sim.Device" "C"
 			(at 208.28 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14461,9 +14681,9 @@
 		)
 		(property "Sim.Params" "c=3.8p"
 			(at 208.28 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14472,9 +14692,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 208.28 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14563,9 +14783,9 @@
 		)
 		(property "Sim.Device" "R"
 			(at 243.84 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14574,9 +14794,9 @@
 		)
 		(property "Sim.Params" "r=1m"
 			(at 243.84 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14585,9 +14805,9 @@
 		)
 		(property "Sim.Pins" "1=+ 2=-"
 			(at 243.84 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14753,9 +14973,9 @@
 		)
 		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
 			(at 189.23 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14764,9 +14984,9 @@
 		)
 		(property "Sim.Name" "G5V1"
 			(at 189.23 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14775,9 +14995,9 @@
 		)
 		(property "Sim.Device" "SUBCKT"
 			(at 189.23 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14786,9 +15006,9 @@
 		)
 		(property "Sim.Pins" "5=COM 1=NC 10=NO 2=CP 9=CN"
 			(at 189.23 69.85 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15217,273 +15437,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Probe")
-		(at 242.57 97.79 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fb56d99f-1595-419b-8b6b-b83676d805ea")
-		(property "Reference" "TP504"
-			(at 238.76 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 251.46 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 237.49 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.49 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 242.57 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4cded55-d332-46de-8259-7c8c796aac62")
-		)
-		(instances
-			(project "resolution-filters"
-				(path "/9a064237-81c6-4294-a4e7-2aadc7d202ff"
-					(reference "TP504")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 100.33 60.96) (xy 100.33 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bff073c4-0de3-458b-8863-209bd2276799")
-	)
-	(wire
-		(pts
-			(xy 196.85 60.96) (xy 196.85 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fcad829-05e5-4bfc-8fdd-ea053caf7526")
-	)
-	(symbol
-		(lib_id "resolution-filters:RF_Test_Bench")
-		(at 133.35 189.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "76dc3556-d83a-41b0-96b8-6f51b3ea344e")
-		(property "Reference" "TB501"
-			(at 133.35 180.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RF_Test_Bench"
-			(at 133.35 196.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Simulation-only signal source, load and supply"
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "resolution-filters-spice/resolution-filters.lib"
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "RFBENCH"
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=SRC 2=V15 3=OUT 4=COM"
-			(at 133.35 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac00e71a-9b7c-4616-a38f-b3a283b6b884")
-		)
-		(pin "2"
-			(uuid "28f41522-5367-4936-97e9-917da534b7a7")
-		)
-		(pin "3"
-			(uuid "2eed2954-226f-4f80-9d39-43e14a28e84d")
-		)
-		(pin "4"
-			(uuid "5c0b68f6-9e2b-4691-b044-41a128a16e9d")
-		)
-		(instances
-			(project "resolution-filters"
-				(path "/9a064237-81c6-4294-a4e7-2aadc7d202ff"
-					(reference "TB501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "VIn"
-		(at 113.03 184.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e9b73448-8640-4afa-a0f6-364ff65fd010")
-	)
-	(label "+15"
-		(at 113.03 186.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "80665f73-721e-45be-8da7-da18838073a4")
-	)
-	(label "Out"
-		(at 113.03 189.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "35c2e8f8-b36c-4687-a07a-685787218847")
-	)
-	(label "Out"
-		(at 208.28 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5669b2ec-604c-4680-982f-e31170f7a701")
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 113.03 191.77 0)
 		(unit 1)
@@ -15561,42 +15514,88 @@
 			)
 		)
 	)
-	(text "SIMULATION ONLY - not on the board"
-		(exclude_from_sim no)
-		(at 100 174 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 242.57 97.79 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb56d99f-1595-419b-8b6b-b83676d805ea")
+		(property "Reference" "TP504"
+			(at 238.76 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify left bottom)
 		)
-		(uuid "22be08d0-8b32-4d1d-bdef-f3d2f5da495e")
-	)
-	(text "SW501: ON=1 crystal filter, ON=0 LC filter.\nGain of V(/Out) in dB = gain of the board."
-		(exclude_from_sim no)
-		(at 100 178.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Value" "TestPoint"
+			(at 251.46 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify left bottom)
 		)
-		(uuid "08260fb4-b679-4b93-9bfb-314fd5b4fcc6")
-	)
-	(text "Y501-Y504: two sets of ECS-10.7-15B (3 kilohms, 15 kHz).\nThe 7.5B needs 1.8 kilohms and does not suit T501, T502 or R509-R511."
-		(exclude_from_sim no)
-		(at 92 121.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 237.49 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "3f3341fe-ae13-41c8-81a6-9b1102da954a")
+		(property "Datasheet" ""
+			(at 237.49 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 242.57 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4cded55-d332-46de-8259-7c8c796aac62")
+		)
+		(instances
+			(project "resolution-filters"
+				(path "/9a064237-81c6-4294-a4e7-2aadc7d202ff"
+					(reference "TP504")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
