@@ -243,7 +243,7 @@
 		(remove_unused_layers no)
 		(uuid "50e4b471-a127-4059-a18c-8cc114ca1989")
 	)
-	(model "C:/Users/Dougl/OneDrive/Ham Radio/KiCad Files/W7ZOI Spectrum Analyzer/hierarchical-schematic/spectrum-analyzer-models/DSS1N_MUR.step"
+	(model "${KIPRJMOD}/vco-1stmixer-models/vco-1stmixer-3D/DSS1N_MUR.step"
 		(offset
 			(xyz 0 0 0)
 		)
