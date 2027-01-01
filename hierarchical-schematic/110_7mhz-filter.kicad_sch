@@ -258,7 +258,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -308,7 +308,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -830,6 +830,39 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Shield"
+		(exclude_from_sim no)
+		(at 195.58 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "47d841c4-c40b-47f9-951f-ea09b88b9078")
+	)
+	(text "Shield"
+		(exclude_from_sim no)
+		(at 153.67 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a63d82bf-ed6f-498d-bef3-e2f6b739c974")
+	)
+	(text "L601-L603: 300 nH, 11 turns #18 wire wound in the threads of a 1/4-20 screw (remove the screw).\nC603, C605: a short wire from each end section, through a hole in the shield, ending near L602. Adjust for bandwidth.\nC602, C604, C606: the c= values are the calculated settings for 110.7 MHz. Kanga lists 7.32, 6.79 and 7.32 pF for 110 MHz.\nUgly construction: there is no PCB for this filter."
+		(exclude_from_sim no)
+		(at 114.3 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6a653b7-602f-4994-a267-5e63aa990f29")
+	)
 	(junction
 		(at 203.2 113.03)
 		(diameter 0)
@@ -917,6 +950,16 @@
 			(type default)
 		)
 		(uuid "0788e68c-de3c-4e9c-a497-6fdb73c12852")
+	)
+	(polyline
+		(pts
+			(xy 157.48 105.41) (xy 157.48 135.89)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "104594cd-8c57-4a58-b9a8-ef8a8b6bdf48")
 	)
 	(wire
 		(pts
@@ -1128,6 +1171,16 @@
 		)
 		(uuid "d4171fab-3ec0-44b1-b398-24116cab436b")
 	)
+	(polyline
+		(pts
+			(xy 199.39 105.41) (xy 199.39 135.89)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "db654ef7-2670-4265-8139-630df1a5ede4")
+	)
 	(wire
 		(pts
 			(xy 228.6 123.19) (xy 228.6 128.27)
@@ -1322,7 +1375,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 162.56 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1480,7 +1533,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 193.04 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2367,7 +2420,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 228.6 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3027,7 +3080,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 127 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3052,58 +3105,5 @@
 				)
 			)
 		)
-	)
-	(polyline
-		(pts
-			(xy 157.48 105.41) (xy 157.48 135.89)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(uuid "104594cd-8c57-4a58-b9a8-ef8a8b6bdf48")
-	)
-	(polyline
-		(pts
-			(xy 199.39 105.41) (xy 199.39 135.89)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(uuid "db654ef7-2670-4265-8139-630df1a5ede4")
-	)
-	(text "Shield"
-		(exclude_from_sim no)
-		(at 153.67 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a63d82bf-ed6f-498d-bef3-e2f6b739c974")
-	)
-	(text "Shield"
-		(exclude_from_sim no)
-		(at 195.58 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "47d841c4-c40b-47f9-951f-ea09b88b9078")
-	)
-	(text "L601-L603: 300 nH, 11 turns #18 wire wound in the threads of a 1/4-20 screw (remove the screw).\nC603, C605: a short wire from each end section, through a hole in the shield, ending near L602. Adjust for bandwidth.\nC602, C604, C606: the c= values are the calculated settings for 110.7 MHz. Kanga lists 7.32, 6.79 and 7.32 pF for 110 MHz.\nUgly construction: there is no PCB for this filter."
-		(exclude_from_sim no)
-		(at 114.3 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e6a653b7-602f-4994-a267-5e63aa990f29")
 	)
 )

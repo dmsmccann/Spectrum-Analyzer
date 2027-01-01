@@ -448,7 +448,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -498,7 +498,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -2001,7 +2001,9 @@
 		)
 		(symbol "spectrum analyzer:1N5060GP"
 			(pin_names
-				(offset 1.016) (hide yes))
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4436,6 +4438,16 @@
 				)
 			)
 		)
+		(property "Panel Control" "Power"
+			(at 87.63 47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a78b825-76ad-4e81-9685-74e6f09efef7")
 		)
@@ -5131,7 +5143,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 236.22 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6523,7 +6535,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6805,7 +6817,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 236.22 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6966,7 +6978,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 105.41 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7048,7 +7060,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 198.12 36.83 0)
 			(hide yes)
 			(show_name no)

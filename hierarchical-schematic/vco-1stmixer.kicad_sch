@@ -912,7 +912,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -962,7 +962,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -2340,10 +2340,22 @@
 		(uuid "166ed3fd-4bd4-4de9-83c5-11627c54ebee")
 	)
 	(junction
+		(at 217.17 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a7a00f8-515b-47ad-ba0f-81ce3c0e2d18")
+	)
+	(junction
 		(at 101.6 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fa3bce0-93b5-4b18-9891-57b403fc9d5f")
+	)
+	(junction
+		(at 129.54 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2200510d-f925-4bc1-b029-ce9cb1a4f080")
 	)
 	(junction
 		(at 49.53 76.2)
@@ -2398,6 +2410,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6fde7c64-f014-4e6f-bc5d-040ff023abca")
+	)
+	(junction
+		(at 212.09 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71edc41c-1183-4296-b0f3-bc8a306ef450")
 	)
 	(junction
 		(at 101.6 76.2)
@@ -2458,6 +2476,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da497222-5a52-4d88-a2e6-06366cde2a59")
+	)
+	(junction
+		(at 53.34 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e30ccc2d-be66-4918-8156-08f47665e76c")
 	)
 	(junction
 		(at 67.31 113.03)
@@ -2554,53 +2578,6 @@
 			(type default)
 		)
 		(uuid "0b586b5b-1e84-4b3d-8f2c-557ce0f1b59a")
-	)
-	(wire
-		(pts
-			(xy 214.63 148.59) (xy 217.17 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3de6c3f-4791-4a35-9de1-5ec51efac3fc")
-	)
-	(wire
-		(pts
-			(xy 217.17 148.59) (xy 220.98 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8451cb6-99eb-4712-86ed-3119b51b0415")
-	)
-	(wire
-		(pts
-			(xy 217.17 148.59) (xy 217.17 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c1b8117-55ef-4403-8ecd-2e5d55bd78aa")
-	)
-	(junction
-		(at 217.17 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a7a00f8-515b-47ad-ba0f-81ce3c0e2d18")
-	)
-	(hierarchical_label "+15 Regulated"
-		(shape input)
-		(at 217.17 146.05 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4f386c2f-acb2-48cb-b3ce-c8ffae641074")
 	)
 	(wire
 		(pts
@@ -2754,50 +2731,13 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 113.03) (xy 53.34 113.03)
+			(xy 212.09 82.55) (xy 220.98 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "58e09fcc-da40-4c38-8a12-e0cb2b57bbe1")
-	)
-	(wire
-		(pts
-			(xy 53.34 113.03) (xy 55.88 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b541d1e2-b7d6-42d5-a24c-1a86209b1d90")
-	)
-	(wire
-		(pts
-			(xy 53.34 113.03) (xy 53.34 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7a3abe6-d5ac-4d29-a74e-4acb4cd8660f")
-	)
-	(junction
-		(at 53.34 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e30ccc2d-be66-4918-8156-08f47665e76c")
-	)
-	(hierarchical_label "Timebase"
-		(shape input)
-		(at 53.34 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0f77468f-c992-4c1a-baca-927b970ae0f6")
+		(uuid "27c9198e-5a77-4e02-b874-75bff281c081")
 	)
 	(wire
 		(pts
@@ -2828,6 +2768,16 @@
 			(type default)
 		)
 		(uuid "313b7d5d-8757-4fac-bfcf-b8ff560516f5")
+	)
+	(wire
+		(pts
+			(xy 212.09 82.55) (xy 212.09 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33ab04c9-d9a1-48b0-8690-7cabfd72ba02")
 	)
 	(wire
 		(pts
@@ -2931,6 +2881,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 179.07) (xy 129.54 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49c2734a-46b5-4e22-911d-6eab07f1cdf1")
+	)
+	(wire
+		(pts
 			(xy 50.8 86.36) (xy 50.8 91.44)
 		)
 		(stroke
@@ -2938,6 +2898,16 @@
 			(type default)
 		)
 		(uuid "4b724613-f1c6-495e-bf6a-a5d2801ebed9")
+	)
+	(wire
+		(pts
+			(xy 217.17 148.59) (xy 217.17 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c1b8117-55ef-4403-8ecd-2e5d55bd78aa")
 	)
 	(wire
 		(pts
@@ -2958,6 +2928,16 @@
 			(type default)
 		)
 		(uuid "4fd6c4a0-4682-473e-bfbc-a25e73370b8a")
+	)
+	(wire
+		(pts
+			(xy 196.85 82.55) (xy 212.09 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52677e8d-d312-400d-aba7-138cdf57043b")
 	)
 	(wire
 		(pts
@@ -2988,6 +2968,16 @@
 			(type default)
 		)
 		(uuid "5861477f-f94c-4ed2-a2e2-2f9460b63439")
+	)
+	(wire
+		(pts
+			(xy 52.07 113.03) (xy 53.34 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58e09fcc-da40-4c38-8a12-e0cb2b57bbe1")
 	)
 	(wire
 		(pts
@@ -3138,6 +3128,16 @@
 			(type default)
 		)
 		(uuid "7afa28ce-a3f6-4743-9054-539dea1dedf0")
+	)
+	(wire
+		(pts
+			(xy 129.54 179.07) (xy 129.54 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bf7a89b-91ed-4fa2-9d2c-9023912a5092")
 	)
 	(wire
 		(pts
@@ -3441,53 +3441,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 82.55) (xy 212.09 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52677e8d-d312-400d-aba7-138cdf57043b")
-	)
-	(wire
-		(pts
-			(xy 212.09 82.55) (xy 220.98 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27c9198e-5a77-4e02-b874-75bff281c081")
-	)
-	(wire
-		(pts
-			(xy 212.09 82.55) (xy 212.09 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33ab04c9-d9a1-48b0-8690-7cabfd72ba02")
-	)
-	(junction
-		(at 212.09 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71edc41c-1183-4296-b0f3-bc8a306ef450")
-	)
-	(hierarchical_label "70MHz LP Filter Signal"
-		(shape input)
-		(at 212.09 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "20b00b8f-2be5-4ccb-bd24-637104280b0f")
-	)
-	(wire
-		(pts
 			(xy 154.94 46.99) (xy 165.1 46.99)
 		)
 		(stroke
@@ -3568,6 +3521,26 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 179.07) (xy 135.89 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4a19265-2c9d-4791-9476-5641dbe49331")
+	)
+	(wire
+		(pts
+			(xy 53.34 113.03) (xy 55.88 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b541d1e2-b7d6-42d5-a24c-1a86209b1d90")
+	)
+	(wire
+		(pts
 			(xy 154.94 46.99) (xy 154.94 49.53)
 		)
 		(stroke
@@ -3575,6 +3548,16 @@
 			(type default)
 		)
 		(uuid "b7008748-2dfd-4866-8a3b-f84ed622e3bb")
+	)
+	(wire
+		(pts
+			(xy 217.17 148.59) (xy 220.98 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8451cb6-99eb-4712-86ed-3119b51b0415")
 	)
 	(wire
 		(pts
@@ -3665,53 +3648,6 @@
 			(type default)
 		)
 		(uuid "c75f4272-7195-461f-9b80-2fff7afa709b")
-	)
-	(wire
-		(pts
-			(xy 124.46 179.07) (xy 129.54 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49c2734a-46b5-4e22-911d-6eab07f1cdf1")
-	)
-	(wire
-		(pts
-			(xy 129.54 179.07) (xy 135.89 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4a19265-2c9d-4791-9476-5641dbe49331")
-	)
-	(wire
-		(pts
-			(xy 129.54 179.07) (xy 129.54 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bf7a89b-91ed-4fa2-9d2c-9023912a5092")
-	)
-	(junction
-		(at 129.54 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2200510d-f925-4bc1-b029-ce9cb1a4f080")
-	)
-	(hierarchical_label "1st IF"
-		(shape input)
-		(at 129.54 173.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "58c4bf48-77c2-47d9-a70c-58d2ddceea4e")
 	)
 	(wire
 		(pts
@@ -3875,6 +3811,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 113.03) (xy 53.34 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7a3abe6-d5ac-4d29-a74e-4acb4cd8660f")
+	)
+	(wire
+		(pts
 			(xy 165.1 34.29) (xy 49.53 34.29)
 		)
 		(stroke
@@ -3925,6 +3871,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 148.59) (xy 217.17 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3de6c3f-4791-4a35-9de1-5ec51efac3fc")
+	)
+	(wire
+		(pts
 			(xy 129.54 152.4) (xy 129.54 148.59)
 		)
 		(stroke
@@ -3952,6 +3908,100 @@
 			(type default)
 		)
 		(uuid "fdb9b601-109f-4a66-b3ca-b83414a94e2d")
+	)
+	(label "MIX_OUT"
+		(at 190.5 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b861cbc-3f1c-457c-bd59-ed2d098cb36a")
+	)
+	(label "IF_PAD"
+		(at 58.42 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d57e727-7f2f-49ac-aa03-d375d67badbb")
+	)
+	(label "VCO_SAMPLE"
+		(at 165.1 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92cff667-5367-4577-9f6a-d2388895d38b")
+	)
+	(label "LO"
+		(at 187.96 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9693bb24-0fce-4961-a0ce-ab62fefe5348")
+	)
+	(label "VCO_OUT"
+		(at 85.09 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1b5c8dc-ee9d-4b7e-8b3d-56228051e7b3")
+	)
+	(hierarchical_label "Timebase"
+		(shape input)
+		(at 53.34 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f77468f-c992-4c1a-baca-927b970ae0f6")
+	)
+	(hierarchical_label "70MHz LP Filter Signal"
+		(shape input)
+		(at 212.09 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20b00b8f-2be5-4ccb-bd24-637104280b0f")
+	)
+	(hierarchical_label "+15 Regulated"
+		(shape input)
+		(at 217.17 146.05 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f386c2f-acb2-48cb-b3ce-c8ffae641074")
+	)
+	(hierarchical_label "1st IF"
+		(shape input)
+		(at 129.54 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58c4bf48-77c2-47d9-a70c-58d2ddceea4e")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Probe")
@@ -4245,7 +4295,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 74.93 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -4641,7 +4691,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 87.63 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -4723,7 +4773,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 67.31 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5920,7 +5970,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 129.54 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6446,7 +6496,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 121.92 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7630,7 +7680,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 165.1 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8388,7 +8438,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 154.94 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8548,7 +8598,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 129.54 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -9099,7 +9149,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 58.42 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10215,55 +10265,4 @@
 			)
 		)
 	)
-	(label "VCO_SAMPLE"
-		(at 165.1 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "92cff667-5367-4577-9f6a-d2388895d38b")
-	)
-	(label "VCO_OUT"
-		(at 85.09 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1b5c8dc-ee9d-4b7e-8b3d-56228051e7b3")
-	)
-	(label "LO"
-		(at 187.96 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9693bb24-0fce-4961-a0ce-ab62fefe5348")
-	)
-	(label "MIX_OUT"
-		(at 190.5 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b861cbc-3f1c-457c-bd59-ed2d098cb36a")
-	)
-	(label "IF_PAD"
-		(at 58.42 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d57e727-7f2f-49ac-aa03-d375d67badbb")
-	)
-	(embedded_fonts no)
 )

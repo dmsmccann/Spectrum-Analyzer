@@ -1013,7 +1013,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1063,7 +1063,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -2129,6 +2129,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPDT_MSM"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT_MSM"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -13.97 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw, center OFF position"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch spdt single-pole double-throw ON-OFF-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_MSM_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_MSM_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2359,218 +2560,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPDT_MSM"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPDT_MSM"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -13.97 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Switch, single pole double throw, center OFF position"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch spdt single-pole double-throw ON-OFF-ON"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPDT_MSM_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 0.254) (xy 1.651 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPDT_MSM_1_1"
-				(rectangle
-					(start -3.175 3.81)
-					(end 3.175 -3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-	)
-	(text "2dB"
-		(exclude_from_sim no)
-		(at 205.105 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f4c0d70a-813e-4ff8-962d-6b64b039e823")
 	)
 	(text "10dB"
 		(exclude_from_sim no)
@@ -2594,47 +2583,16 @@
 		)
 		(uuid "bf44c19a-8101-49ab-a748-308382e9e4c5")
 	)
-	(junction
-		(at 149.86 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2b21c7ed-8352-47c8-bedb-8b32aa116958")
-	)
-	(junction
-		(at 66.04 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b86ceeb-26ef-476e-95a4-706a06612b5a")
-	)
-	(junction
-		(at 149.86 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "585aba0c-dd29-45c8-9921-f8ff9c05d99d")
-	)
-	(junction
-		(at 76.2 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3edd369f-7718-4130-ac8a-79b2c418eca6")
-	)
-	(junction
-		(at 115.57 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e30910f-f048-4f51-9e87-f6d00f438c07")
-	)
-	(junction
-		(at 134.62 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d2e367b-bcb8-4424-9415-afc85b913d97")
-	)
-	(junction
-		(at 149.86 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e10969e-db50-4442-a05d-c73133da9407")
+	(text "2dB"
+		(exclude_from_sim no)
+		(at 205.105 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4c0d70a-813e-4ff8-962d-6b64b039e823")
 	)
 	(junction
 		(at 166.37 80.01)
@@ -2643,22 +2601,10 @@
 		(uuid "0d1d8cd3-ad61-42d2-854f-665fae241412")
 	)
 	(junction
-		(at 132.08 82.55)
+		(at 134.62 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "da9eb0d6-ac57-4ae3-9aa1-a9ee19124333")
-	)
-	(junction
-		(at 170.18 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76c12371-0664-4d0d-bc9c-0429e4fe95da")
-	)
-	(junction
-		(at 76.2 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4fc2a7c9-6764-45f1-abee-deb3d1477d1b")
+		(uuid "1e5c980a-e7ca-45d9-8d8c-542688a237c4")
 	)
 	(junction
 		(at 170.18 80.01)
@@ -2673,28 +2619,64 @@
 		(uuid "2866cfb5-3e8c-4697-bb72-4e2f4b2db713")
 	)
 	(junction
-		(at 129.54 127)
+		(at 149.86 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d3aaca46-2577-40c3-9f37-23b121855003")
+		(uuid "2b21c7ed-8352-47c8-bedb-8b32aa116958")
 	)
 	(junction
-		(at 76.2 132.08)
+		(at 76.2 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cfa3b889-5a31-4557-ad4a-0933d5ac28ad")
+		(uuid "3edd369f-7718-4130-ac8a-79b2c418eca6")
 	)
 	(junction
-		(at 134.62 82.55)
+		(at 76.2 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1e5c980a-e7ca-45d9-8d8c-542688a237c4")
+		(uuid "4fc2a7c9-6764-45f1-abee-deb3d1477d1b")
+	)
+	(junction
+		(at 76.2 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "507640df-df65-4936-864f-3ca18cc2f27a")
+	)
+	(junction
+		(at 149.86 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "585aba0c-dd29-45c8-9921-f8ff9c05d99d")
+	)
+	(junction
+		(at 66.04 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b86ceeb-26ef-476e-95a4-706a06612b5a")
+	)
+	(junction
+		(at 170.18 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76c12371-0664-4d0d-bc9c-0429e4fe95da")
 	)
 	(junction
 		(at 227.33 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8983b461-375c-401f-89b8-b954746d8d84")
+	)
+	(junction
+		(at 149.86 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e10969e-db50-4442-a05d-c73133da9407")
+	)
+	(junction
+		(at 115.57 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e30910f-f048-4f51-9e87-f6d00f438c07")
 	)
 	(junction
 		(at 90.17 85.09)
@@ -2709,600 +2691,32 @@
 		(uuid "cca84601-13a6-42d4-8464-b2fa4c3e87a5")
 	)
 	(junction
-		(at 76.2 115.57)
+		(at 76.2 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "507640df-df65-4936-864f-3ca18cc2f27a")
+		(uuid "cfa3b889-5a31-4557-ad4a-0933d5ac28ad")
+	)
+	(junction
+		(at 129.54 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3aaca46-2577-40c3-9f37-23b121855003")
+	)
+	(junction
+		(at 132.08 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da9eb0d6-ac57-4ae3-9aa1-a9ee19124333")
 	)
 	(wire
 		(pts
-			(xy 149.86 97.79) (xy 149.86 99.06)
+			(xy 170.18 88.9) (xy 170.18 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b18bd9a1-51b5-4303-9712-3dd3d08f3fde")
-	)
-	(wire
-		(pts
-			(xy 187.96 99.06) (xy 187.96 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7abe4c5-5f43-451a-830e-1d1ef863b661")
-	)
-	(wire
-		(pts
-			(xy 187.96 99.06) (xy 229.87 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d8d8468-3cb4-4922-9747-737c3dd46357")
-	)
-	(wire
-		(pts
-			(xy 137.16 106.68) (xy 137.16 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f29b8fa-8735-4514-8162-040431f4aade")
-	)
-	(wire
-		(pts
-			(xy 149.86 88.9) (xy 152.4 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3aa9e8a2-c50b-47ef-be90-ace410240099")
-	)
-	(polyline
-		(pts
-			(xy 196.85 152.4) (xy 38.1 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c28dd261-d510-4cd9-8086-1b61e3b54d53")
-	)
-	(wire
-		(pts
-			(xy 153.67 116.84) (xy 149.86 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da2a6d1e-9559-4d17-a382-32d25d9cfd65")
-	)
-	(wire
-		(pts
-			(xy 166.37 64.77) (xy 166.37 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "288881da-fe6f-43f5-a6ce-5371dd940b2d")
-	)
-	(wire
-		(pts
-			(xy 154.94 99.06) (xy 149.86 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e8ba067-0caf-4a77-b97b-50620747d0bf")
-	)
-	(wire
-		(pts
-			(xy 114.3 129.54) (xy 115.57 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc080b25-04a4-4301-a433-978dcdd20757")
-	)
-	(wire
-		(pts
-			(xy 62.23 133.35) (xy 62.23 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77ba87ff-a308-4cad-88fb-c58a956c002a")
-	)
-	(wire
-		(pts
-			(xy 179.07 90.17) (xy 179.07 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d1e1b90-0955-4f06-ac6e-b6d476f9881b")
-	)
-	(polyline
-		(pts
-			(xy 193.04 156.21) (xy 236.22 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5848bc7-b238-4f0c-9d49-41bb32beaaea")
-	)
-	(wire
-		(pts
-			(xy 57.15 99.06) (xy 57.15 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bea61afe-4fc2-4219-a489-94d4071a71d1")
-	)
-	(wire
-		(pts
-			(xy 158.75 116.84) (xy 161.29 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03e55f90-5ac3-4dc6-8a7d-b461689b3816")
-	)
-	(wire
-		(pts
-			(xy 213.36 77.47) (xy 227.33 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7de4070-92d0-4bba-8acc-02c11ca438a9")
-	)
-	(wire
-		(pts
-			(xy 76.2 137.16) (xy 76.2 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57581be5-b645-4a12-bbd1-5e9ea9232336")
-	)
-	(wire
-		(pts
-			(xy 114.3 127) (xy 129.54 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60d02c31-9786-4374-9ee4-5cfa6d1c04e7")
-	)
-	(wire
-		(pts
-			(xy 104.14 97.79) (xy 104.14 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0945b091-9828-42ae-9098-0eac6085e0a6")
-	)
-	(wire
-		(pts
-			(xy 90.17 85.09) (xy 101.6 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37dab446-00fb-4bfe-b183-0cbcdfbea0ab")
-	)
-	(wire
-		(pts
-			(xy 76.2 96.52) (xy 76.2 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97230f4c-d265-436b-a8b0-4601c41e09ed")
-	)
-	(wire
-		(pts
-			(xy 176.53 80.01) (xy 203.2 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "411dcd24-a00f-4f13-b677-54dceece7ad9")
-	)
-	(wire
-		(pts
-			(xy 66.04 85.09) (xy 66.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7a84e4a-c425-46da-b1c2-1f31dba35a2b")
-	)
-	(wire
-		(pts
-			(xy 115.57 91.44) (xy 121.92 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4b56c3c-83c1-4472-8396-c74fd947c345")
-	)
-	(wire
-		(pts
-			(xy 134.62 66.04) (xy 134.62 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6171145c-4840-4e4e-8964-297eddd5c4a3")
-	)
-	(wire
-		(pts
-			(xy 166.37 88.9) (xy 170.18 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfd41d1a-1250-4a76-a344-3417ad4819b0")
-	)
-	(wire
-		(pts
-			(xy 162.56 99.06) (xy 170.18 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84a5a270-ffe6-4681-9b39-61429fab408a")
-	)
-	(polyline
-		(pts
-			(xy 160.02 156.21) (xy 160.02 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f3dc329-226a-425f-b6a9-b4764ffa9beb")
-	)
-	(wire
-		(pts
-			(xy 104.14 97.79) (xy 149.86 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fba026f-8b08-4f26-a1ad-e404867bd2e3")
-	)
-	(polyline
-		(pts
-			(xy 193.04 156.21) (xy 160.02 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b9ce1af-f941-4d86-8ffe-608d0754e146")
-	)
-	(wire
-		(pts
-			(xy 170.18 80.01) (xy 171.45 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f214590-d053-437d-aa8c-1f46c72a77a1")
-	)
-	(wire
-		(pts
-			(xy 62.23 132.08) (xy 76.2 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0915bd69-81f4-484f-be19-547391f6c253")
-	)
-	(polyline
-		(pts
-			(xy 38.1 43.18) (xy 196.85 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7ddc579-92b0-44b5-a2c2-a67bf3247bd6")
-	)
-	(wire
-		(pts
-			(xy 187.96 109.22) (xy 187.96 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "188f3151-b8c4-4526-a379-4df80e936e08")
-	)
-	(wire
-		(pts
-			(xy 129.54 106.68) (xy 134.62 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25863d24-0ad7-4105-b4eb-f55b0124f52e")
-	)
-	(wire
-		(pts
-			(xy 229.87 99.06) (xy 229.87 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc220997-cefd-4ca3-8cc3-f65ff8ca89d4")
-	)
-	(wire
-		(pts
-			(xy 129.54 106.68) (xy 129.54 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fa80abf-d44a-493c-8cdf-8125672cadda")
-	)
-	(wire
-		(pts
-			(xy 76.2 102.87) (xy 76.2 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9135dc6b-16ba-4533-9f2b-de5e37f03516")
-	)
-	(wire
-		(pts
-			(xy 227.33 77.47) (xy 232.41 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4798befa-f0d8-47f2-9dbc-37d5be9992b5")
-	)
-	(wire
-		(pts
-			(xy 176.53 110.49) (xy 176.53 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28dbc450-1ba9-45d1-80a8-fd28f80ac2bd")
-	)
-	(wire
-		(pts
-			(xy 115.57 129.54) (xy 115.57 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ece3c0d9-0ff5-45f2-b04a-3730575211cc")
-	)
-	(wire
-		(pts
-			(xy 165.1 110.49) (xy 176.53 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d11ab32-fdf4-4e66-ad05-9164600626c4")
-	)
-	(wire
-		(pts
-			(xy 35.56 76.2) (xy 66.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c769ada-1a07-4a40-876d-0733519dcab8")
-	)
-	(wire
-		(pts
-			(xy 76.2 142.24) (xy 76.2 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab62c195-f90d-458b-85fa-fc64c425b279")
-	)
-	(wire
-		(pts
-			(xy 76.2 132.08) (xy 76.2 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f4b02a0-9808-4316-88b0-a3965640a9f6")
-	)
-	(wire
-		(pts
-			(xy 55.88 96.52) (xy 76.2 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdcf7917-1850-4772-ae1c-12853d85585b")
-	)
-	(wire
-		(pts
-			(xy 170.18 80.01) (xy 170.18 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23fae428-d44e-4f5e-a0fc-def55accae21")
-	)
-	(wire
-		(pts
-			(xy 165.1 113.03) (xy 165.1 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2cf0265-5c99-4bac-80f6-83892c8b5da8")
-	)
-	(wire
-		(pts
-			(xy 106.68 85.09) (xy 115.57 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b5f7db6-6e23-4844-91d5-6f018a983382")
-	)
-	(wire
-		(pts
-			(xy 149.86 119.38) (xy 144.78 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "908ad82a-e2c7-46f2-9c39-e83e63e11dd7")
-	)
-	(wire
-		(pts
-			(xy 227.33 80.01) (xy 227.33 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "faad07fc-adba-49ac-9376-f2c5fb5e6807")
-	)
-	(wire
-		(pts
-			(xy 179.07 101.6) (xy 179.07 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf0dc2a8-e5e2-4e74-9828-79c9da3de6be")
-	)
-	(wire
-		(pts
-			(xy 149.86 99.06) (xy 149.86 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44959daa-8154-4f5a-9c17-8128f174ed82")
-	)
-	(polyline
-		(pts
-			(xy 38.1 152.4) (xy 38.1 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "212044b4-bfab-4030-a35e-84212df846ff")
-	)
-	(wire
-		(pts
-			(xy 110.49 80.01) (xy 110.49 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ea677cb-9ae6-4475-b9a6-d9ba0850c6d4")
-	)
-	(wire
-		(pts
-			(xy 149.86 88.9) (xy 149.86 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e13522f-1b44-4dee-9d44-f827692886a7")
-	)
-	(wire
-		(pts
-			(xy 76.2 110.49) (xy 76.2 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14a8f43a-e62e-4396-9e18-52c04ac809d7")
-	)
-	(wire
-		(pts
-			(xy 138.43 82.55) (xy 134.62 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67ab320a-fff8-45ad-9972-90d21ce6cd28")
-	)
-	(wire
-		(pts
-			(xy 134.62 106.68) (xy 137.16 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1adfb835-196d-4daa-9787-bd65c8e7d6ab")
+		(uuid "02abf4cf-a800-4713-a739-8990fbd0f5db")
 	)
 	(wire
 		(pts
@@ -3316,133 +2730,53 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 82.55) (xy 149.86 82.55)
+			(xy 158.75 116.84) (xy 161.29 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2e9bdb96-e5a6-472b-964a-666981e16a51")
+		(uuid "03e55f90-5ac3-4dc6-8a7d-b461689b3816")
 	)
 	(wire
 		(pts
-			(xy 237.49 59.69) (xy 237.49 62.23)
+			(xy 132.08 91.44) (xy 127 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77640192-67c8-4798-8b06-ac5aca1cd6ef")
+		(uuid "05d28d4d-5b32-4e56-8ed7-08ef559c76ea")
 	)
 	(wire
 		(pts
-			(xy 134.62 82.55) (xy 132.08 82.55)
+			(xy 62.23 132.08) (xy 76.2 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b455ae9a-29bb-4dd0-9fca-dd9ea626d95f")
+		(uuid "0915bd69-81f4-484f-be19-547391f6c253")
 	)
 	(wire
 		(pts
-			(xy 115.57 85.09) (xy 116.84 85.09)
+			(xy 104.14 97.79) (xy 104.14 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7929c3bd-e56d-447f-bf4f-faf6988237cd")
+		(uuid "0945b091-9828-42ae-9098-0eac6085e0a6")
 	)
 	(wire
 		(pts
-			(xy 149.86 82.55) (xy 151.13 82.55)
+			(xy 76.2 110.49) (xy 76.2 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d1e3f32f-54f6-43bd-a340-f324b6e72470")
-	)
-	(wire
-		(pts
-			(xy 62.23 140.97) (xy 62.23 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a0942a8-4afb-48d5-acf2-9af3016ce5ad")
-	)
-	(wire
-		(pts
-			(xy 224.79 90.17) (xy 179.07 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ecb55e2-7cc5-45c8-8085-bf396f6be479")
-	)
-	(polyline
-		(pts
-			(xy 236.22 168.91) (xy 160.02 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49ba6d2e-d9a4-4fb4-a267-f4535ae247a9")
-	)
-	(wire
-		(pts
-			(xy 87.63 113.03) (xy 76.2 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ecd46b0-5757-424e-a504-dcc3f4098d38")
-	)
-	(wire
-		(pts
-			(xy 149.86 88.9) (xy 149.86 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "366bed3c-8e1e-4df6-88bd-8e3759ae5edb")
-	)
-	(wire
-		(pts
-			(xy 116.84 80.01) (xy 110.49 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "898eb490-8aec-4f25-8ff2-9969f38329e3")
-	)
-	(wire
-		(pts
-			(xy 55.88 99.06) (xy 57.15 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aebce271-4377-4afe-afa4-ce053f3173f7")
-	)
-	(wire
-		(pts
-			(xy 129.54 123.19) (xy 129.54 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1673a59d-a0bd-47f8-a309-88f72d69e953")
+		(uuid "14a8f43a-e62e-4396-9e18-52c04ac809d7")
 	)
 	(polyline
 		(pts
@@ -3456,76 +2790,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 91.44) (xy 115.57 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc926785-32b4-4c8c-a3b7-dcbab74556ca")
-	)
-	(wire
-		(pts
-			(xy 104.14 113.03) (xy 92.71 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e1896a4-8fad-44b8-bf89-f3fdd937a4b5")
-	)
-	(wire
-		(pts
-			(xy 133.35 119.38) (xy 139.7 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57c31694-4d14-4212-b5f1-d1766229e9b6")
-	)
-	(wire
-		(pts
-			(xy 232.41 54.61) (xy 232.41 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef9ba84-3681-4550-ad8b-1a32443f5500")
-	)
-	(wire
-		(pts
-			(xy 132.08 91.44) (xy 127 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05d28d4d-5b32-4e56-8ed7-08ef559c76ea")
-	)
-	(polyline
-		(pts
-			(xy 236.22 156.21) (xy 236.22 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cdd66fc-fa84-4fc2-9722-c86009a1495e")
-	)
-	(wire
-		(pts
-			(xy 166.37 80.01) (xy 170.18 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff521185-a1c6-424b-86fa-da4ac190831d")
-	)
-	(wire
-		(pts
 			(xy 132.08 82.55) (xy 132.08 91.44)
 		)
 		(stroke
@@ -3536,103 +2800,23 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 127) (xy 165.1 127)
+			(xy 129.54 123.19) (xy 129.54 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db2cf96c-0b15-4b46-b642-ddabda5fe57d")
+		(uuid "1673a59d-a0bd-47f8-a309-88f72d69e953")
 	)
 	(wire
 		(pts
-			(xy 66.04 85.09) (xy 90.17 85.09)
+			(xy 187.96 109.22) (xy 187.96 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "343a037d-732f-4fea-932a-24dc3170beef")
-	)
-	(wire
-		(pts
-			(xy 76.2 133.35) (xy 76.2 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ee63ab7-9fc2-49c5-a2ce-a99e45189982")
-	)
-	(wire
-		(pts
-			(xy 203.2 52.07) (xy 90.17 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5dc35dc-d9fd-4c56-affb-177dba382c41")
-	)
-	(wire
-		(pts
-			(xy 149.86 116.84) (xy 149.86 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e53226a7-e41c-4b7c-9722-c0b9edd5f3d1")
-	)
-	(wire
-		(pts
-			(xy 165.1 120.65) (xy 165.1 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7006fe3-8713-41d0-817b-5aa5ad22b897")
-	)
-	(wire
-		(pts
-			(xy 147.32 77.47) (xy 147.32 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b99afbec-6e11-49b4-8a0c-dbdf5edfa22d")
-	)
-	(wire
-		(pts
-			(xy 203.2 52.07) (xy 203.2 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29be96cd-879c-45da-ae56-171d35a97184")
-	)
-	(wire
-		(pts
-			(xy 76.2 113.03) (xy 76.2 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2010cb8c-bbc3-4732-945a-f556bd59adb7")
-	)
-	(wire
-		(pts
-			(xy 157.48 88.9) (xy 161.29 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e9c63de-ccde-4b8d-b989-53c44cba00ea")
+		(uuid "188f3151-b8c4-4526-a379-4df80e936e08")
 	)
 	(wire
 		(pts
@@ -3646,6 +2830,446 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 85.09) (xy 115.57 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b5f7db6-6e23-4844-91d5-6f018a983382")
+	)
+	(wire
+		(pts
+			(xy 76.2 113.03) (xy 76.2 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2010cb8c-bbc3-4732-945a-f556bd59adb7")
+	)
+	(polyline
+		(pts
+			(xy 38.1 152.4) (xy 38.1 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "212044b4-bfab-4030-a35e-84212df846ff")
+	)
+	(wire
+		(pts
+			(xy 170.18 80.01) (xy 170.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23fae428-d44e-4f5e-a0fc-def55accae21")
+	)
+	(wire
+		(pts
+			(xy 129.54 106.68) (xy 137.16 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25863d24-0ad7-4105-b4eb-f55b0124f52e")
+	)
+	(wire
+		(pts
+			(xy 166.37 64.77) (xy 166.37 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "288881da-fe6f-43f5-a6ce-5371dd940b2d")
+	)
+	(wire
+		(pts
+			(xy 176.53 110.49) (xy 176.53 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28dbc450-1ba9-45d1-80a8-fd28f80ac2bd")
+	)
+	(wire
+		(pts
+			(xy 203.2 52.07) (xy 203.2 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29be96cd-879c-45da-ae56-171d35a97184")
+	)
+	(polyline
+		(pts
+			(xy 193.04 156.21) (xy 160.02 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b9ce1af-f941-4d86-8ffe-608d0754e146")
+	)
+	(wire
+		(pts
+			(xy 179.07 90.17) (xy 179.07 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1e1b90-0955-4f06-ac6e-b6d476f9881b")
+	)
+	(wire
+		(pts
+			(xy 187.96 99.06) (xy 229.87 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d8d8468-3cb4-4922-9747-737c3dd46357")
+	)
+	(wire
+		(pts
+			(xy 143.51 82.55) (xy 149.86 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e9bdb96-e5a6-472b-964a-666981e16a51")
+	)
+	(wire
+		(pts
+			(xy 157.48 88.9) (xy 161.29 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e9c63de-ccde-4b8d-b989-53c44cba00ea")
+	)
+	(wire
+		(pts
+			(xy 110.49 80.01) (xy 110.49 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ea677cb-9ae6-4475-b9a6-d9ba0850c6d4")
+	)
+	(wire
+		(pts
+			(xy 66.04 85.09) (xy 90.17 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343a037d-732f-4fea-932a-24dc3170beef")
+	)
+	(wire
+		(pts
+			(xy 149.86 88.9) (xy 149.86 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "366bed3c-8e1e-4df6-88bd-8e3759ae5edb")
+	)
+	(wire
+		(pts
+			(xy 90.17 85.09) (xy 101.6 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37dab446-00fb-4bfe-b183-0cbcdfbea0ab")
+	)
+	(wire
+		(pts
+			(xy 149.86 88.9) (xy 152.4 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa9e8a2-c50b-47ef-be90-ace410240099")
+	)
+	(wire
+		(pts
+			(xy 154.94 99.06) (xy 149.86 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e8ba067-0caf-4a77-b97b-50620747d0bf")
+	)
+	(wire
+		(pts
+			(xy 176.53 80.01) (xy 203.2 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "411dcd24-a00f-4f13-b677-54dceece7ad9")
+	)
+	(wire
+		(pts
+			(xy 149.86 99.06) (xy 149.86 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44959daa-8154-4f5a-9c17-8128f174ed82")
+	)
+	(wire
+		(pts
+			(xy 227.33 77.47) (xy 232.41 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4798befa-f0d8-47f2-9dbc-37d5be9992b5")
+	)
+	(polyline
+		(pts
+			(xy 236.22 168.91) (xy 160.02 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49ba6d2e-d9a4-4fb4-a267-f4535ae247a9")
+	)
+	(wire
+		(pts
+			(xy 62.23 140.97) (xy 62.23 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a0942a8-4afb-48d5-acf2-9af3016ce5ad")
+	)
+	(wire
+		(pts
+			(xy 76.2 132.08) (xy 76.2 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f4b02a0-9808-4316-88b0-a3965640a9f6")
+	)
+	(wire
+		(pts
+			(xy 129.54 106.68) (xy 129.54 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa80abf-d44a-493c-8cdf-8125672cadda")
+	)
+	(wire
+		(pts
+			(xy 76.2 137.16) (xy 76.2 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57581be5-b645-4a12-bbd1-5e9ea9232336")
+	)
+	(wire
+		(pts
+			(xy 133.35 119.38) (xy 139.7 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57c31694-4d14-4212-b5f1-d1766229e9b6")
+	)
+	(wire
+		(pts
+			(xy 224.79 90.17) (xy 179.07 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ecb55e2-7cc5-45c8-8085-bf396f6be479")
+	)
+	(wire
+		(pts
+			(xy 137.16 106.68) (xy 137.16 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f29b8fa-8735-4514-8162-040431f4aade")
+	)
+	(wire
+		(pts
+			(xy 114.3 127) (xy 129.54 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d02c31-9786-4374-9ee4-5cfa6d1c04e7")
+	)
+	(wire
+		(pts
+			(xy 134.62 66.04) (xy 134.62 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6171145c-4840-4e4e-8964-297eddd5c4a3")
+	)
+	(wire
+		(pts
+			(xy 62.23 115.57) (xy 76.2 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "655b9842-d29b-4d52-b4cf-18f34379e590")
+	)
+	(wire
+		(pts
+			(xy 138.43 82.55) (xy 134.62 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67ab320a-fff8-45ad-9972-90d21ce6cd28")
+	)
+	(polyline
+		(pts
+			(xy 160.02 156.21) (xy 160.02 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f3dc329-226a-425f-b6a9-b4764ffa9beb")
+	)
+	(wire
+		(pts
+			(xy 237.49 59.69) (xy 237.49 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77640192-67c8-4798-8b06-ac5aca1cd6ef")
+	)
+	(wire
+		(pts
+			(xy 62.23 133.35) (xy 62.23 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77ba87ff-a308-4cad-88fb-c58a956c002a")
+	)
+	(wire
+		(pts
+			(xy 115.57 85.09) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7929c3bd-e56d-447f-bf4f-faf6988237cd")
+	)
+	(polyline
+		(pts
+			(xy 236.22 156.21) (xy 236.22 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cdd66fc-fa84-4fc2-9722-c86009a1495e")
+	)
+	(wire
+		(pts
+			(xy 104.14 113.03) (xy 92.71 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e1896a4-8fad-44b8-bf89-f3fdd937a4b5")
+	)
+	(wire
+		(pts
+			(xy 76.2 133.35) (xy 76.2 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee63ab7-9fc2-49c5-a2ce-a99e45189982")
+	)
+	(wire
+		(pts
+			(xy 170.18 80.01) (xy 171.45 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f214590-d053-437d-aa8c-1f46c72a77a1")
+	)
+	(wire
+		(pts
+			(xy 104.14 97.79) (xy 149.86 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fba026f-8b08-4f26-a1ad-e404867bd2e3")
+	)
+	(wire
+		(pts
+			(xy 162.56 99.06) (xy 170.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84a5a270-ffe6-4681-9b39-61429fab408a")
+	)
+	(wire
+		(pts
 			(xy 64.77 85.09) (xy 66.04 85.09)
 		)
 		(stroke
@@ -3656,13 +3280,394 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 88.9) (xy 170.18 99.06)
+			(xy 116.84 80.01) (xy 110.49 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "02abf4cf-a800-4713-a739-8990fbd0f5db")
+		(uuid "898eb490-8aec-4f25-8ff2-9969f38329e3")
+	)
+	(wire
+		(pts
+			(xy 35.56 76.2) (xy 66.04 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c769ada-1a07-4a40-876d-0733519dcab8")
+	)
+	(wire
+		(pts
+			(xy 149.86 88.9) (xy 149.86 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e13522f-1b44-4dee-9d44-f827692886a7")
+	)
+	(wire
+		(pts
+			(xy 87.63 113.03) (xy 76.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ecd46b0-5757-424e-a504-dcc3f4098d38")
+	)
+	(wire
+		(pts
+			(xy 149.86 119.38) (xy 144.78 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "908ad82a-e2c7-46f2-9c39-e83e63e11dd7")
+	)
+	(wire
+		(pts
+			(xy 76.2 96.52) (xy 76.2 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97230f4c-d265-436b-a8b0-4601c41e09ed")
+	)
+	(wire
+		(pts
+			(xy 165.1 110.49) (xy 176.53 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d11ab32-fdf4-4e66-ad05-9164600626c4")
+	)
+	(wire
+		(pts
+			(xy 165.1 120.65) (xy 165.1 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7006fe3-8713-41d0-817b-5aa5ad22b897")
+	)
+	(wire
+		(pts
+			(xy 213.36 77.47) (xy 227.33 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7de4070-92d0-4bba-8acc-02c11ca438a9")
+	)
+	(wire
+		(pts
+			(xy 76.2 142.24) (xy 76.2 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab62c195-f90d-458b-85fa-fc64c425b279")
+	)
+	(wire
+		(pts
+			(xy 55.88 99.06) (xy 57.15 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebce271-4377-4afe-afa4-ce053f3173f7")
+	)
+	(wire
+		(pts
+			(xy 149.86 97.79) (xy 149.86 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b18bd9a1-51b5-4303-9712-3dd3d08f3fde")
+	)
+	(wire
+		(pts
+			(xy 134.62 82.55) (xy 132.08 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b455ae9a-29bb-4dd0-9fca-dd9ea626d95f")
+	)
+	(polyline
+		(pts
+			(xy 38.1 43.18) (xy 196.85 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7ddc579-92b0-44b5-a2c2-a67bf3247bd6")
+	)
+	(wire
+		(pts
+			(xy 147.32 77.47) (xy 147.32 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b99afbec-6e11-49b4-8a0c-dbdf5edfa22d")
+	)
+	(wire
+		(pts
+			(xy 115.57 91.44) (xy 115.57 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc926785-32b4-4c8c-a3b7-dcbab74556ca")
+	)
+	(wire
+		(pts
+			(xy 57.15 99.06) (xy 57.15 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bea61afe-4fc2-4219-a489-94d4071a71d1")
+	)
+	(wire
+		(pts
+			(xy 179.07 101.6) (xy 179.07 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf0dc2a8-e5e2-4e74-9828-79c9da3de6be")
+	)
+	(polyline
+		(pts
+			(xy 196.85 152.4) (xy 38.1 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c28dd261-d510-4cd9-8086-1b61e3b54d53")
+	)
+	(wire
+		(pts
+			(xy 115.57 91.44) (xy 121.92 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b56c3c-83c1-4472-8396-c74fd947c345")
+	)
+	(wire
+		(pts
+			(xy 187.96 99.06) (xy 187.96 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7abe4c5-5f43-451a-830e-1d1ef863b661")
+	)
+	(wire
+		(pts
+			(xy 232.41 54.61) (xy 232.41 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef9ba84-3681-4550-ad8b-1a32443f5500")
+	)
+	(wire
+		(pts
+			(xy 149.86 82.55) (xy 151.13 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e3f32f-54f6-43bd-a340-f324b6e72470")
+	)
+	(wire
+		(pts
+			(xy 165.1 113.03) (xy 165.1 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2cf0265-5c99-4bac-80f6-83892c8b5da8")
+	)
+	(polyline
+		(pts
+			(xy 193.04 156.21) (xy 236.22 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5848bc7-b238-4f0c-9d49-41bb32beaaea")
+	)
+	(wire
+		(pts
+			(xy 153.67 116.84) (xy 149.86 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da2a6d1e-9559-4d17-a382-32d25d9cfd65")
+	)
+	(wire
+		(pts
+			(xy 129.54 127) (xy 165.1 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db2cf96c-0b15-4b46-b642-ddabda5fe57d")
+	)
+	(wire
+		(pts
+			(xy 62.23 120.65) (xy 62.23 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd510ba8-fdc5-4d84-93f5-7bead7ce740b")
+	)
+	(wire
+		(pts
+			(xy 166.37 88.9) (xy 170.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfd41d1a-1250-4a76-a344-3417ad4819b0")
+	)
+	(wire
+		(pts
+			(xy 149.86 116.84) (xy 149.86 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e53226a7-e41c-4b7c-9722-c0b9edd5f3d1")
+	)
+	(wire
+		(pts
+			(xy 115.57 129.54) (xy 115.57 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece3c0d9-0ff5-45f2-b04a-3730575211cc")
+	)
+	(wire
+		(pts
+			(xy 203.2 52.07) (xy 90.17 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5dc35dc-d9fd-4c56-affb-177dba382c41")
+	)
+	(wire
+		(pts
+			(xy 66.04 85.09) (xy 66.04 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7a84e4a-c425-46da-b1c2-1f31dba35a2b")
+	)
+	(wire
+		(pts
+			(xy 227.33 80.01) (xy 227.33 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faad07fc-adba-49ac-9376-f2c5fb5e6807")
+	)
+	(wire
+		(pts
+			(xy 114.3 129.54) (xy 115.57 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc080b25-04a4-4301-a433-978dcdd20757")
+	)
+	(wire
+		(pts
+			(xy 229.87 99.06) (xy 229.87 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc220997-cefd-4ca3-8cc3-f65ff8ca89d4")
+	)
+	(wire
+		(pts
+			(xy 55.88 96.52) (xy 76.2 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdcf7917-1850-4772-ae1c-12853d85585b")
+	)
+	(wire
+		(pts
+			(xy 166.37 80.01) (xy 170.18 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff521185-a1c6-424b-86fa-da4ac190831d")
+	)
+	(hierarchical_label "IF Log Amp"
+		(shape input)
+		(at 35.56 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "019cc015-6b80-4620-ac71-ed4ff654f61f")
 	)
 	(hierarchical_label "-15 Regulated"
 		(shape input)
@@ -3675,16 +3680,16 @@
 		)
 		(uuid "5335a0e9-caf1-4c43-b14b-c656bc61da5c")
 	)
-	(hierarchical_label "+15 Regulated"
+	(hierarchical_label "-15 Regulated"
 		(shape input)
-		(at 76.2 96.52 90)
+		(at 76.2 146.05 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "e95b16b9-0fe5-4288-9db9-d8439197ba4e")
+		(uuid "a9ef1cfd-bff1-4184-80d6-66bb86bcfe59")
 	)
 	(hierarchical_label "Scope Y Axis"
 		(shape output)
@@ -3697,531 +3702,16 @@
 		)
 		(uuid "c9a43d33-4680-44c8-b060-76030aeb3cb1")
 	)
-	(hierarchical_label "-15 Regulated"
+	(hierarchical_label "+15 Regulated"
 		(shape input)
-		(at 76.2 146.05 270)
+		(at 76.2 96.52 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "a9ef1cfd-bff1-4184-80d6-66bb86bcfe59")
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 180.975 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2b5c2e41-86db-417f-a792-2d79ed4a6cf3")
-		(property "Reference" "H1002"
-			(at 183.515 162.5599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 183.515 165.0999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 180.975 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.975 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 180.975 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "H1002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Opamp_Dual")
-		(at 124.46 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "153e45d2-6598-41c2-9718-2ba501b30dc5")
-		(property "Reference" "U1001"
-			(at 127 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MC1458"
-			(at 129.54 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "2db-div:MC1458P"
-			(at 162.56 76.454 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/mc1458.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1661113731735&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fmc1458"
-			(at 132.08 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 124.46 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "MC1458D"
-			(at 124.46 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 124.46 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=OUT1 2=IN1N 3=IN1P 4=VN 5=IN2P 6=IN2N 7=OUT2 8=VP"
-			(at 124.46 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ce4be104-7056-4d90-933f-72b4b9ab07b5")
-		)
-		(pin "2"
-			(uuid "4055cddf-7a9b-4315-96b8-cce4fbcd5445")
-		)
-		(pin "3"
-			(uuid "dfebb0b5-d460-489f-b555-2eac3bff95d4")
-		)
-		(pin "5"
-			(uuid "3299bd6e-7c3c-47f9-af62-51ef3339a0f5")
-		)
-		(pin "6"
-			(uuid "eb92bf28-fa41-425a-8661-cb060adfb7c3")
-		)
-		(pin "7"
-			(uuid "d68d76dc-84d0-4fd4-a8c1-9bd02bee8a3d")
-		)
-		(pin "4"
-			(uuid "b1e1a045-c22c-4e20-9910-e8bc1f071c9f")
-		)
-		(pin "8"
-			(uuid "91a43848-681a-4a9f-9aa6-89411364e655")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "U1001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 115.57 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "714f9d15-1d19-4774-95e2-2f938ecdb986")
-		(property "Reference" "#PWR01008"
-			(at 115.57 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 115.57 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.57 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 115.57 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "03cec381-589a-4a27-8f7d-a20665b1eb33")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 187.96 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a33a1dd-3faf-425e-8c4d-4403cb035e72")
-		(property "Reference" "#PWR01013"
-			(at 187.96 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c078ca53-2bfb-4e43-9d68-4c06a6f9e175")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT_MSM")
-		(at 227.33 85.09 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc547c8f-7d73-418c-9f55-f48d9a9cae92")
-		(property "Reference" "SW1002"
-			(at 232.41 85.09 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Video filter"
-			(at 232.41 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm"
-			(at 231.775 69.215 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.775 69.215 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 227.33 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 227.33 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "SPDT"
-			(at 227.33 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 227.33 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=P1 2=C 3=P3"
-			(at 227.33 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "POS=2"
-			(at 227.33 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d48d85b5-f771-4731-9db2-cd684cf57b2c")
-		)
-		(pin "2"
-			(uuid "440e8cfc-44f0-4426-a65f-d6b377daedfa")
-		)
-		(pin "3"
-			(uuid "2f5a21ef-baf0-4edf-807e-54a3c392b00f")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "SW1002")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "e95b16b9-0fe5-4288-9db9-d8439197ba4e")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4302,8 +3792,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Potentiometer_Trim_US")
-		(at 165.1 116.84 180)
+		(lib_id "power:GND")
+		(at 62.23 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4312,31 +3802,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6381d104-ca07-4af3-9716-aed8db71e746")
-		(property "Reference" "R1012"
-			(at 167.64 115.5699 0)
+		(uuid "0d268760-bbaf-45fb-b250-b922b54dc745")
+		(property "Reference" "#PWR01005"
+			(at 62.23 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 167.64 118.1099 0)
+		(property "Value" "GND"
+			(at 62.23 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "2db-div:TRIM_3362P-1-103LF"
-			(at 165.1 116.84 0)
+		(property "Footprint" ""
+			(at 62.23 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4347,7 +3836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 116.84 0)
+			(at 62.23 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4358,7 +3847,83 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 116.84 0)
+			(at 62.23 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f411e32b-dc0c-499c-ab18-4f74a863f36e")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "#PWR01005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Opamp_Dual")
+		(at 124.46 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "153e45d2-6598-41c2-9718-2ba501b30dc5")
+		(property "Reference" "U1001"
+			(at 127 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MC1458"
+			(at 129.54 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "2db-div:MC1458P"
+			(at 162.56 76.454 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/mc1458.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1661113731735&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fmc1458"
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4369,21 +3934,21 @@
 			)
 		)
 		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 165.1 116.84 0)
+			(at 124.46 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Sim.Name" "POT"
-			(at 165.1 116.84 0)
+		(property "Sim.Name" "MC1458D"
+			(at 124.46 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4391,32 +3956,21 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 165.1 116.84 0)
+			(at 124.46 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Sim.Pins" "1=A 2=W 3=B"
-			(at 165.1 116.84 0)
+		(property "Sim.Pins" "1=OUT1 2=IN1N 3=IN1P 4=VN 5=IN2P 6=IN2N 7=OUT2 8=VP"
+			(at 124.46 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "SET=0.5"
-			(at 165.1 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4424,18 +3978,33 @@
 			)
 		)
 		(pin "1"
-			(uuid "ff5f6790-1122-42ba-8b86-c0050fdbb287")
+			(uuid "ce4be104-7056-4d90-933f-72b4b9ab07b5")
 		)
 		(pin "2"
-			(uuid "d669297f-5f1e-4f28-b1e8-b7b1c226819d")
+			(uuid "4055cddf-7a9b-4315-96b8-cce4fbcd5445")
 		)
 		(pin "3"
-			(uuid "f6cfc46c-1fd2-40f7-874d-d4b82aa55f1c")
+			(uuid "dfebb0b5-d460-489f-b555-2eac3bff95d4")
+		)
+		(pin "5"
+			(uuid "3299bd6e-7c3c-47f9-af62-51ef3339a0f5")
+		)
+		(pin "6"
+			(uuid "eb92bf28-fa41-425a-8661-cb060adfb7c3")
+		)
+		(pin "7"
+			(uuid "d68d76dc-84d0-4fd4-a8c1-9bd02bee8a3d")
+		)
+		(pin "4"
+			(uuid "b1e1a045-c22c-4e20-9910-e8bc1f071c9f")
+		)
+		(pin "8"
+			(uuid "91a43848-681a-4a9f-9aa6-89411364e655")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1012")
+					(reference "U1001")
 					(unit 1)
 				)
 			)
@@ -4443,7 +4012,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 124.46 91.44 90)
+		(at 76.2 139.7 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4451,9 +4020,33 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "97b423db-b560-43cd-9fd2-84dabba60c9b")
-		(property "Reference" "R1005"
-			(at 124.46 93.98 90)
+		(fields_autoplaced yes)
+		(uuid "17da4f4a-791e-4b8d-8b91-caf21bc11a8b")
+		(property "Reference" "R1002"
+			(at 78.74 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "43"
+			(at 78.74 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 76.2 139.7 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4462,8 +4055,66 @@
 				)
 			)
 		)
-		(property "Value" "40k"
-			(at 124.46 95.885 90)
+		(property "Datasheet" ""
+			(at 76.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd8dab48-c970-488f-887c-0ff0536a24eb")
+		)
+		(pin "2"
+			(uuid "83f10152-277b-4eb0-b2c8-1a345058ecf6")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "R1002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 163.83 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a4ed851-8ecd-4171-82c6-1ddddc817a66")
+		(property "Reference" "R1011"
+			(at 163.195 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.99k"
+			(at 163.83 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4473,7 +4124,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 124.46 91.44 0)
+			(at 163.83 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4484,7 +4135,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 91.44 0)
+			(at 163.83 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4495,7 +4146,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 124.46 91.44 0)
+			(at 163.83 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4506,653 +4157,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0173e08d-ac40-457c-b97d-52bff870cb30")
+			(uuid "e14de4ea-a3be-4aa4-9a8e-6e1c501ddfa4")
 		)
 		(pin "2"
-			(uuid "3dccb905-1836-4b5e-8a30-f7869fbb63b4")
+			(uuid "1a758286-636b-4669-82fd-d908f382716a")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1005")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 76.2 115.57 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fca46a89-4eff-4baf-b597-8afb93e8f8b1")
-		(property "Reference" "#FLG01001"
-			(at 78.105 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 80.01 115.5699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "559c28b7-0ef0-405b-a02b-55f68f9e780f")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#FLG01001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 154.94 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "567424ad-f57d-46b3-92ed-274b9b2203ae")
-		(property "Reference" "R1009"
-			(at 154.94 91.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "20k"
-			(at 154.94 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 154.94 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 154.94 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d10a116-4073-4188-b540-eb8fbf00315b")
-		)
-		(pin "2"
-			(uuid "b81b2a67-ec4d-45e8-be5c-6c4249434a7c")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1009")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 217.805 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3dc13c54-0ea9-4c4d-a087-8be09417bd50")
-		(property "Reference" "H1004"
-			(at 220.345 162.5599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 220.345 165.0999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 217.805 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.805 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 217.805 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "H1004")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 163.195 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d62d638-8ae5-464f-8dc1-2deff622f7ca")
-		(property "Reference" "H1001"
-			(at 165.735 162.5599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 165.735 165.0999 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 163.195 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.195 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 163.195 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "H1001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized_Small")
-		(at 62.23 135.89 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b2f7ea63-aeab-44ca-b4e9-998d05a771d2")
-		(property "Reference" "C1002"
-			(at 65.405 135.166 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100u"
-			(at 65.405 137.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
-			(at 62.23 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 62.23 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0f38045-dd56-43e2-93bc-b7f65a14be6f")
-		)
-		(pin "2"
-			(uuid "e29f08cb-b706-4de4-8790-47edd3935709")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "C1002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 179.07 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6e678f46-f665-4f3e-adf7-7ab5450f6799")
-		(property "Reference" "C1003"
-			(at 181.61 93.9862 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ".1u"
-			(at 181.61 96.5262 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
-			(at 179.07 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://connect.kemet.com:7667/gateway/IntelliData-ComponentDocumentation/1.0/download/datasheet/C315C104M5U5TA"
-			(at 179.07 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 179.07 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d155952-ef83-4635-b337-d9f52ec838e8")
-		)
-		(pin "2"
-			(uuid "3f9fd3f7-5a45-4461-8acb-94dcbc9ace5f")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "C1003")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 109.22 127 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b0d01bcf-baa4-4e01-a2b0-50cfaee1e473")
-		(property "Reference" "J1003"
-			(at 106.68 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "-15 V"
-			(at 104.14 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "2db-div:691103110002"
-			(at 109.22 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/katalog/datasheet/691137710002.pdf"
-			(at 109.22 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 109.22 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb2f4432-67fb-4d72-85db-d91daae1805e")
-		)
-		(pin "2"
-			(uuid "6723dfef-fbcb-4a8e-972a-181ccf2446e8")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "J1003")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 90.17 113.03 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a108344c-abbc-4eeb-87ad-f5a19109617a")
-		(property "Reference" "R1003"
-			(at 90.17 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "20k"
-			(at 90.17 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 90.17 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 90.17 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c7259bff-87aa-47e0-bdfd-8ff72fa92790")
-		)
-		(pin "2"
-			(uuid "9a9cfc37-1966-469f-957c-8b885ba72539")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1003")
+					(reference "R1011")
 					(unit 1)
 				)
 			)
@@ -5237,7 +4250,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 176.53 116.84 0)
+		(at 237.49 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5246,9 +4259,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ae77bb5d-76f5-4894-a9bd-a30bd68ede33")
-		(property "Reference" "#PWR01011"
-			(at 176.53 123.19 0)
+		(uuid "26d2fa1e-f268-4023-98c1-121a6e810650")
+		(property "Reference" "#PWR01014"
+			(at 237.49 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5259,7 +4272,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 121.92 0)
+			(at 237.49 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5269,7 +4282,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 116.84 0)
+			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5280,7 +4293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 116.84 0)
+			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5291,7 +4304,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 116.84 0)
+			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,20 +4315,97 @@
 			)
 		)
 		(pin "1"
-			(uuid "5fd3f4d3-043b-4570-9041-b13dd9232dc7")
+			(uuid "95537c27-8257-404a-a5b5-78736a8b3dc4")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01011")
+					(reference "#PWR01014")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 147.32 87.63 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 180.975 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b5c2e41-86db-417f-a792-2d79ed4a6cf3")
+		(property "Reference" "H1002"
+			(at 183.515 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 183.515 165.0999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 180.975 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.975 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 180.975 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "H1002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 187.96 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5324,9 +4414,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b8c6c383-db33-4c4d-89e6-64feb92c2096")
-		(property "Reference" "#PWR01010"
-			(at 147.32 93.98 0)
+		(uuid "2d66875c-09e8-4eb1-8a7f-4f08c6aed8ea")
+		(property "Reference" "C1004"
+			(at 190.5 101.6062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3u"
+			(at 190.5 104.1462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D6.0mm_W4.4mm_P5.00mm"
+			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5336,18 +4448,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 147.32 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 87.63 0)
+		(property "Datasheet" "https://product.tdk.com/en/system/files?file=dam/doc/product/capacitor/ceramic/lead-mlcc/catalog/leadmlcc_conventional_fk_en.pdf"
+			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5357,95 +4459,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 147.32 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a66c7ea-446f-4d7a-a75d-5bb991228067")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 156.21 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "80b1d311-13f5-4856-83a8-76d9b3572cdf")
-		(property "Reference" "R1010"
-			(at 156.21 118.745 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "249k"
-			(at 156.21 121.285 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 156.21 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 156.21 116.84 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5456,55 +4471,56 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f158cd7-2aea-4752-ac43-8269f0f18703")
+			(uuid "9d774eb3-8366-446f-a468-b5cf69be6eab")
 		)
 		(pin "2"
-			(uuid "2056c047-2628-4b80-9a34-b9d0aa74c01a")
+			(uuid "cdba3f04-2d85-40ff-aa5d-a7ce0d49685c")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1010")
+					(reference "C1004")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 179.07 101.6 0)
+		(lib_id "Connector:TestPoint_Probe")
+		(at 134.62 66.04 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77cd7878-e1e2-4395-a565-1122fabc6949")
-		(property "Reference" "#PWR01012"
-			(at 179.07 107.95 0)
-			(hide yes)
+		(uuid "2f70e8f9-a894-4396-8434-2af6e38cadd3")
+		(property "Reference" "TP1001"
+			(at 130.81 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 179.07 106.68 0)
+		(property "Value" "1458 Pin 1"
+			(at 132.715 60.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 179.07 101.6 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 129.54 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5515,7 +4531,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 101.6 0)
+			(at 129.54 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5526,7 +4542,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 101.6 0)
+			(at 134.62 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5537,31 +4553,53 @@
 			)
 		)
 		(pin "1"
-			(uuid "609816f3-5f31-486b-9be3-b0f3afde9356")
+			(uuid "d62f52c5-e3ac-4f35-b53e-b7b17892bd75")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01012")
+					(reference "TP1001")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 110.49 87.63 0)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 50.8 96.52 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a422df72-d06c-4d96-92bc-7dac6530c9e9")
-		(property "Reference" "#PWR01007"
-			(at 110.49 93.98 0)
+		(uuid "3c28df5a-209b-4e90-8b5d-5b7c064d647d")
+		(property "Reference" "J1001"
+			(at 48.26 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "+15 V"
+			(at 46.99 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "2db-div:691103110002"
+			(at 50.8 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5571,8 +4609,9 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 110.49 92.71 0)
+		(property "Datasheet" "https://www.we-online.com/katalog/datasheet/691137710002.pdf"
+			(at 50.8 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5581,8 +4620,69 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 110.49 87.63 0)
+		(property "Description" ""
+			(at 50.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fe125cb-f7aa-45a1-944d-60902a28bf52")
+		)
+		(pin "2"
+			(uuid "44e2b7a6-11c2-4c66-9056-aad0b0c80650")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "J1001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 217.805 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3dc13c54-0ea9-4c4d-a087-8be09417bd50")
+		(property "Reference" "H1004"
+			(at 220.345 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 220.345 165.0999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 217.805 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5593,7 +4693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 87.63 0)
+			(at 217.805 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5604,7 +4704,136 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 87.63 0)
+			(at 217.805 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "H1004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 208.28 77.47 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44f8e349-17b1-45b2-a4b7-97a49e46fee4")
+		(property "Reference" "SW1001"
+			(at 208.28 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Scale"
+			(at 208.28 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SPDT"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=P1 2=C 3=P3"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS=1"
+			(at 208.28 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5615,12 +4844,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "0686498b-7ad5-4ea1-b3e6-1eb6402f18b6")
+			(uuid "c9e92891-c779-49f0-9d72-88101ceab7e9")
+		)
+		(pin "2"
+			(uuid "4633c697-6d4c-47cd-8f5c-a2f4b9b0c017")
+		)
+		(pin "3"
+			(uuid "394f66a3-2f91-4a89-8620-256e0783ed44")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01007")
+					(reference "SW1001")
 					(unit 1)
 				)
 			)
@@ -5709,290 +4944,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 208.28 77.47 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44f8e349-17b1-45b2-a4b7-97a49e46fee4")
-		(property "Reference" "SW1001"
-			(at 208.28 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Scale"
-			(at 208.28 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm"
-			(at 208.28 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 208.28 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "SPDT"
-			(at 208.28 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 208.28 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=P1 2=C 3=P3"
-			(at 208.28 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "POS=1"
-			(at 208.28 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9e92891-c779-49f0-9d72-88101ceab7e9")
-		)
-		(pin "2"
-			(uuid "4633c697-6d4c-47cd-8f5c-a2f4b9b0c017")
-		)
-		(pin "3"
-			(uuid "394f66a3-2f91-4a89-8620-256e0783ed44")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "SW1001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Opamp_Dual")
-		(at 78.74 123.19 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c92bb591-7203-4e3b-8fa5-50e06658a4e3")
-		(property "Reference" "U1001"
-			(at 77.47 121.9199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MC1458"
-			(at 77.47 124.4599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "2db-div:MC1458P"
-			(at 78.74 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/mc1458.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1661113731735&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fmc1458"
-			(at 78.74 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.74 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 78.74 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "MC1458D"
-			(at 78.74 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 78.74 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=OUT1 2=IN1N 3=IN1P 4=VN 5=IN2P 6=IN2N 7=OUT2 8=VP"
-			(at 78.74 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7192688-c380-4109-957c-8119a01ea386")
-		)
-		(pin "2"
-			(uuid "17183a8a-8f18-4110-a49e-26eed1678895")
-		)
-		(pin "3"
-			(uuid "3eac92d7-7a10-4543-8151-c2ae2977deed")
-		)
-		(pin "5"
-			(uuid "48978f13-8365-420a-ba93-787356843081")
-		)
-		(pin "6"
-			(uuid "4bf0dad3-0967-44ea-a53d-45a99d1746fa")
-		)
-		(pin "7"
-			(uuid "c5d47443-aae2-4629-8572-e8104f7f49a7")
-		)
-		(pin "4"
-			(uuid "aec0e3fb-8ea2-481b-ad66-021759917bb6")
-		)
-		(pin "8"
-			(uuid "4526704b-b4be-45d3-b9ab-3808b19b7952")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "U1001")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 76.2 139.7 180)
+		(at 154.94 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6000,173 +4953,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17da4f4a-791e-4b8d-8b91-caf21bc11a8b")
-		(property "Reference" "R1002"
-			(at 78.74 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "43"
-			(at 78.74 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 76.2 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd8dab48-c970-488f-887c-0ff0536a24eb")
-		)
-		(pin "2"
-			(uuid "83f10152-277b-4eb0-b2c8-1a345058ecf6")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized_Small")
-		(at 62.23 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b95850c8-75e0-41f0-a434-b24e9b975706")
-		(property "Reference" "C1001"
-			(at 64.77 117.475 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100u"
-			(at 64.77 120.015 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
-			(at 62.23 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 62.23 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38403262-34b8-49e5-abdc-8be3e0897629")
-		)
-		(pin "2"
-			(uuid "7cf7f986-70b8-4366-9b49-07e696e3e013")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "C1001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 142.24 119.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9fbf9bdf-6f10-4e62-97b7-09ac9a67e2d8")
-		(property "Reference" "R1008"
-			(at 142.24 121.92 90)
+		(uuid "567424ad-f57d-46b3-92ed-274b9b2203ae")
+		(property "Reference" "R1009"
+			(at 154.94 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6176,7 +4965,7 @@
 			)
 		)
 		(property "Value" "20k"
-			(at 142.24 123.825 90)
+			(at 154.94 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6186,7 +4975,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 142.24 119.38 0)
+			(at 154.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6197,7 +4986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 119.38 0)
+			(at 154.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6208,7 +4997,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 142.24 119.38 0)
+			(at 154.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,15 +5008,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "44ddeb36-4f5a-4e6d-91b1-a23d5c0773d9")
+			(uuid "5d10a116-4073-4188-b540-eb8fbf00315b")
 		)
 		(pin "2"
-			(uuid "fd5b038b-6c61-4e06-9b6f-c7ea73f0a0a9")
+			(uuid "b81b2a67-ec4d-45e8-be5c-6c4249434a7c")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1008")
+					(reference "R1009")
 					(unit 1)
 				)
 			)
@@ -6235,7 +5024,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 109.22 0)
+		(at 62.23 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6244,9 +5033,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "905bc4cc-8bfb-487d-ae61-99ace8c8785f")
-		(property "Reference" "#PWR01009"
-			(at 137.16 115.57 0)
+		(uuid "588af49c-48ec-4736-953a-59c02547b0ae")
+		(property "Reference" "#PWR01004"
+			(at 62.23 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6257,7 +5046,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 114.3 0)
+			(at 62.23 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6267,7 +5056,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 109.22 0)
+			(at 62.23 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6278,7 +5067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 109.22 0)
+			(at 62.23 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,7 +5078,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 109.22 0)
+			(at 62.23 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6300,12 +5089,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6476876a-b04e-49c9-b6dd-9d804c21a8b7")
+			(uuid "acb4e694-4f0a-48a3-874d-183e02a33f41")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01009")
+					(reference "#PWR01004")
 					(unit 1)
 				)
 			)
@@ -6392,7 +5181,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim_US")
-		(at 129.54 119.38 0)
+		(at 165.1 116.84 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6401,9 +5190,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b2c966b0-609c-438b-a4fb-1c3cd5b1e6d6")
-		(property "Reference" "R1006"
-			(at 127.635 118.1099 0)
+		(uuid "6381d104-ca07-4af3-9716-aed8db71e746")
+		(property "Reference" "R1012"
+			(at 167.64 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6414,7 +5203,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 127.635 120.6499 0)
+			(at 167.64 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6425,7 +5214,7 @@
 			)
 		)
 		(property "Footprint" "2db-div:TRIM_3362P-1-103LF"
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6436,7 +5225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6447,7 +5236,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,10 +5247,10 @@
 			)
 		)
 		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6469,10 +5258,10 @@
 			)
 		)
 		(property "Sim.Name" "POT"
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6480,10 +5269,10 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6491,21 +5280,21 @@
 			)
 		)
 		(property "Sim.Pins" "1=A 2=W 3=B"
-			(at 129.54 119.38 0)
+			(at 165.1 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Sim.Params" "SET=0.34"
-			(at 129.54 119.38 0)
+		(property "Sim.Params" "SET=0.5"
+			(at 165.1 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6513,18 +5302,178 @@
 			)
 		)
 		(pin "1"
-			(uuid "296e28bb-3f66-47c7-926b-51b24e3d4b19")
+			(uuid "ff5f6790-1122-42ba-8b86-c0050fdbb287")
 		)
 		(pin "2"
-			(uuid "bc7f4891-a672-4070-8ef5-94a27f168a54")
+			(uuid "d669297f-5f1e-4f28-b1e8-b7b1c226819d")
 		)
 		(pin "3"
-			(uuid "e655d546-8223-4594-a642-04aa8ea86a5a")
+			(uuid "f6cfc46c-1fd2-40f7-874d-d4b82aa55f1c")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1006")
+					(reference "R1012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 179.07 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e678f46-f665-4f3e-adf7-7ab5450f6799")
+		(property "Reference" "C1003"
+			(at 181.61 93.9862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ".1u"
+			(at 181.61 96.5262 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+			(at 179.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://connect.kemet.com:7667/gateway/IntelliData-ComponentDocumentation/1.0/download/datasheet/C315C104M5U5TA"
+			(at 179.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 179.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d155952-ef83-4635-b337-d9f52ec838e8")
+		)
+		(pin "2"
+			(uuid "3f9fd3f7-5a45-4461-8acb-94dcbc9ace5f")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "C1003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "714f9d15-1d19-4774-95e2-2f938ecdb986")
+		(property "Reference" "#PWR01008"
+			(at 115.57 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03cec381-589a-4a27-8f7d-a20665b1eb33")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "#PWR01008")
 					(unit 1)
 				)
 			)
@@ -6611,87 +5560,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Probe")
-		(at 134.62 66.04 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f70e8f9-a894-4396-8434-2af6e38cadd3")
-		(property "Reference" "TP1001"
-			(at 130.81 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1458 Pin 1"
-			(at 132.715 60.325 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 129.54 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d62f52c5-e3ac-4f35-b53e-b7b17892bd75")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "TP1001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 237.49 62.23 0)
+		(at 179.07 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6700,9 +5570,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "26d2fa1e-f268-4023-98c1-121a6e810650")
-		(property "Reference" "#PWR01014"
-			(at 237.49 68.58 0)
+		(uuid "77cd7878-e1e2-4395-a565-1122fabc6949")
+		(property "Reference" "#PWR01012"
+			(at 179.07 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +5583,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 67.31 0)
+			(at 179.07 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6723,7 +5593,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 62.23 0)
+			(at 179.07 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6734,7 +5604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 62.23 0)
+			(at 179.07 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6745,7 +5615,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 62.23 0)
+			(at 179.07 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6756,53 +5626,50 @@
 			)
 		)
 		(pin "1"
-			(uuid "95537c27-8257-404a-a5b5-78736a8b3dc4")
+			(uuid "609816f3-5f31-486b-9be3-b0f3afde9356")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01014")
+					(reference "#PWR01012")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 237.49 54.61 0)
+		(lib_id "Device:R_Small_US")
+		(at 156.21 116.84 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bb4dfc39-5eea-489b-a45a-f362ad057549")
-		(property "Reference" "J1004"
-			(at 240.03 53.6331 0)
+		(uuid "80b1d311-13f5-4856-83a8-76d9b3572cdf")
+		(property "Reference" "R1010"
+			(at 156.21 118.745 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Scope Y"
-			(at 240.03 56.1731 0)
+		(property "Value" "249k"
+			(at 156.21 121.285 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm"
-			(at 237.49 54.61 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 156.21 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6812,8 +5679,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 237.49 54.61 0)
+		(property "Datasheet" ""
+			(at 156.21 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6824,7 +5691,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 54.61 0)
+			(at 156.21 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6835,93 +5702,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c018f31d-68e9-4e20-a851-5537390e25f4")
+			(uuid "6f158cd7-2aea-4752-ac43-8269f0f18703")
 		)
 		(pin "2"
-			(uuid "b988720a-8abb-4447-921d-e355f61347d2")
+			(uuid "2056c047-2628-4b80-9a34-b9d0aa74c01a")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "J1004")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 62.23 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "588af49c-48ec-4736-953a-59c02547b0ae")
-		(property "Reference" "#PWR01004"
-			(at 62.23 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 62.23 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 62.23 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "acb4e694-4f0a-48a3-874d-183e02a33f41")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01004")
+					(reference "R1010")
 					(unit 1)
 				)
 			)
@@ -7029,473 +5818,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Opamp_Dual")
-		(at 158.75 80.01 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ffced3b2-07c9-409d-84a6-73e7e8dfe7d6")
-		(property "Reference" "U1001"
-			(at 158.75 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MC1458"
-			(at 158.75 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "2db-div:MC1458P"
-			(at 158.75 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/mc1458.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1661113731735&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fmc1458"
-			(at 158.75 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 158.75 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
-			(at 158.75 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "MC1458D"
-			(at 158.75 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 158.75 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=OUT1 2=IN1N 3=IN1P 4=VN 5=IN2P 6=IN2N 7=OUT2 8=VP"
-			(at 158.75 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b24e6524-7926-4218-9702-36044637c00e")
-		)
-		(pin "2"
-			(uuid "05014e9c-f07d-4334-8213-3ecc5ae019c1")
-		)
-		(pin "3"
-			(uuid "02cf8013-1972-4ebb-95a5-76229ffb0f60")
-		)
-		(pin "5"
-			(uuid "1a2e2051-2358-4bfe-813c-5b1ac6818445")
-		)
-		(pin "6"
-			(uuid "2e0089d1-4f64-46fb-9808-cecc2495a182")
-		)
-		(pin "7"
-			(uuid "d948a20c-4c9b-4a05-9697-d374b84efebe")
-		)
-		(pin "4"
-			(uuid "951cc1d1-5a0a-4bf3-b493-32300294e116")
-		)
-		(pin "8"
-			(uuid "84391840-b013-4ff5-8fab-cc7136d7466f")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "U1001")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 50.8 96.52 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3c28df5a-209b-4e90-8b5d-5b7c064d647d")
-		(property "Reference" "J1001"
-			(at 48.26 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "+15 V"
-			(at 46.99 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "2db-div:691103110002"
-			(at 50.8 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/katalog/datasheet/691137710002.pdf"
-			(at 50.8 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4fe125cb-f7aa-45a1-944d-60902a28bf52")
-		)
-		(pin "2"
-			(uuid "44e2b7a6-11c2-4c66-9056-aad0b0c80650")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "J1001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 163.83 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a4ed851-8ecd-4171-82c6-1ddddc817a66")
-		(property "Reference" "R1011"
-			(at 163.195 91.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.99k"
-			(at 163.83 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 163.83 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 163.83 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e14de4ea-a3be-4aa4-9a8e-6e1c501ddfa4")
-		)
-		(pin "2"
-			(uuid "1a758286-636b-4669-82fd-d908f382716a")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 173.99 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e0c0f99f-a261-42d3-9b83-4aed619dffc4")
-		(property "Reference" "R1013"
-			(at 173.99 74.295 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 173.99 76.835 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 173.99 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 173.99 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "791dfc50-317c-4b36-a92e-787389cef563")
-		)
-		(pin "2"
-			(uuid "7da24d8f-4a49-4be8-819d-ffb0b4819e83")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 187.96 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2d66875c-09e8-4eb1-8a7f-4f08c6aed8ea")
-		(property "Reference" "C1004"
-			(at 190.5 101.6062 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3.3u"
-			(at 190.5 104.1462 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D6.0mm_W4.4mm_P5.00mm"
-			(at 187.96 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files?file=dam/doc/product/capacitor/ceramic/lead-mlcc/catalog/leadmlcc_conventional_fk_en.pdf"
-			(at 187.96 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d774eb3-8366-446f-a468-b5cf69be6eab")
-		)
-		(pin "2"
-			(uuid "cdba3f04-2d85-40ff-aa5d-a7ce0d49685c")
-		)
-		(instances
-			(project "W7ZOI Spectrum Analyzer"
-				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "C1004")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 62.23 140.97 0)
+		(at 187.96 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7504,9 +5828,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0d268760-bbaf-45fb-b250-b922b54dc745")
-		(property "Reference" "#PWR01005"
-			(at 62.23 147.32 0)
+		(uuid "8a33a1dd-3faf-425e-8c4d-4403cb035e72")
+		(property "Reference" "#PWR01013"
+			(at 187.96 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7517,7 +5841,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 62.23 146.05 0)
+			(at 187.96 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7527,7 +5851,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 140.97 0)
+			(at 187.96 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7538,7 +5862,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 140.97 0)
+			(at 187.96 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7549,7 +5873,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 140.97 0)
+			(at 187.96 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7560,21 +5884,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "f411e32b-dc0c-499c-ab18-4f74a863f36e")
+			(uuid "c078ca53-2bfb-4e43-9d68-4c06a6f9e175")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "#PWR01005")
+					(reference "#PWR01013")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 59.69 85.09 0)
-		(mirror y)
+		(lib_id "Mechanical:MountingHole")
+		(at 163.195 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -7583,29 +5906,32 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bc15ce2e-2b68-42f9-a019-84e4245b368d")
-		(property "Reference" "J1002"
-			(at 60.325 80.01 0)
+		(uuid "8d62d638-8ae5-464f-8dc1-2deff622f7ca")
+		(property "Reference" "H1001"
+			(at 165.735 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "From R2"
-			(at 60.325 82.55 0)
+		(property "Value" "MountingHole"
+			(at 165.735 165.0999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm"
-			(at 59.69 85.09 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 163.195 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7616,7 +5942,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 85.09 0)
+			(at 163.195 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7627,7 +5953,82 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 85.09 0)
+			(at 163.195 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "H1001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "905bc4cc-8bfb-487d-ae61-99ace8c8785f")
+		(property "Reference" "#PWR01009"
+			(at 137.16 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7638,12 +6039,171 @@
 			)
 		)
 		(pin "1"
-			(uuid "7e5010aa-f1f8-4463-b034-6e9a1b0b9bf9")
+			(uuid "6476876a-b04e-49c9-b6dd-9d804c21a8b7")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "J1002")
+					(reference "#PWR01009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 124.46 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97b423db-b560-43cd-9fd2-84dabba60c9b")
+		(property "Reference" "R1005"
+			(at 124.46 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "40k"
+			(at 124.46 95.885 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 124.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0173e08d-ac40-457c-b97d-52bff870cb30")
+		)
+		(pin "2"
+			(uuid "3dccb905-1836-4b5e-8a30-f7869fbb63b4")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "R1005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 104.14 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d189ea7-f2b3-4aff-b7ff-af6b17ad6198")
+		(property "Reference" "R1004"
+			(at 104.14 79.375 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20k"
+			(at 104.14 81.915 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 104.14 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94f17380-bc4b-43f6-a0da-c50aa64a1685")
+		)
+		(pin "2"
+			(uuid "74b6cfd6-caa3-4f8c-aa23-07c8d8b8d68c")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "R1004")
 					(unit 1)
 				)
 			)
@@ -7730,7 +6290,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 104.14 85.09 90)
+		(at 142.24 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7738,10 +6298,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d189ea7-f2b3-4aff-b7ff-af6b17ad6198")
-		(property "Reference" "R1004"
-			(at 104.14 79.375 90)
+		(uuid "9fbf9bdf-6f10-4e62-97b7-09ac9a67e2d8")
+		(property "Reference" "R1008"
+			(at 142.24 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7751,7 +6310,7 @@
 			)
 		)
 		(property "Value" "20k"
-			(at 104.14 81.915 90)
+			(at 142.24 123.825 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7761,7 +6320,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 104.14 85.09 0)
+			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7772,7 +6331,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 85.09 0)
+			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +6342,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 85.09 0)
+			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7794,49 +6353,1475 @@
 			)
 		)
 		(pin "1"
-			(uuid "94f17380-bc4b-43f6-a0da-c50aa64a1685")
+			(uuid "44ddeb36-4f5a-4e6d-91b1-a23d5c0773d9")
 		)
 		(pin "2"
-			(uuid "74b6cfd6-caa3-4f8c-aa23-07c8d8b8d68c")
+			(uuid "fd5b038b-6c61-4e06-9b6f-c7ea73f0a0a9")
 		)
 		(instances
 			(project "W7ZOI Spectrum Analyzer"
 				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
-					(reference "R1004")
+					(reference "R1008")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 62.23 115.57) (xy 76.2 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "655b9842-d29b-4d52-b4cf-18f34379e590")
-	)
-	(wire
-		(pts
-			(xy 62.23 120.65) (xy 62.23 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd510ba8-fdc5-4d84-93f5-7bead7ce740b")
-	)
-	(hierarchical_label "IF Log Amp"
-		(shape input)
-		(at 35.56 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 90.17 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a108344c-abbc-4eeb-87ad-f5a19109617a")
+		(property "Reference" "R1003"
+			(at 90.17 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify right)
 		)
-		(uuid "019cc015-6b80-4620-ac71-ed4ff654f61f")
+		(property "Value" "20k"
+			(at 90.17 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 90.17 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7259bff-87aa-47e0-bdfd-8ff72fa92790")
+		)
+		(pin "2"
+			(uuid "9a9cfc37-1966-469f-957c-8b885ba72539")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "R1003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 110.49 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a422df72-d06c-4d96-92bc-7dac6530c9e9")
+		(property "Reference" "#PWR01007"
+			(at 110.49 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0686498b-7ad5-4ea1-b3e6-1eb6402f18b6")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "#PWR01007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 176.53 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae77bb5d-76f5-4894-a9bd-a30bd68ede33")
+		(property "Reference" "#PWR01011"
+			(at 176.53 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 176.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5fd3f4d3-043b-4570-9041-b13dd9232dc7")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "#PWR01011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 109.22 127 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0d01bcf-baa4-4e01-a2b0-50cfaee1e473")
+		(property "Reference" "J1003"
+			(at 106.68 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "-15 V"
+			(at 104.14 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "2db-div:691103110002"
+			(at 109.22 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/katalog/datasheet/691137710002.pdf"
+			(at 109.22 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb2f4432-67fb-4d72-85db-d91daae1805e")
+		)
+		(pin "2"
+			(uuid "6723dfef-fbcb-4a8e-972a-181ccf2446e8")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "J1003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim_US")
+		(at 129.54 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2c966b0-609c-438b-a4fb-1c3cd5b1e6d6")
+		(property "Reference" "R1006"
+			(at 127.635 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 127.635 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "2db-div:TRIM_3362P-1-103LF"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "POT"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A 2=W 3=B"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "SET=0.34"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "296e28bb-3f66-47c7-926b-51b24e3d4b19")
+		)
+		(pin "2"
+			(uuid "bc7f4891-a672-4070-8ef5-94a27f168a54")
+		)
+		(pin "3"
+			(uuid "e655d546-8223-4594-a642-04aa8ea86a5a")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "R1006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small")
+		(at 62.23 135.89 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2f7ea63-aeab-44ca-b4e9-998d05a771d2")
+		(property "Reference" "C1002"
+			(at 65.405 135.166 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100u"
+			(at 65.405 137.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0f38045-dd56-43e2-93bc-b7f65a14be6f")
+		)
+		(pin "2"
+			(uuid "e29f08cb-b706-4de4-8790-47edd3935709")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "C1002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8c6c383-db33-4c4d-89e6-64feb92c2096")
+		(property "Reference" "#PWR01010"
+			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a66c7ea-446f-4d7a-a75d-5bb991228067")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "#PWR01010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small")
+		(at 62.23 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b95850c8-75e0-41f0-a434-b24e9b975706")
+		(property "Reference" "C1001"
+			(at 64.77 117.475 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100u"
+			(at 64.77 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 62.23 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38403262-34b8-49e5-abdc-8be3e0897629")
+		)
+		(pin "2"
+			(uuid "7cf7f986-70b8-4366-9b49-07e696e3e013")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "C1001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 237.49 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb4dfc39-5eea-489b-a45a-f362ad057549")
+		(property "Reference" "J1004"
+			(at 240.03 53.6331 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Scope Y"
+			(at 240.03 56.1731 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm"
+			(at 237.49 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 237.49 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 237.49 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c018f31d-68e9-4e20-a851-5537390e25f4")
+		)
+		(pin "2"
+			(uuid "b988720a-8abb-4447-921d-e355f61347d2")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "J1004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 59.69 85.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc15ce2e-2b68-42f9-a019-84e4245b368d")
+		(property "Reference" "J1002"
+			(at 60.325 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "From R2"
+			(at 60.325 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm"
+			(at 59.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e5010aa-f1f8-4463-b034-6e9a1b0b9bf9")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "J1002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT_MSM")
+		(at 227.33 85.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc547c8f-7d73-418c-9f55-f48d9a9cae92")
+		(property "Reference" "SW1002"
+			(at 232.41 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Video filter"
+			(at 232.41 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm"
+			(at 231.775 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.775 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
+			(at 227.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SPDT"
+			(at 227.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 227.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=P1 2=C 3=P3"
+			(at 227.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS=2"
+			(at 227.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Panel Control" "Video Filter"
+			(at 232.41 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d48d85b5-f771-4731-9db2-cd684cf57b2c")
+		)
+		(pin "2"
+			(uuid "440e8cfc-44f0-4426-a65f-d6b377daedfa")
+		)
+		(pin "3"
+			(uuid "2f5a21ef-baf0-4edf-807e-54a3c392b00f")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "SW1002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Opamp_Dual")
+		(at 78.74 123.19 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c92bb591-7203-4e3b-8fa5-50e06658a4e3")
+		(property "Reference" "U1001"
+			(at 77.47 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MC1458"
+			(at 77.47 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "2db-div:MC1458P"
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/mc1458.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1661113731735&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fmc1458"
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MC1458D"
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=OUT1 2=IN1N 3=IN1P 4=VN 5=IN2P 6=IN2N 7=OUT2 8=VP"
+			(at 78.74 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7192688-c380-4109-957c-8119a01ea386")
+		)
+		(pin "2"
+			(uuid "17183a8a-8f18-4110-a49e-26eed1678895")
+		)
+		(pin "3"
+			(uuid "3eac92d7-7a10-4543-8151-c2ae2977deed")
+		)
+		(pin "5"
+			(uuid "48978f13-8365-420a-ba93-787356843081")
+		)
+		(pin "6"
+			(uuid "4bf0dad3-0967-44ea-a53d-45a99d1746fa")
+		)
+		(pin "7"
+			(uuid "c5d47443-aae2-4629-8572-e8104f7f49a7")
+		)
+		(pin "4"
+			(uuid "aec0e3fb-8ea2-481b-ad66-021759917bb6")
+		)
+		(pin "8"
+			(uuid "4526704b-b4be-45d3-b9ab-3808b19b7952")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "U1001")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 173.99 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0c0f99f-a261-42d3-9b83-4aed619dffc4")
+		(property "Reference" "R1013"
+			(at 173.99 74.295 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 173.99 76.835 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 173.99 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 173.99 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "791dfc50-317c-4b36-a92e-787389cef563")
+		)
+		(pin "2"
+			(uuid "7da24d8f-4a49-4be8-819d-ffb0b4819e83")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "R1013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 76.2 115.57 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fca46a89-4eff-4baf-b597-8afb93e8f8b1")
+		(property "Reference" "#FLG01001"
+			(at 78.105 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 80.01 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "559c28b7-0ef0-405b-a02b-55f68f9e780f")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "#FLG01001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Opamp_Dual")
+		(at 158.75 80.01 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffced3b2-07c9-409d-84a6-73e7e8dfe7d6")
+		(property "Reference" "U1001"
+			(at 158.75 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MC1458"
+			(at 158.75 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "2db-div:MC1458P"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/mc1458.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1661113731735&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fmc1458"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "../2db-div/2db-div/2db-div-spice/2db-div.lib"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MC1458D"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=OUT1 2=IN1N 3=IN1P 4=VN 5=IN2P 6=IN2N 7=OUT2 8=VP"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b24e6524-7926-4218-9702-36044637c00e")
+		)
+		(pin "2"
+			(uuid "05014e9c-f07d-4334-8213-3ecc5ae019c1")
+		)
+		(pin "3"
+			(uuid "02cf8013-1972-4ebb-95a5-76229ffb0f60")
+		)
+		(pin "5"
+			(uuid "1a2e2051-2358-4bfe-813c-5b1ac6818445")
+		)
+		(pin "6"
+			(uuid "2e0089d1-4f64-46fb-9808-cecc2495a182")
+		)
+		(pin "7"
+			(uuid "d948a20c-4c9b-4a05-9697-d374b84efebe")
+		)
+		(pin "4"
+			(uuid "951cc1d1-5a0a-4bf3-b493-32300294e116")
+		)
+		(pin "8"
+			(uuid "84391840-b013-4ff5-8fab-cc7136d7466f")
+		)
+		(instances
+			(project "W7ZOI Spectrum Analyzer"
+				(path "/d5173421-a214-4849-aa93-f108d8644c8a/6702cb80-1bae-4aa2-9f4a-d16d8c775e6d"
+					(reference "U1001")
+					(unit 2)
+				)
+			)
+		)
 	)
 )

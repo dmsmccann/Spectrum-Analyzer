@@ -6,8 +6,8 @@
 	(paper "USLegal")
 	(title_block
 		(title "Spectrum Analyzer")
-		(date "2022-05-30")
-		(rev "0")
+		(date "2027-01-01")
+		(rev "1")
 		(company "Andy McCann KA3KAF and Doug McCann KA3KAG")
 		(comment 2 "Terry White K7TAU")
 		(comment 3 "Wes Hayward W7ZOI")
@@ -658,6 +658,326 @@
 			(embedded_fonts no)
 		)
 	)
+	(polyline
+		(pts
+			(xy 293 88.5) (xy 317 88.5) (xy 317 91.5) (xy 293 91.5) (xy 293 88.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0041c4b5-5e33-469a-9039-7e685f255b05")
+	)
+	(polyline
+		(pts
+			(xy 290.8 34) (xy 311.8 34) (xy 311.8 37) (xy 290.8 37) (xy 290.8 34)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "02eaf9e5-d4ce-49d8-bbd8-713eb5a5c5eb")
+	)
+	(polyline
+		(pts
+			(xy 103.2 91) (xy 120.2 91) (xy 120.2 94) (xy 103.2 94) (xy 103.2 91)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0350c10f-d30b-4d0e-9ada-b2c704f19e90")
+	)
+	(polyline
+		(pts
+			(xy 280.67 100.2) (xy 281.27 98.7) (xy 280.07 98.7) (xy 280.67 100.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type color)
+			(color 132 0 132 1)
+		)
+		(uuid "085926c1-8762-4dc8-a77a-d11959a128a3")
+	)
+	(polyline
+		(pts
+			(xy 130 108.8) (xy 130.6 107.3) (xy 129.4 107.3) (xy 130 108.8)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type color)
+			(color 132 0 132 1)
+		)
+		(uuid "16f8a112-738c-411c-bf2b-ef5eef805c28")
+	)
+	(polyline
+		(pts
+			(xy 272.5 92.5) (xy 288.5 92.5) (xy 288.5 95.5) (xy 272.5 95.5) (xy 272.5 92.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1e95fc5a-be6c-43a9-9206-03eb192a191f")
+	)
+	(polyline
+		(pts
+			(xy 313.69 46) (xy 314.29 44.5) (xy 313.09 44.5) (xy 313.69 46)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type color)
+			(color 132 0 132 1)
+		)
+		(uuid "35eba0ab-06f8-4dc1-b7d3-d62ab31cd82c")
+	)
+	(polyline
+		(pts
+			(xy 257 105.41) (xy 255.5 104.81) (xy 255.5 106.01) (xy 257 105.41)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type color)
+			(color 132 0 132 1)
+		)
+		(uuid "6521e39c-1f7c-4441-9654-2e675acd5888")
+	)
+	(polyline
+		(pts
+			(xy 127 90.2) (xy 126.4 91.7) (xy 127.6 91.7) (xy 127 90.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type color)
+			(color 132 0 132 1)
+		)
+		(uuid "90dbdde7-4792-4626-95f1-27da53356612")
+	)
+	(polyline
+		(pts
+			(xy 63 97.5) (xy 80 97.5) (xy 80 100.5) (xy 63 100.5) (xy 63 97.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9ec1fbbb-0e8d-4230-8221-0e3150037b51")
+	)
+	(polyline
+		(pts
+			(xy 293 83.5) (xy 311.5 83.5) (xy 311.5 86.5) (xy 293 86.5) (xy 293 83.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a8d6ef07-7b40-4fba-90bf-0c4a9d72c589")
+	)
+	(polyline
+		(pts
+			(xy 127 104) (xy 130 104) (xy 130 108.8)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b6b4d3a9-5d5a-49ce-9747-d95e963ce019")
+	)
+	(polyline
+		(pts
+			(xy 103.2 94.5) (xy 120.2 94.5) (xy 120.2 97.5) (xy 103.2 97.5) (xy 103.2 94.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c206739f-e1a0-4f65-8112-758e76a18f86")
+	)
+	(polyline
+		(pts
+			(xy 178.5 163.2) (xy 233 163.2) (xy 233 202.3) (xy 178.5 202.3) (xy 178.5 163.2)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cb8558b7-8852-4462-8c29-c154858b2a3f")
+	)
+	(polyline
+		(pts
+			(xy 319.6 101) (xy 320.2 99.5) (xy 319 99.5) (xy 319.6 101)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type color)
+			(color 132 0 132 1)
+		)
+		(uuid "ced71e12-6c56-4e0c-b080-50b75c618403")
+	)
+	(polyline
+		(pts
+			(xy 311.8 35.5) (xy 313.69 35.5) (xy 313.69 46)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dbdf7d23-9161-46da-8235-57b7e9fbf568")
+	)
+	(polyline
+		(pts
+			(xy 103.2 102.5) (xy 121.7 102.5) (xy 121.7 105.5) (xy 103.2 105.5) (xy 103.2 102.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ef15dbc7-431d-41a8-a094-c606a089487f")
+	)
+	(polyline
+		(pts
+			(xy 103.2 98) (xy 120.2 98) (xy 120.2 101) (xy 103.2 101) (xy 103.2 98)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fc93631c-bc41-48e1-b2f1-d8aed9adc313")
+	)
+	(polyline
+		(pts
+			(xy 236 103.91) (xy 250.5 103.91) (xy 250.5 106.91) (xy 236 106.91) (xy 236 103.91)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ff7ec616-7cca-4684-a86f-bfe83d5055a3")
+	)
+	(text "SW501"
+		(exclude_from_sim no)
+		(at 193.7 182.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "02a4c75f-a6df-4481-bb55-dd1709a87ebb")
+	)
+	(text "Fine Tune  R4"
+		(exclude_from_sim no)
+		(at 104 96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "0399a701-28dd-4cd0-babe-f571278b0edd")
+	)
+	(text "Smooths trace; 2 caps, off"
+		(exclude_from_sim no)
+		(at 202.5 197.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "05351011-7f47-4763-82ff-e512985e2ca9")
+	)
+	(text "Small frequency changes"
+		(exclude_from_sim no)
+		(at 202.5 172.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "06b5b041-1aec-4f1b-9dd2-c9840b794be1")
+	)
 	(text "IF Amp - Log Amp - Video Amp"
 		(exclude_from_sim no)
 		(at 204.47 100.33 0)
@@ -670,6 +990,138 @@
 			(justify left bottom)
 		)
 		(uuid "0a36231f-7595-47fd-bde8-8b164a1de278")
+	)
+	(text "Ramp speed, VCO and X"
+		(exclude_from_sim no)
+		(at 202.5 179.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "0d71caae-242b-4564-bbd8-1d9daeb97738")
+	)
+	(text "R6"
+		(exclude_from_sim no)
+		(at 193.7 179.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "1890cb95-480a-4e2b-86bf-8bcfe97e2afa")
+	)
+	(text "Span  R5"
+		(exclude_from_sim no)
+		(at 104 99.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "29b587a7-b0e0-48aa-a342-17882f0ac7e3")
+	)
+	(text "Signal gain: not measured yet"
+		(exclude_from_sim no)
+		(at 132.5 50 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2c4d919a-b717-4a3a-9528-689288ad6f71")
+	)
+	(text "Blue: Hayward's typical levels, QST Aug 1998, for a reference"
+		(exclude_from_sim no)
+		(at 248 135.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "2d781692-4879-43da-9c5c-69080209f452")
+	)
+	(text "Mains on/off"
+		(exclude_from_sim no)
+		(at 202.5 200.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "3419a62a-b90e-42b7-b22c-435cca13b38c")
+	)
+	(text "Resolution  SW501"
+		(exclude_from_sim no)
+		(at 291.6 35.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "366f239f-9d60-4fcb-aa44-0188d94268da")
+	)
+	(text "Reference level"
+		(exclude_from_sim no)
+		(at 202.5 188.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "3c22bf96-5f9d-438a-90c3-cad2f488ae2a")
+	)
+	(text "LO levels are estimated from readings at J103"
+		(exclude_from_sim no)
+		(at 253.5 145.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left)
+		)
+		(uuid "3caf64b5-2eaf-43a7-8e4b-a92072afd009")
+	)
+	(text "Tune"
+		(exclude_from_sim no)
+		(at 179.5 169.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "418afd42-f6c2-4f23-85c9-519d4ef57f23")
+	)
+	(text "Power  SW901"
+		(exclude_from_sim no)
+		(at 63.8 99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "43321118-52aa-4b97-85f8-71740d1c468d")
 	)
 	(text "Loss ~ .5dbm"
 		(exclude_from_sim no)
@@ -684,7 +1136,323 @@
 		)
 		(uuid "442ba4ba-3113-4ed4-aeef-e7dfc2464821")
 	)
-	(text "0dBm-30dBm\n(1mW-1W)"
+	(text "LO at 1st mixer, at 132 / 156 / 181 MHz:"
+		(exclude_from_sim no)
+		(at 110.236 30.734 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left)
+		)
+		(uuid "4adb88ac-0525-488a-ad88-dc49eaefa05d")
+	)
+	(text "SW901"
+		(exclude_from_sim no)
+		(at 193.7 200.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "4c8c7467-e8c1-4c04-8929-a694c2546d5a")
+	)
+	(text "Open 300, closed 30 kHz"
+		(exclude_from_sim no)
+		(at 202.5 182.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "52f3fd13-4d28-490c-9003-b10683f69a41")
+	)
+	(text "Center frequency"
+		(exclude_from_sim no)
+		(at 202.5 169.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "5686ac8f-164e-420e-b8ab-3110b5622bde")
+	)
+	(text "Span"
+		(exclude_from_sim no)
+		(at 179.5 176 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "5bef20ed-bea7-4b6a-bd5b-3cb7d2bf92da")
+	)
+	(text "Board output: -20 dBm"
+		(exclude_from_sim no)
+		(at 278.3 25.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right)
+		)
+		(uuid "5bfc72d1-b03a-4726-b201-e8de88d4ad37")
+	)
+	(text "R1"
+		(exclude_from_sim no)
+		(at 193.7 188.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "5d0f3ecb-c4e0-44a8-b66b-cf75111fc24d")
+	)
+	(text "R4"
+		(exclude_from_sim no)
+		(at 193.7 172.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "65ca14e8-02cf-414d-97cd-21907eb68b41")
+	)
+	(text "Tune  R3"
+		(exclude_from_sim no)
+		(at 104 92.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "66b59c72-c6d7-4243-ab1d-59a43c9f0c3a")
+	)
+	(text "Loss: 7.9 dB at 110.7 MHz"
+		(exclude_from_sim no)
+		(at 186 35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left)
+		)
+		(uuid "697d8d06-dd04-4900-bd39-dcbeb7070477")
+	)
+	(text "Input level"
+		(exclude_from_sim no)
+		(at 202.5 185.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "699ef30c-9038-4434-8b70-3163beb12ac1")
+	)
+	(text "Signal Levels"
+		(exclude_from_sim no)
+		(at 248 131.5 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "6dfde9c1-a46b-472f-bd95-030ea5f39f0a")
+	)
+	(text "Step Atten"
+		(exclude_from_sim no)
+		(at 179.5 185.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "6e56a624-4e45-4f11-8e98-d0c8e0e339f2")
+	)
+	(text "SW1002"
+		(exclude_from_sim no)
+		(at 193.7 197.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "6f42b534-1bbd-4883-b00d-d3233147b713")
+	)
+	(text "Front Panel Controls"
+		(exclude_from_sim no)
+		(at 179.5 165.7 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "7d4ae31a-72ad-40fb-bc7f-b2d96d8a3b68")
+	)
+	(text "Scale  SW1001"
+		(exclude_from_sim no)
+		(at 293.8 85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "827b73d0-92b2-4641-bc77-68906d8bc729")
+	)
+	(text "Orange: our bench, 2026-12-31 and 2027-01-01"
+		(exclude_from_sim no)
+		(at 248 142.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left)
+		)
+		(uuid "890967a7-cf8a-43ca-bfea-20cac73bcc07")
+	)
+	(text "LO at 2nd mixer: +16 dBm"
+		(exclude_from_sim no)
+		(at 246 46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "8c0f4037-0c65-465c-9484-d9c026b2669d")
+	)
+	(text "LO at 1st mixer: +17 dBm"
+		(exclude_from_sim no)
+		(at 110 24.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "9575036e-53ee-4642-9e5c-9a596c04f9fd")
+	)
+	(text "Sweep Rate"
+		(exclude_from_sim no)
+		(at 179.5 179.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "99ea9bed-8bbf-47a8-b0ce-08bb3d209791")
+	)
+	(text "Vertical calibration"
+		(exclude_from_sim no)
+		(at 202.5 191.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "9c3547ca-663c-4379-b513-9738623ace04")
+	)
+	(text "Sweep Rate  R6"
+		(exclude_from_sim no)
+		(at 104 104 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "a13d6649-85e8-4592-9988-7d5371fe149f")
+	)
+	(text "VCO output: +10 dBm"
+		(exclude_from_sim no)
+		(at 110 22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "a191e884-33d2-4b50-8777-72ad96f239c3")
+	)
+	(text "+12.5 / +18.4 / +16.9 dBm (from J103)"
+		(exclude_from_sim no)
+		(at 110.236 33.274 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a19cb3d8-1ff3-4bd1-b875-1822a3ee86b4")
+	)
+	(text "R3"
+		(exclude_from_sim no)
+		(at 193.7 169.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "a480704f-9740-4523-a210-1b0fab973e4a")
+	)
+	(text "R5"
+		(exclude_from_sim no)
+		(at 193.7 176 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "aa59aabe-20cd-49f0-a76e-44b550d5e5cd")
+	)
+	(text "0dB-30dB\n"
 		(exclude_from_sim no)
 		(at 39.37 44.45 0)
 		(effects
@@ -694,6 +1462,30 @@
 			(justify left bottom)
 		)
 		(uuid "aba37eb0-5179-408f-9e30-be5b8e1af31c")
+	)
+	(text "R2"
+		(exclude_from_sim no)
+		(at 193.7 191.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "acf5885d-d050-4832-8188-79f7bb48f2c9")
+	)
+	(text "To 2nd mixer: -35 dBm"
+		(exclude_from_sim no)
+		(at 222 23.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right)
+		)
+		(uuid "af12170d-77bb-477f-b234-853d13ba8287")
 	)
 	(text "Mixer - Amp"
 		(exclude_from_sim no)
@@ -707,6 +1499,30 @@
 			(justify left bottom)
 		)
 		(uuid "b1e27b14-4f3f-435f-9d0a-640af1af5ea3")
+	)
+	(text "10 or 2 dB/div"
+		(exclude_from_sim no)
+		(at 202.5 194.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "b1e3da44-1633-4994-ac06-f515d1c00b1e")
+	)
+	(text "Log amp input: -13 dBm (MC3356)"
+		(exclude_from_sim no)
+		(at 220 92.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "b72c9946-38f4-442a-a230-e5372b98812d")
 	)
 	(text "Everything above 70MHz \nfiltered out"
 		(exclude_from_sim no)
@@ -732,27 +1548,124 @@
 		)
 		(uuid "ba026eb1-e125-40cc-8832-0602f41f306a")
 	)
-	(text "+10dBm"
+	(text "Fine Tune"
 		(exclude_from_sim no)
-		(at 127 38.1 0)
+		(at 179.5 172.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 132 0 132 1)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "c572cd2b-4424-4711-a070-a45a436ab4cc")
+		(uuid "bb012634-d680-474b-8967-42c4ce4ed022")
 	)
-	(text "+17 dBm"
+	(text "IF Gain"
 		(exclude_from_sim no)
-		(at 140.97 35.56 0)
+		(at 179.5 188.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "bb3c7879-1caf-40c7-ab8d-7dadb47404a9")
+	)
+	(text "Video Filter  SW1002"
+		(exclude_from_sim no)
+		(at 293.8 90 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "c01136e9-0eed-4d6a-aebf-1f071372cc03")
+	)
+	(text "Log Gain  R2"
+		(exclude_from_sim no)
+		(at 273.3 94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "ca6b2cb3-d660-40b5-b219-423dda304c27")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 179.5 200.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "cff7e853-fedc-45ef-bbb9-e29e0e8bf63a")
+	)
+	(text "SW1001"
+		(exclude_from_sim no)
+		(at 193.7 194.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "d152727b-7771-400b-af44-8ec394837fe5")
+	)
+	(text "Log Gain"
+		(exclude_from_sim no)
+		(at 179.5 191.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "da70c1c3-8d24-4056-9e44-e0eb08594f3a")
+	)
+	(text "Resolution"
+		(exclude_from_sim no)
+		(at 179.5 182.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "db56f496-4a76-45ef-b838-e78991989b5c")
+	)
+	(text "IF Gain  R1"
+		(exclude_from_sim no)
+		(at 236.8 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "dcfaf801-67ba-4ab0-964a-6fca24605447")
+	)
+	(text "RF in: J701 (filter sheet)"
+		(exclude_from_sim no)
+		(at 38.1 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "d1799869-1e28-41c5-874c-05f9d323590b")
+		(uuid "ded58dc0-25e2-4227-a7c4-678f3176d999")
 	)
 	(text "+15"
 		(exclude_from_sim no)
@@ -766,6 +1679,78 @@
 			(justify left bottom)
 		)
 		(uuid "eca77d80-8f9b-41d2-81b4-a33753e3ffc5")
+	)
+	(text "Reference input: -30 dBm"
+		(exclude_from_sim no)
+		(at 38.3 49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "eede0c38-298e-4d21-a4b6-da101d9e51d3")
+	)
+	(text "Width shown (ramp to VCO)"
+		(exclude_from_sim no)
+		(at 202.5 176 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "f1b4a6ef-9226-4be7-b0f5-76748b2aff8b")
+	)
+	(text "Video Filter"
+		(exclude_from_sim no)
+		(at 179.5 197.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "f3cc8425-3edb-4a3a-994b-ce0510dd6acc")
+	)
+	(text "level (-30 dBm) input with no attenuation"
+		(exclude_from_sim no)
+		(at 253.5 138.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left)
+		)
+		(uuid "f89f9ac4-699b-4f43-876d-f6aea6cbad44")
+	)
+	(text "Scale"
+		(exclude_from_sim no)
+		(at 179.5 194.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "fa9200af-d068-4838-88e2-b53144ab9442")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 193.7 185.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "fab40028-13be-48a3-b4c3-4b28b21258c2")
 	)
 	(junction
 		(at 92.71 110.49)
@@ -803,6 +1788,21 @@
 		(color 0 0 0 0)
 		(uuid "eb807769-1482-4c34-9d88-276b9971d876")
 	)
+	(no_connect
+		(at 69.85 38.1)
+		(uuid "de801023-6207-4551-96dc-50d92147c303")
+	)
+	(polyline
+		(pts
+			(xy 120.2 99.5) (xy 127 99.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "001d2915-6902-481f-888d-c8c2db313d9a")
+	)
 	(wire
 		(pts
 			(xy 127 78.74) (xy 127 58.42)
@@ -812,6 +1812,39 @@
 			(type default)
 		)
 		(uuid "058a0823-e0d3-43f2-9d7a-522a891313ce")
+	)
+	(polyline
+		(pts
+			(xy 178.5 183.7) (xy 233 183.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "05f44093-9d5f-4366-9519-6c0da9b2e31e")
+	)
+	(polyline
+		(pts
+			(xy 192.9 168.2) (xy 192.9 202.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "0e342905-10d5-4cf3-a0d5-9ec5754f48ca")
+	)
+	(polyline
+		(pts
+			(xy 121.7 104) (xy 127 104)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "0ea1e9d9-18ea-4dc1-b361-c649bf0fd748")
 	)
 	(wire
 		(pts
@@ -852,6 +1885,17 @@
 			(type default)
 		)
 		(uuid "21a874dc-9a06-464e-8787-cfa696d9ba1f")
+	)
+	(polyline
+		(pts
+			(xy 319.6 85) (xy 319.6 101)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "21f3c554-7883-4bb4-b526-1365620d8b14")
 	)
 	(wire
 		(pts
@@ -903,6 +1947,17 @@
 		)
 		(uuid "34a1d197-e8d6-4351-88f8-d26ab24549eb")
 	)
+	(polyline
+		(pts
+			(xy 178.5 180.6) (xy 233 180.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "36d710a4-b1a6-4902-846e-97a5338bffed")
+	)
 	(wire
 		(pts
 			(xy 190.5 110.49) (xy 190.5 142.24)
@@ -932,6 +1987,17 @@
 			(type default)
 		)
 		(uuid "44ed6459-2d94-472a-b08e-82175c1851f7")
+	)
+	(polyline
+		(pts
+			(xy 311.5 85) (xy 319.6 85)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "455f4b42-1764-437f-9b17-a6465d50b02d")
 	)
 	(wire
 		(pts
@@ -972,6 +2038,17 @@
 			(type default)
 		)
 		(uuid "514089dd-9987-41cf-a054-9e25dce84ff3")
+	)
+	(polyline
+		(pts
+			(xy 178.5 202.3) (xy 233 202.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "594e5b50-3afb-4251-8d25-e2800e920399")
 	)
 	(wire
 		(pts
@@ -1043,6 +2120,17 @@
 		)
 		(uuid "7052836b-a849-45fa-add2-5bbcc31c7d4a")
 	)
+	(polyline
+		(pts
+			(xy 178.5 174.4) (xy 233 174.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "7699d265-9d4a-4fbf-b838-282e95d2263d")
+	)
 	(wire
 		(pts
 			(xy 257.81 69.85) (xy 257.81 78.74)
@@ -1063,6 +2151,17 @@
 		)
 		(uuid "80b63f9f-c277-493f-a70e-ee64ee9eac44")
 	)
+	(polyline
+		(pts
+			(xy 317 90) (xy 319.6 90)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "863d06b7-48f5-494e-a499-1398748cc1cf")
+	)
 	(wire
 		(pts
 			(xy 92.71 110.49) (xy 81.28 110.49)
@@ -1082,6 +2181,28 @@
 			(type default)
 		)
 		(uuid "92d6cbec-c49a-4ba1-aaf2-b9c4356237de")
+	)
+	(polyline
+		(pts
+			(xy 120.2 96) (xy 127 96)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "931cd0f2-f4bc-4d48-a65b-e17a9b6a762a")
+	)
+	(polyline
+		(pts
+			(xy 178.5 199.2) (xy 233 199.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "936687b5-b417-4886-9d10-82105ea5e7c9")
 	)
 	(wire
 		(pts
@@ -1113,6 +2234,17 @@
 		)
 		(uuid "999c0b53-c864-4f73-b1c3-b329cf80aa7d")
 	)
+	(polyline
+		(pts
+			(xy 201.8 168.2) (xy 201.8 202.3)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "9d741fbf-c8c6-4088-9cf8-0b489aea1f4b")
+	)
 	(wire
 		(pts
 			(xy 195.58 83.82) (xy 195.58 121.92)
@@ -1143,6 +2275,17 @@
 		)
 		(uuid "bfd0d092-453e-4439-be3a-e7bb8b8b4550")
 	)
+	(polyline
+		(pts
+			(xy 250.5 105.41) (xy 257 105.41)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "cd75f316-4407-4c29-898a-994a9ce41283")
+	)
 	(wire
 		(pts
 			(xy 318.77 158.75) (xy 226.06 158.75)
@@ -1153,6 +2296,17 @@
 		)
 		(uuid "cdf9bfbd-1c80-42b6-9422-5a70acb700d0")
 	)
+	(polyline
+		(pts
+			(xy 178.5 168.2) (xy 233 168.2)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "da896549-84a7-4f65-9d90-e499f6dec43e")
+	)
 	(wire
 		(pts
 			(xy 290.83 105.41) (xy 284.48 105.41)
@@ -1162,6 +2316,17 @@
 			(type default)
 		)
 		(uuid "de7acdb1-4d8b-4ff3-8631-286362669af7")
+	)
+	(polyline
+		(pts
+			(xy 178.5 189.9) (xy 233 189.9)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "e1be7821-ca02-45ba-a3f3-ee875697303e")
 	)
 	(wire
 		(pts
@@ -1182,6 +2347,39 @@
 			(type default)
 		)
 		(uuid "e71bde3e-510e-46f9-95ce-184a3ec9a31c")
+	)
+	(polyline
+		(pts
+			(xy 280.67 95.5) (xy 280.67 100.2)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "e8601091-ab43-4602-a5f1-4b80f76f696c")
+	)
+	(polyline
+		(pts
+			(xy 127 104) (xy 127 90.2)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "f6f501e2-de79-4b3d-a5b6-7bdd1a346649")
+	)
+	(polyline
+		(pts
+			(xy 120.2 92.5) (xy 127 92.5)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "fcf291ec-f062-47fd-b422-4487f96da4f3")
 	)
 	(wire
 		(pts
@@ -10123,7 +11321,7 @@
 		)
 	)
 	(image
-		(at 116.84 97.79)
+		(at 148.59 91.44)
 		(scale 0.213346)
 		(uuid "ab2e51ba-bc75-46ee-bc77-3fefcb4d656e")
 		(data "iVBORw0KGgoAAAANSUhEUgAABYIAAALaCAMAAAC7yNc+AAAAA3NCSVQICAjb4U/gAAAA3lBMVEX/"
@@ -10799,8 +11997,8 @@
 		)
 	)
 	(image
-		(at 137.16 27.94)
-		(scale 0.287831)
+		(at 146.05 43.18)
+		(scale 0.162723)
 		(uuid "e2f17eb0-3cf4-47c1-9d00-69c26dfff76e")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAuoAAAHwCAIAAAB/oN2RAAAAA3NCSVQICAjb4U/gAAAACXBIWXMA"
 			"AB1MAAAdTAHcxBGXAAAgAElEQVR4nOzdX2gb55438Kcv50YhF46cbpaD3FNakNti9tghYwJScAjF"
@@ -11470,21 +12668,6 @@
 				)
 			)
 		)
-	)
-	(no_connect
-		(at 69.85 38.1)
-		(uuid "de801023-6207-4551-96dc-50d92147c303")
-	)
-	(text "RF in: J701 (filter sheet)"
-		(exclude_from_sim no)
-		(at 38.1 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ded58dc0-25e2-4227-a7c4-678f3176d999")
 	)
 	(sheet
 		(at 284.48 17.78)

@@ -906,7 +906,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -956,7 +956,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -3630,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 52.07) (xy 179.07 54.61)
+			(xy 179.07 40.64) (xy 179.07 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3997,16 +3997,6 @@
 			(type default)
 		)
 		(uuid "b784fe9a-9486-4275-8d58-fdde9fdaa325")
-	)
-	(wire
-		(pts
-			(xy 179.07 40.64) (xy 179.07 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7c484a8-bf7b-4496-843f-89fefb4d3b61")
 	)
 	(wire
 		(pts
@@ -4468,17 +4458,6 @@
 		)
 		(uuid "15434f47-27d1-4892-b4dc-650ff8fb684c")
 	)
-	(hierarchical_label "Scope X Axis"
-		(shape output)
-		(at 215.9 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "784c05a3-dfa9-402a-83c6-42db29495680")
-	)
 	(label "-15 Regulated"
 		(at 271.78 101.6 0)
 		(effects
@@ -4498,28 +4477,6 @@
 			(justify right bottom)
 		)
 		(uuid "35dfbe0f-7ea4-4676-a1f3-025b59563c0f")
-	)
-	(hierarchical_label "Timebase"
-		(shape output)
-		(at 191.77 121.92 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0ea8dd35-b96d-4c18-b35e-dff787874120")
-	)
-	(hierarchical_label "+15 Regulated"
-		(shape input)
-		(at 292.1 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6186ab90-d10e-4398-85d0-b1acf18a802d")
 	)
 	(label "-15 Regulated"
 		(at 44.45 181.61 0)
@@ -4551,17 +4508,6 @@
 		)
 		(uuid "cfbf4de0-423f-4ef3-a7d3-14072da11357")
 	)
-	(hierarchical_label "-15 Regulated"
-		(shape input)
-		(at 292.1 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4c2c8121-a82c-4cc4-9a08-725c67c4ed19")
-	)
 	(label "-15 Regulated"
 		(at 180.34 99.06 0)
 		(effects
@@ -4581,6 +4527,50 @@
 			(justify left bottom)
 		)
 		(uuid "f2735aa3-53d4-4559-83b5-8b6fcc9320be")
+	)
+	(hierarchical_label "Timebase"
+		(shape output)
+		(at 191.77 121.92 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ea8dd35-b96d-4c18-b35e-dff787874120")
+	)
+	(hierarchical_label "-15 Regulated"
+		(shape input)
+		(at 292.1 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c2c8121-a82c-4cc4-9a08-725c67c4ed19")
+	)
+	(hierarchical_label "+15 Regulated"
+		(shape input)
+		(at 292.1 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6186ab90-d10e-4398-85d0-b1acf18a802d")
+	)
+	(hierarchical_label "Scope X Axis"
+		(shape output)
+		(at 215.9 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "784c05a3-dfa9-402a-83c6-42db29495680")
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
@@ -12000,7 +11990,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 74.93 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13009,5 +12999,4 @@
 			)
 		)
 	)
-	(embedded_fonts no)
 )
